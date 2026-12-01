@@ -3,7 +3,7 @@
 transformers==4.57.1
 numpy==2.2.1
 av==8.1.0
-pyarrow==18.0.0
+pyarrow==23.0.1
 omegaconf==2.2.3
 einops==0.8.2
 diffusers==0.32.2
