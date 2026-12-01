@@ -1,0 +1,3488 @@
+[
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g006303",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00000.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 6303,
+    "output_index": 0
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g006933",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00000.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 6933,
+    "output_index": 1
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g007248",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00000.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 7248,
+    "output_index": 2
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g007923",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00000.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 7923,
+    "output_index": 3
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g011928",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00001.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 11928,
+    "output_index": 4
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g012018",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00002.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 12018,
+    "output_index": 5
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g012738",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00002.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 12738,
+    "output_index": 6
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g013773",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00002.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 13773,
+    "output_index": 7
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g014403",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00002.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 14403,
+    "output_index": 8
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g014538",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00002.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 14538,
+    "output_index": 9
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g015483",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 15483,
+    "output_index": 10
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g015618",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 15618,
+    "output_index": 11
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g016383",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 16383,
+    "output_index": 12
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g017238",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 17238,
+    "output_index": 13
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g017283",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 17283,
+    "output_index": 14
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g017373",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 17373,
+    "output_index": 15
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g017688",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 17688,
+    "output_index": 16
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g018048",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00004.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 18048,
+    "output_index": 17
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g018228",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00004.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 18228,
+    "output_index": 18
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g018543",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00004.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 18543,
+    "output_index": 19
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g018678",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00004.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 18678,
+    "output_index": 20
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act0_e72nhq_g019038",
+    "shard": "20230607_s0_james_johnson_act0_e72nhq__random__00004.tar",
+    "seq": "20230607_s0_james_johnson_act0_e72nhq",
+    "boundary_tick": 19038,
+    "output_index": 21
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g002163",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00000.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 2163,
+    "output_index": 22
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g004098",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00000.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 4098,
+    "output_index": 23
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g005763",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00001.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 5763,
+    "output_index": 24
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g006348",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00001.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 6348,
+    "output_index": 25
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g006843",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00001.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 6843,
+    "output_index": 26
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g007158",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00001.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 7158,
+    "output_index": 27
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g008733",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00002.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 8733,
+    "output_index": 28
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g008823",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00002.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 8823,
+    "output_index": 29
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g009183",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00002.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 9183,
+    "output_index": 30
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g010263",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00002.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 10263,
+    "output_index": 31
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g010533",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00002.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 10533,
+    "output_index": 32
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g011208",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 11208,
+    "output_index": 33
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g011253",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 11253,
+    "output_index": 34
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g011523",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 11523,
+    "output_index": 35
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g012063",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 12063,
+    "output_index": 36
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g012198",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 12198,
+    "output_index": 37
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g012693",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 12693,
+    "output_index": 38
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g013233",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 13233,
+    "output_index": 39
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g013458",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 13458,
+    "output_index": 40
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act1_7xwm28_g014538",
+    "shard": "20230607_s0_james_johnson_act1_7xwm28__random__00004.tar",
+    "seq": "20230607_s0_james_johnson_act1_7xwm28",
+    "boundary_tick": 14538,
+    "output_index": 41
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g002388",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00000.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 2388,
+    "output_index": 42
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g003513",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00000.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 3513,
+    "output_index": 43
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g004278",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00000.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 4278,
+    "output_index": 44
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g004773",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00000.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 4773,
+    "output_index": 45
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g004908",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00001.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 4908,
+    "output_index": 46
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g006753",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00001.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 6753,
+    "output_index": 47
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g006933",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00001.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 6933,
+    "output_index": 48
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g007158",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00001.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 7158,
+    "output_index": 49
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g007428",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00001.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 7428,
+    "output_index": 50
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g007473",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00001.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 7473,
+    "output_index": 51
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g008103",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00002.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 8103,
+    "output_index": 52
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g008778",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00002.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 8778,
+    "output_index": 53
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g009003",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00002.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 9003,
+    "output_index": 54
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g009048",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00002.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 9048,
+    "output_index": 55
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g010938",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 10938,
+    "output_index": 56
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g011523",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 11523,
+    "output_index": 57
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g011838",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 11838,
+    "output_index": 58
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g012018",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 12018,
+    "output_index": 59
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g012423",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 12423,
+    "output_index": 60
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g013233",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00003.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 13233,
+    "output_index": 61
+  },
+  {
+    "sample_id": "20230607_s0_james_johnson_act3_ifj2gc_g014358",
+    "shard": "20230607_s0_james_johnson_act3_ifj2gc__random__00004.tar",
+    "seq": "20230607_s0_james_johnson_act3_ifj2gc",
+    "boundary_tick": 14358,
+    "output_index": 62
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g002928",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00000.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 2928,
+    "output_index": 63
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g002973",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00000.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 2973,
+    "output_index": 64
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g004953",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00000.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 4953,
+    "output_index": 65
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g005313",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00000.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 5313,
+    "output_index": 66
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g005673",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00000.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 5673,
+    "output_index": 67
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g005808",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00001.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 5808,
+    "output_index": 68
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g005853",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00001.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 5853,
+    "output_index": 69
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g005898",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00001.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 5898,
+    "output_index": 70
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g006303",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00001.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 6303,
+    "output_index": 71
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g007428",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00001.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 7428,
+    "output_index": 72
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g008193",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00001.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 8193,
+    "output_index": 73
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g008283",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00001.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 8283,
+    "output_index": 74
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g009003",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00002.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 9003,
+    "output_index": 75
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g009138",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00002.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 9138,
+    "output_index": 76
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g009273",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00002.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 9273,
+    "output_index": 77
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g009498",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00002.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 9498,
+    "output_index": 78
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g010533",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00002.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 10533,
+    "output_index": 79
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g011163",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00002.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 11163,
+    "output_index": 80
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g011388",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00002.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 11388,
+    "output_index": 81
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g012108",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00003.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 12108,
+    "output_index": 82
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g013143",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00003.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 13143,
+    "output_index": 83
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g013593",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00003.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 13593,
+    "output_index": 84
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g014583",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00004.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 14583,
+    "output_index": 85
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g015348",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00004.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 15348,
+    "output_index": 86
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g016113",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00004.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 16113,
+    "output_index": 87
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act0_cvxtsi_g018363",
+    "shard": "20230607_s1_barbara_wheeler_act0_cvxtsi__random__00005.tar",
+    "seq": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "boundary_tick": 18363,
+    "output_index": 88
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g001893",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00000.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 1893,
+    "output_index": 89
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g002523",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00000.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 2523,
+    "output_index": 90
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g003018",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00000.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 3018,
+    "output_index": 91
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g003063",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00000.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 3063,
+    "output_index": 92
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g003243",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00000.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 3243,
+    "output_index": 93
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g003873",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00000.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 3873,
+    "output_index": 94
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g004053",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00000.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 4053,
+    "output_index": 95
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g004503",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00001.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 4503,
+    "output_index": 96
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g004998",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00001.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 4998,
+    "output_index": 97
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g005088",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00001.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 5088,
+    "output_index": 98
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g005403",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00001.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 5403,
+    "output_index": 99
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g005673",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00001.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 5673,
+    "output_index": 100
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g005898",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00001.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 5898,
+    "output_index": 101
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g006303",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00001.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 6303,
+    "output_index": 102
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g006978",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00001.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 6978,
+    "output_index": 103
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g007158",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00001.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 7158,
+    "output_index": 104
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g008013",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00002.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 8013,
+    "output_index": 105
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g009588",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00002.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 9588,
+    "output_index": 106
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g010173",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00002.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 10173,
+    "output_index": 107
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g010263",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00002.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 10263,
+    "output_index": 108
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g011973",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00003.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 11973,
+    "output_index": 109
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g012513",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00003.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 12513,
+    "output_index": 110
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g013233",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00004.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 13233,
+    "output_index": 111
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g013323",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00004.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 13323,
+    "output_index": 112
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g013458",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00004.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 13458,
+    "output_index": 113
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g014358",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00004.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 14358,
+    "output_index": 114
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g014583",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00004.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 14583,
+    "output_index": 115
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act1_nkg6zo_g015258",
+    "shard": "20230607_s1_barbara_wheeler_act1_nkg6zo__random__00004.tar",
+    "seq": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "boundary_tick": 15258,
+    "output_index": 116
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g001758",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00000.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 1758,
+    "output_index": 117
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g001803",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00000.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 1803,
+    "output_index": 118
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g002883",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00000.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 2883,
+    "output_index": 119
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g004413",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00000.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 4413,
+    "output_index": 120
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g004548",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00000.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 4548,
+    "output_index": 121
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g010398",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00002.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 10398,
+    "output_index": 122
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g011028",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00003.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 11028,
+    "output_index": 123
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g011298",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00003.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 11298,
+    "output_index": 124
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g011343",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00003.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 11343,
+    "output_index": 125
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g012018",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00003.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 12018,
+    "output_index": 126
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g012243",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00003.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 12243,
+    "output_index": 127
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g013233",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00003.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 13233,
+    "output_index": 128
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g013683",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00004.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 13683,
+    "output_index": 129
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g013728",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00004.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 13728,
+    "output_index": 130
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g013998",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00004.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 13998,
+    "output_index": 131
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g014268",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00004.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 14268,
+    "output_index": 132
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g014313",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00004.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 14313,
+    "output_index": 133
+  },
+  {
+    "sample_id": "20230607_s1_barbara_wheeler_act4_5adv12_g014358",
+    "shard": "20230607_s1_barbara_wheeler_act4_5adv12__random__00004.tar",
+    "seq": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "boundary_tick": 14358,
+    "output_index": 134
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g003108",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00000.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 3108,
+    "output_index": 135
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g003378",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00000.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 3378,
+    "output_index": 136
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g004368",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00000.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 4368,
+    "output_index": 137
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g005673",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00001.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 5673,
+    "output_index": 138
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g006168",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00001.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 6168,
+    "output_index": 139
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g006663",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00001.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 6663,
+    "output_index": 140
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g006798",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00001.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 6798,
+    "output_index": 141
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g009273",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00002.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 9273,
+    "output_index": 142
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g009363",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00002.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 9363,
+    "output_index": 143
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g009453",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00002.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 9453,
+    "output_index": 144
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g009543",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00002.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 9543,
+    "output_index": 145
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g009678",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00002.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 9678,
+    "output_index": 146
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g009948",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00002.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 9948,
+    "output_index": 147
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g010308",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00002.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 10308,
+    "output_index": 148
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g010398",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00002.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 10398,
+    "output_index": 149
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g011568",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00003.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 11568,
+    "output_index": 150
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g011703",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00003.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 11703,
+    "output_index": 151
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g012693",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00003.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 12693,
+    "output_index": 152
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g012738",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00003.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 12738,
+    "output_index": 153
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g012783",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00003.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 12783,
+    "output_index": 154
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g013188",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00003.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 13188,
+    "output_index": 155
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g013998",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00003.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 13998,
+    "output_index": 156
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g014043",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00003.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 14043,
+    "output_index": 157
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g014403",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00004.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 14403,
+    "output_index": 158
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g014538",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00004.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 14538,
+    "output_index": 159
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act3_rk26s0_g015663",
+    "shard": "20230609_s0_angela_harrell_act3_rk26s0__random__00004.tar",
+    "seq": "20230609_s0_angela_harrell_act3_rk26s0",
+    "boundary_tick": 15663,
+    "output_index": 160
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g001893",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00000.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 1893,
+    "output_index": 161
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g002118",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00000.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 2118,
+    "output_index": 162
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g003063",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00000.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 3063,
+    "output_index": 163
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g003288",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00000.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 3288,
+    "output_index": 164
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g003603",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00000.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 3603,
+    "output_index": 165
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g003648",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00000.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 3648,
+    "output_index": 166
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g004593",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00000.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 4593,
+    "output_index": 167
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g006438",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00001.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 6438,
+    "output_index": 168
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g006618",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00001.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 6618,
+    "output_index": 169
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g006978",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00001.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 6978,
+    "output_index": 170
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g007338",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00001.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 7338,
+    "output_index": 171
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g007923",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00002.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 7923,
+    "output_index": 172
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g009093",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00002.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 9093,
+    "output_index": 173
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g009273",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00002.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 9273,
+    "output_index": 174
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g009993",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00002.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 9993,
+    "output_index": 175
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g010173",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00002.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 10173,
+    "output_index": 176
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g012243",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00003.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 12243,
+    "output_index": 177
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g012423",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00003.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 12423,
+    "output_index": 178
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g012603",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00003.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 12603,
+    "output_index": 179
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g012648",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00003.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 12648,
+    "output_index": 180
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g013773",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00004.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 13773,
+    "output_index": 181
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g014358",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00004.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 14358,
+    "output_index": 182
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g014988",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00004.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 14988,
+    "output_index": 183
+  },
+  {
+    "sample_id": "20230609_s0_angela_harrell_act4_egucf6_g015303",
+    "shard": "20230609_s0_angela_harrell_act4_egucf6__random__00004.tar",
+    "seq": "20230609_s0_angela_harrell_act4_egucf6",
+    "boundary_tick": 15303,
+    "output_index": 184
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g004593",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00000.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 4593,
+    "output_index": 185
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g005043",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00000.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 5043,
+    "output_index": 186
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g006078",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00000.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 6078,
+    "output_index": 187
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g007428",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00001.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 7428,
+    "output_index": 188
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g007923",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00001.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 7923,
+    "output_index": 189
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g008148",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00001.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 8148,
+    "output_index": 190
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g008283",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00001.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 8283,
+    "output_index": 191
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g008778",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00001.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 8778,
+    "output_index": 192
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g009138",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00001.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 9138,
+    "output_index": 193
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g009318",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00001.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 9318,
+    "output_index": 194
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g010443",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00002.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 10443,
+    "output_index": 195
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g010983",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00002.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 10983,
+    "output_index": 196
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g011568",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00002.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 11568,
+    "output_index": 197
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g011613",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00002.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 11613,
+    "output_index": 198
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g011883",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00002.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 11883,
+    "output_index": 199
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g013638",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00003.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 13638,
+    "output_index": 200
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g013863",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00003.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 13863,
+    "output_index": 201
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g013998",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00003.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 13998,
+    "output_index": 202
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g014043",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00003.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 14043,
+    "output_index": 203
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g014358",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00003.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 14358,
+    "output_index": 204
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g014853",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00003.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 14853,
+    "output_index": 205
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g015303",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00003.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 15303,
+    "output_index": 206
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g015933",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00004.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 15933,
+    "output_index": 207
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g016203",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00004.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 16203,
+    "output_index": 208
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g017013",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00004.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 17013,
+    "output_index": 209
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act0_pxfo7n_g017688",
+    "shard": "20230609_s1_heather_becker_act0_pxfo7n__random__00004.tar",
+    "seq": "20230609_s1_heather_becker_act0_pxfo7n",
+    "boundary_tick": 17688,
+    "output_index": 210
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g008373",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00000.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 8373,
+    "output_index": 211
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g008553",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00000.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 8553,
+    "output_index": 212
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g009498",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00000.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 9498,
+    "output_index": 213
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g009858",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00000.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 9858,
+    "output_index": 214
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g010443",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00000.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 10443,
+    "output_index": 215
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g010713",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00001.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 10713,
+    "output_index": 216
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g011028",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00001.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 11028,
+    "output_index": 217
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g011073",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00001.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 11073,
+    "output_index": 218
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g012693",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00001.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 12693,
+    "output_index": 219
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g013233",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00001.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 13233,
+    "output_index": 220
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g014043",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00002.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 14043,
+    "output_index": 221
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g014133",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00002.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 14133,
+    "output_index": 222
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g014988",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00002.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 14988,
+    "output_index": 223
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g015033",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00002.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 15033,
+    "output_index": 224
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g015438",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00002.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 15438,
+    "output_index": 225
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g015888",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00002.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 15888,
+    "output_index": 226
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g016158",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00002.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 16158,
+    "output_index": 227
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g017373",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00003.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 17373,
+    "output_index": 228
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g017688",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00003.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 17688,
+    "output_index": 229
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g017958",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00003.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 17958,
+    "output_index": 230
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g018993",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00003.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 18993,
+    "output_index": 231
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g019263",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00004.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 19263,
+    "output_index": 232
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g019533",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00004.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 19533,
+    "output_index": 233
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g019893",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00004.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 19893,
+    "output_index": 234
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g021018",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00004.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 21018,
+    "output_index": 235
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g021063",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00004.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 21063,
+    "output_index": 236
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g022278",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00005.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 22278,
+    "output_index": 237
+  },
+  {
+    "sample_id": "20230609_s1_heather_becker_act1_jkyybw_g022323",
+    "shard": "20230609_s1_heather_becker_act1_jkyybw__random__00005.tar",
+    "seq": "20230609_s1_heather_becker_act1_jkyybw",
+    "boundary_tick": 22323,
+    "output_index": 238
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g005853",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00000.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 5853,
+    "output_index": 239
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g008463",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00000.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 8463,
+    "output_index": 240
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g009903",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 9903,
+    "output_index": 241
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g010083",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 10083,
+    "output_index": 242
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g010218",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 10218,
+    "output_index": 243
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g011433",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 11433,
+    "output_index": 244
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g011658",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 11658,
+    "output_index": 245
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g011793",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 11793,
+    "output_index": 246
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g013908",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 13908,
+    "output_index": 247
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g014403",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 14403,
+    "output_index": 248
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g015663",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 15663,
+    "output_index": 249
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g016473",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 16473,
+    "output_index": 250
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g016653",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 16653,
+    "output_index": 251
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g017508",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 17508,
+    "output_index": 252
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g018183",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 18183,
+    "output_index": 253
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g019398",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 19398,
+    "output_index": 254
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g019623",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 19623,
+    "output_index": 255
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act0_perjr7_g020298",
+    "shard": "20230612_s0_jason_smith_act0_perjr7__random__00005.tar",
+    "seq": "20230612_s0_jason_smith_act0_perjr7",
+    "boundary_tick": 20298,
+    "output_index": 256
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g003108",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00000.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 3108,
+    "output_index": 257
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g003243",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00000.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 3243,
+    "output_index": 258
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g003603",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00000.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 3603,
+    "output_index": 259
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g004233",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00000.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 4233,
+    "output_index": 260
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g005853",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 5853,
+    "output_index": 261
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g006618",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 6618,
+    "output_index": 262
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g006753",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 6753,
+    "output_index": 263
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g007608",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 7608,
+    "output_index": 264
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g007698",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 7698,
+    "output_index": 265
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g007878",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 7878,
+    "output_index": 266
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g007923",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 7923,
+    "output_index": 267
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g009633",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 9633,
+    "output_index": 268
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g010443",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 10443,
+    "output_index": 269
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g010578",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 10578,
+    "output_index": 270
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g010758",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 10758,
+    "output_index": 271
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g011703",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 11703,
+    "output_index": 272
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g012918",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 12918,
+    "output_index": 273
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g013233",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 13233,
+    "output_index": 274
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g013503",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 13503,
+    "output_index": 275
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g014133",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 14133,
+    "output_index": 276
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g014808",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 14808,
+    "output_index": 277
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g015123",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 15123,
+    "output_index": 278
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g015933",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 15933,
+    "output_index": 279
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g016068",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 16068,
+    "output_index": 280
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act1_vu03d2_g016968",
+    "shard": "20230612_s0_jason_smith_act1_vu03d2__random__00005.tar",
+    "seq": "20230612_s0_jason_smith_act1_vu03d2",
+    "boundary_tick": 16968,
+    "output_index": 281
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act2_yf5id3_g003558",
+    "shard": "20230612_s0_jason_smith_act2_yf5id3__random__00000.tar",
+    "seq": "20230612_s0_jason_smith_act2_yf5id3",
+    "boundary_tick": 3558,
+    "output_index": 282
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act2_yf5id3_g003738",
+    "shard": "20230612_s0_jason_smith_act2_yf5id3__random__00000.tar",
+    "seq": "20230612_s0_jason_smith_act2_yf5id3",
+    "boundary_tick": 3738,
+    "output_index": 283
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act2_yf5id3_g004143",
+    "shard": "20230612_s0_jason_smith_act2_yf5id3__random__00000.tar",
+    "seq": "20230612_s0_jason_smith_act2_yf5id3",
+    "boundary_tick": 4143,
+    "output_index": 284
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act2_yf5id3_g005538",
+    "shard": "20230612_s0_jason_smith_act2_yf5id3__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act2_yf5id3",
+    "boundary_tick": 5538,
+    "output_index": 285
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act2_yf5id3_g005583",
+    "shard": "20230612_s0_jason_smith_act2_yf5id3__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act2_yf5id3",
+    "boundary_tick": 5583,
+    "output_index": 286
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act2_yf5id3_g006618",
+    "shard": "20230612_s0_jason_smith_act2_yf5id3__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act2_yf5id3",
+    "boundary_tick": 6618,
+    "output_index": 287
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act2_yf5id3_g008463",
+    "shard": "20230612_s0_jason_smith_act2_yf5id3__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act2_yf5id3",
+    "boundary_tick": 8463,
+    "output_index": 288
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act2_yf5id3_g008823",
+    "shard": "20230612_s0_jason_smith_act2_yf5id3__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act2_yf5id3",
+    "boundary_tick": 8823,
+    "output_index": 289
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act2_yf5id3_g009093",
+    "shard": "20230612_s0_jason_smith_act2_yf5id3__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act2_yf5id3",
+    "boundary_tick": 9093,
+    "output_index": 290
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act2_yf5id3_g009318",
+    "shard": "20230612_s0_jason_smith_act2_yf5id3__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act2_yf5id3",
+    "boundary_tick": 9318,
+    "output_index": 291
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act2_yf5id3_g010623",
+    "shard": "20230612_s0_jason_smith_act2_yf5id3__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act2_yf5id3",
+    "boundary_tick": 10623,
+    "output_index": 292
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act2_yf5id3_g011613",
+    "shard": "20230612_s0_jason_smith_act2_yf5id3__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act2_yf5id3",
+    "boundary_tick": 11613,
+    "output_index": 293
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act2_yf5id3_g011703",
+    "shard": "20230612_s0_jason_smith_act2_yf5id3__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act2_yf5id3",
+    "boundary_tick": 11703,
+    "output_index": 294
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g002298",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00000.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 2298,
+    "output_index": 295
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g004053",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00000.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 4053,
+    "output_index": 296
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g004818",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00000.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 4818,
+    "output_index": 297
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g005448",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 5448,
+    "output_index": 298
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g006393",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 6393,
+    "output_index": 299
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g008148",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 8148,
+    "output_index": 300
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g008418",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 8418,
+    "output_index": 301
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g009138",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 9138,
+    "output_index": 302
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g009363",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 9363,
+    "output_index": 303
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g009408",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 9408,
+    "output_index": 304
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g009813",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 9813,
+    "output_index": 305
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g010398",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 10398,
+    "output_index": 306
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g010803",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 10803,
+    "output_index": 307
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g011208",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 11208,
+    "output_index": 308
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g011298",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 11298,
+    "output_index": 309
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g011343",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 11343,
+    "output_index": 310
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g012738",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 12738,
+    "output_index": 311
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g013008",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 13008,
+    "output_index": 312
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g013908",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 13908,
+    "output_index": 313
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g014403",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 14403,
+    "output_index": 314
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g014718",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 14718,
+    "output_index": 315
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g016158",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 16158,
+    "output_index": 316
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g016203",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 16203,
+    "output_index": 317
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act3_c6na21_g016518",
+    "shard": "20230612_s0_jason_smith_act3_c6na21__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act3_c6na21",
+    "boundary_tick": 16518,
+    "output_index": 318
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g002118",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00000.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 2118,
+    "output_index": 319
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g002658",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00000.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 2658,
+    "output_index": 320
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g002838",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00000.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 2838,
+    "output_index": 321
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g003738",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00000.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 3738,
+    "output_index": 322
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g004908",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 4908,
+    "output_index": 323
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g005133",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 5133,
+    "output_index": 324
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g005493",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 5493,
+    "output_index": 325
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g006348",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 6348,
+    "output_index": 326
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g006528",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 6528,
+    "output_index": 327
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g006618",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 6618,
+    "output_index": 328
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g006798",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00001.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 6798,
+    "output_index": 329
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g008598",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 8598,
+    "output_index": 330
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g009138",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 9138,
+    "output_index": 331
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g009453",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 9453,
+    "output_index": 332
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g009633",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 9633,
+    "output_index": 333
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g009948",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 9948,
+    "output_index": 334
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g010083",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00002.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 10083,
+    "output_index": 335
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g010173",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 10173,
+    "output_index": 336
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g011433",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 11433,
+    "output_index": 337
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g011793",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 11793,
+    "output_index": 338
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g012063",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 12063,
+    "output_index": 339
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g012198",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 12198,
+    "output_index": 340
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g012243",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00003.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 12243,
+    "output_index": 341
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g013458",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 13458,
+    "output_index": 342
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g014988",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 14988,
+    "output_index": 343
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g015753",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 15753,
+    "output_index": 344
+  },
+  {
+    "sample_id": "20230612_s0_jason_smith_act4_r35kbc_g015933",
+    "shard": "20230612_s0_jason_smith_act4_r35kbc__random__00004.tar",
+    "seq": "20230612_s0_jason_smith_act4_r35kbc",
+    "boundary_tick": 15933,
+    "output_index": 345
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g003468",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00000.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 3468,
+    "output_index": 346
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g004998",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00000.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 4998,
+    "output_index": 347
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g005133",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00000.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 5133,
+    "output_index": 348
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g005358",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00000.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 5358,
+    "output_index": 349
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g006573",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00001.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 6573,
+    "output_index": 350
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g006618",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00001.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 6618,
+    "output_index": 351
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g007518",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00001.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 7518,
+    "output_index": 352
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g009543",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00002.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 9543,
+    "output_index": 353
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g010128",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00002.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 10128,
+    "output_index": 354
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g010443",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00002.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 10443,
+    "output_index": 355
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g010623",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00002.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 10623,
+    "output_index": 356
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g010668",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00002.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 10668,
+    "output_index": 357
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g010803",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00002.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 10803,
+    "output_index": 358
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g011613",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00002.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 11613,
+    "output_index": 359
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g014223",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00003.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 14223,
+    "output_index": 360
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g014808",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00004.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 14808,
+    "output_index": 361
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g014943",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00004.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 14943,
+    "output_index": 362
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g015213",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00004.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 15213,
+    "output_index": 363
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g015258",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00004.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 15258,
+    "output_index": 364
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g016203",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00004.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 16203,
+    "output_index": 365
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g016608",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00004.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 16608,
+    "output_index": 366
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g016653",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00004.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 16653,
+    "output_index": 367
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g016833",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00004.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 16833,
+    "output_index": 368
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g017238",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00004.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 17238,
+    "output_index": 369
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act0_u2r0z8_g017643",
+    "shard": "20230612_s1_christina_jones_act0_u2r0z8__random__00005.tar",
+    "seq": "20230612_s1_christina_jones_act0_u2r0z8",
+    "boundary_tick": 17643,
+    "output_index": 370
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g002613",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00000.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 2613,
+    "output_index": 371
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g002748",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00000.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 2748,
+    "output_index": 372
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g002883",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00000.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 2883,
+    "output_index": 373
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g003018",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00000.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 3018,
+    "output_index": 374
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g003198",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00000.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 3198,
+    "output_index": 375
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g003693",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00000.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 3693,
+    "output_index": 376
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g003783",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00000.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 3783,
+    "output_index": 377
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g004143",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00000.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 4143,
+    "output_index": 378
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g004278",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00000.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 4278,
+    "output_index": 379
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g004323",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00000.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 4323,
+    "output_index": 380
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g007068",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00001.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 7068,
+    "output_index": 381
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g007293",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00001.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 7293,
+    "output_index": 382
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g007338",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00001.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 7338,
+    "output_index": 383
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g008193",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00002.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 8193,
+    "output_index": 384
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g008823",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00002.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 8823,
+    "output_index": 385
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g008958",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00002.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 8958,
+    "output_index": 386
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g010038",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00002.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 10038,
+    "output_index": 387
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g010083",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00002.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 10083,
+    "output_index": 388
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g010623",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00003.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 10623,
+    "output_index": 389
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g010803",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00003.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 10803,
+    "output_index": 390
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g011118",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00003.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 11118,
+    "output_index": 391
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g011208",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00003.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 11208,
+    "output_index": 392
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g011568",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00003.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 11568,
+    "output_index": 393
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g012198",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00003.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 12198,
+    "output_index": 394
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g012648",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00003.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 12648,
+    "output_index": 395
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g012783",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00003.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 12783,
+    "output_index": 396
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g013908",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00004.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 13908,
+    "output_index": 397
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g015033",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00004.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 15033,
+    "output_index": 398
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g015798",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00004.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 15798,
+    "output_index": 399
+  },
+  {
+    "sample_id": "20230612_s1_christina_jones_act1_ixxtbh_g016203",
+    "shard": "20230612_s1_christina_jones_act1_ixxtbh__random__00004.tar",
+    "seq": "20230612_s1_christina_jones_act1_ixxtbh",
+    "boundary_tick": 16203,
+    "output_index": 400
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g003603",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 3603,
+    "output_index": 401
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g003828",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 3828,
+    "output_index": 402
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g004728",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 4728,
+    "output_index": 403
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g005583",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 5583,
+    "output_index": 404
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g005898",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 5898,
+    "output_index": 405
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g007518",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00001.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 7518,
+    "output_index": 406
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g007788",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00001.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 7788,
+    "output_index": 407
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g007833",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00001.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 7833,
+    "output_index": 408
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g008598",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00001.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 8598,
+    "output_index": 409
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g008733",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00001.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 8733,
+    "output_index": 410
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g009093",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00001.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 9093,
+    "output_index": 411
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g009363",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00001.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 9363,
+    "output_index": 412
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g010038",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 10038,
+    "output_index": 413
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g010218",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 10218,
+    "output_index": 414
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g010263",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 10263,
+    "output_index": 415
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g010578",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 10578,
+    "output_index": 416
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g011523",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 11523,
+    "output_index": 417
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g012243",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 12243,
+    "output_index": 418
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g012963",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00003.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 12963,
+    "output_index": 419
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g013728",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00003.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 13728,
+    "output_index": 420
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g014223",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00003.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 14223,
+    "output_index": 421
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g014313",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00003.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 14313,
+    "output_index": 422
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g015933",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 15933,
+    "output_index": 423
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g016068",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 16068,
+    "output_index": 424
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g016248",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 16248,
+    "output_index": 425
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g017238",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 17238,
+    "output_index": 426
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g017733",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 17733,
+    "output_index": 427
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act0_b6hopn_g017868",
+    "shard": "20230613_s0_virginia_rivera_act0_b6hopn__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "boundary_tick": 17868,
+    "output_index": 428
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g004143",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 4143,
+    "output_index": 429
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g004503",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 4503,
+    "output_index": 430
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g004683",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 4683,
+    "output_index": 431
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g005088",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 5088,
+    "output_index": 432
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g005583",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 5583,
+    "output_index": 433
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g005628",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 5628,
+    "output_index": 434
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g005718",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 5718,
+    "output_index": 435
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g008913",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00001.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 8913,
+    "output_index": 436
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g009723",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 9723,
+    "output_index": 437
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g010263",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 10263,
+    "output_index": 438
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g012693",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00003.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 12693,
+    "output_index": 439
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g012873",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00003.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 12873,
+    "output_index": 440
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g014223",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00003.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 14223,
+    "output_index": 441
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g014358",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00003.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 14358,
+    "output_index": 442
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g015168",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 15168,
+    "output_index": 443
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g015348",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 15348,
+    "output_index": 444
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g015708",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 15708,
+    "output_index": 445
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g016113",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 16113,
+    "output_index": 446
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g016563",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 16563,
+    "output_index": 447
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g016968",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 16968,
+    "output_index": 448
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act1_i7nw11_g017103",
+    "shard": "20230613_s0_virginia_rivera_act1_i7nw11__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "boundary_tick": 17103,
+    "output_index": 449
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g003108",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 3108,
+    "output_index": 450
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g003198",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 3198,
+    "output_index": 451
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g003918",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 3918,
+    "output_index": 452
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g005223",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 5223,
+    "output_index": 453
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g005943",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00001.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 5943,
+    "output_index": 454
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g008328",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00001.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 8328,
+    "output_index": 455
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g009003",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 9003,
+    "output_index": 456
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g009363",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 9363,
+    "output_index": 457
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g009498",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 9498,
+    "output_index": 458
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g010038",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 10038,
+    "output_index": 459
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g010308",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 10308,
+    "output_index": 460
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g010353",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 10353,
+    "output_index": 461
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g011433",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 11433,
+    "output_index": 462
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g011568",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00003.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 11568,
+    "output_index": 463
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g013053",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00003.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 13053,
+    "output_index": 464
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g013278",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00003.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 13278,
+    "output_index": 465
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g013503",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00003.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 13503,
+    "output_index": 466
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g013728",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00003.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 13728,
+    "output_index": 467
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g014943",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 14943,
+    "output_index": 468
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g015033",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 15033,
+    "output_index": 469
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act3_oc60s5_g016203",
+    "shard": "20230613_s0_virginia_rivera_act3_oc60s5__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "boundary_tick": 16203,
+    "output_index": 470
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g003243",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 3243,
+    "output_index": 471
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g003378",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 3378,
+    "output_index": 472
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g003873",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 3873,
+    "output_index": 473
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g004188",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 4188,
+    "output_index": 474
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g004233",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00000.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 4233,
+    "output_index": 475
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g005763",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00001.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 5763,
+    "output_index": 476
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g007023",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00001.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 7023,
+    "output_index": 477
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g007923",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00001.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 7923,
+    "output_index": 478
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g008103",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00001.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 8103,
+    "output_index": 479
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g008193",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00001.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 8193,
+    "output_index": 480
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g008778",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 8778,
+    "output_index": 481
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g008958",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 8958,
+    "output_index": 482
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g009003",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 9003,
+    "output_index": 483
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g009228",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 9228,
+    "output_index": 484
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g009633",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 9633,
+    "output_index": 485
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g009993",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 9993,
+    "output_index": 486
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g010353",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 10353,
+    "output_index": 487
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g010938",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00002.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 10938,
+    "output_index": 488
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g011973",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00003.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 11973,
+    "output_index": 489
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g012423",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00003.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 12423,
+    "output_index": 490
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g012558",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00003.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 12558,
+    "output_index": 491
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g012873",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00003.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 12873,
+    "output_index": 492
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g014133",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 14133,
+    "output_index": 493
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g015078",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 15078,
+    "output_index": 494
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g015528",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 15528,
+    "output_index": 495
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g015933",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 15933,
+    "output_index": 496
+  },
+  {
+    "sample_id": "20230613_s0_virginia_rivera_act4_7gekom_g015978",
+    "shard": "20230613_s0_virginia_rivera_act4_7gekom__random__00004.tar",
+    "seq": "20230613_s0_virginia_rivera_act4_7gekom",
+    "boundary_tick": 15978,
+    "output_index": 497
+  }
+]

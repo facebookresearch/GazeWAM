@@ -1,0 +1,34 @@
+{
+  "parts": [
+    {
+      "name": "strictv",
+      "root": "outputs/strictv",
+      "selection": "data/selections/nymeria_gaze_intent_selection_strictv_test_v1.json",
+      "cache": "outputs/strictv_cache.json"
+    },
+    {
+      "name": "loc0405",
+      "root": "outputs/loc0405",
+      "selection": "data/selections/nymeria_gaze_intent_selection_loc0405_test_v1.json",
+      "cache": "outputs/loc0405_cache.json"
+    },
+    {
+      "name": "negext",
+      "root": "outputs/negext",
+      "selection": "data/selections/nymeria_gaze_intent_selection_strictv_negext_v1.json",
+      "cache": "outputs/negext_cache.json"
+    },
+    {
+      "name": "natural_test",
+      "root": "outputs/natural_test",
+      "selection": "data/selections/nymeria_gaze_intent_selection_natural_test_v1.json",
+      "cache": null
+    },
+    {
+      "name": "natural_loc0405",
+      "root": "outputs/natural_loc0405",
+      "selection": "data/selections/nymeria_gaze_intent_selection_natural_loc0405_v1.json",
+      "cache": null
+    }
+  ]
+}

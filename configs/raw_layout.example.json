@@ -1,0 +1,24 @@
+{
+  "status": "template; review actual official zip member names before use",
+  "members": [
+    {"artifact_key": "metadata_json", "member": null, "destination": "metadata.json"},
+    {"artifact_key": "recording_head_data_data_vrs", "member": null, "destination": "recording_head/data/data.vrs"},
+    {"artifact_key": "body_raw", "member": "body/xdata.npz", "destination": "body/xdata.npz"},
+    {"artifact_key": "body_processed", "member": "body/xdata_smpl_neutral.npz", "destination": "body/xdata_smpl_neutral.npz"},
+    {"artifact_key": "body_processed", "member": "body/xdata_mhr.glb", "destination": "body/xdata_mhr.glb"},
+    {"artifact_key": "eye_tracking", "member": "recording_head/mps/eye_gaze/personalized_eye_gaze.csv", "destination": "recording_head/mps/eye_gaze/personalized_eye_gaze.csv"},
+    {"artifact_key": "timesync_and_imu", "member": "recording_head/data/motion.vrs", "destination": "recording_head/data/motion.vrs"},
+    {"artifact_key": "timesync_and_imu", "member": "recording_lwrist/data/motion.vrs", "destination": "recording_lwrist/data/motion.vrs"},
+    {"artifact_key": "timesync_and_imu", "member": "recording_rwrist/data/motion.vrs", "destination": "recording_rwrist/data/motion.vrs"},
+    {"artifact_key": "slam", "member": "recording_head/mps/slam/closed_loop_trajectory.csv", "destination": "recording_head/mps/slam/closed_loop_trajectory.csv"},
+    {"artifact_key": "slam", "member": "recording_head/mps/slam/online_calibration.jsonl", "destination": "recording_head/mps/slam/online_calibration.jsonl"},
+    {"artifact_key": "slam", "member": "recording_head/mps/slam/semidense_points.csv.gz", "destination": "recording_head/mps/slam/semidense_points.csv.gz"},
+    {"artifact_key": "slam_semidense_observations", "member": "recording_head/mps/slam/semidense_observations.csv.gz", "destination": "recording_head/mps/slam/semidense_observations.csv.gz"},
+    {"artifact_key": "slam", "member": "recording_lwrist/mps/slam/closed_loop_trajectory.csv", "destination": "recording_lwrist/mps/slam/closed_loop_trajectory.csv"},
+    {"artifact_key": "slam", "member": "recording_rwrist/mps/slam/closed_loop_trajectory.csv", "destination": "recording_rwrist/mps/slam/closed_loop_trajectory.csv"},
+    {"artifact_key": "object_bounding_box", "member": "objects/boxy/instances.json", "destination": "objects/boxy/instances.json"},
+    {"artifact_key": "object_bounding_box", "member": "objects/boxy/3dbb.csv", "destination": "objects/boxy/3dbb.csv"},
+    {"artifact_key": "object_bounding_box", "member": "objects/boxy/scene_objects.csv", "destination": "objects/boxy/scene_objects.csv"},
+    {"artifact_key": "object_bounding_box", "member": "objects/boxy/2dbb_recording_head.csv", "destination": "objects/boxy/2dbb_recording_head.csv"}
+  ]
+}

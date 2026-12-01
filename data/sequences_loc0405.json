@@ -1,0 +1,107 @@
+[
+  {
+    "sequence_id": "20230607_s0_james_johnson_act0_e72nhq",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230607_s0_james_johnson_act1_7xwm28",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230607_s0_james_johnson_act3_ifj2gc",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230609_s0_angela_harrell_act3_rk26s0",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230609_s0_angela_harrell_act4_egucf6",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230609_s1_heather_becker_act0_pxfo7n",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230609_s1_heather_becker_act1_jkyybw",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230612_s0_jason_smith_act0_perjr7",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230612_s0_jason_smith_act1_vu03d2",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230612_s0_jason_smith_act2_yf5id3",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230612_s0_jason_smith_act3_c6na21",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230612_s0_jason_smith_act4_r35kbc",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230612_s1_christina_jones_act0_u2r0z8",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230612_s1_christina_jones_act1_ixxtbh",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230613_s0_virginia_rivera_act4_7gekom",
+    "split": "test",
+    "orig_split": "val"
+  }
+]

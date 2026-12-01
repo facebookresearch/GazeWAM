@@ -1,0 +1,36 @@
+[job]
+task = "vfm"
+experiment = "gazewam"
+project = "gazewam"
+group = "gazewam"
+name = "gazewam"
+wandb_mode = "disabled"
+
+[model]
+precision = "bfloat16"
+
+[model.parallelism]
+data_parallel_shard_degree = 8
+data_parallel_replicate_degree = 2
+
+[model.activation_checkpointing]
+mode = "full"
+save_ops_regex = ["fmha"]
+
+[model.tokenizer]
+vae_path = "${oc.env:WAN_VAE_PATH}"
+
+[scheduler]
+cycle_lengths = [10000]
+
+[trainer]
+max_iter = 10000
+logging_iter = 50
+grad_accum_iter = 64
+
+[checkpoint]
+load_path = "${oc.env:BASE_CHECKPOINT_PATH}"
+save_iter = 100
+
+[dataloader_train]
+max_samples_per_batch = 1

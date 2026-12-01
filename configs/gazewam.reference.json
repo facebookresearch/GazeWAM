@@ -1,0 +1,546 @@
+{
+  "optimizer": {
+    "_target_": "cosmos_framework.utils.vfm.optimizer.build_optimizer",
+    "betas": [
+      0.9,
+      0.99
+    ],
+    "disable_weight_decay_for_1d_params": false,
+    "eps": 1e-08,
+    "fused": true,
+    "keys_to_select": [
+      "moe_gen",
+      "time_embedder",
+      "vae2llm",
+      "llm2vae",
+      "action2llm",
+      "llm2action",
+      "action_modality_embed",
+      "gaze_token_metadata_mlp",
+      "gaze_token_modality_embedding"
+    ],
+    "lr": 7.071067811865475e-05,
+    "lr_multipliers": {
+      "action2llm": 5.0,
+      "action_modality_embed": 5.0,
+      "gaze_token_metadata_mlp": 5.0,
+      "gaze_token_modality_embedding": 5.0,
+      "llm2action": 5.0
+    },
+    "model": null,
+    "optimizer_type": "FusedAdam",
+    "weight_decay": 0.05
+  },
+  "scheduler": {
+    "_target_": "cosmos_framework.utils.vfm.optimizer.build_lr_scheduler",
+    "cycle_lengths": [
+      10000
+    ],
+    "f_max": [
+      0.4
+    ],
+    "f_min": [
+      0.0
+    ],
+    "f_start": [
+      0.0
+    ],
+    "lr_scheduler_type": "LambdaLinear",
+    "optimizer": null,
+    "verbosity_interval": 0,
+    "warm_up_steps": [
+      0
+    ]
+  },
+  "trainer": {
+    "callbacks": {
+      "compile_tokenizer": {
+        "_target_": "cosmos_framework.callbacks.compile_tokenizer.CompileTokenizer",
+        "aot_pt2_dir": "",
+        "backend": "inductor",
+        "compile_after_iterations": 3,
+        "dynamic": false,
+        "enabled": false,
+        "fullgraph": false,
+        "mode": "reduce-overhead",
+        "warmup_resolutions": [
+          "480"
+        ]
+      },
+      "dataloader_speed": {
+        "every_n": 100,
+        "save_s3": false,
+        "step_size": 1
+      },
+      "device_monitor": {
+        "_target_": "cosmos_framework.callbacks.device_monitor.DeviceMonitor",
+        "every_n": 200,
+        "log_memory_detail": true,
+        "save_s3": false,
+        "step_size": 1,
+        "upload_every_n_mul": 5
+      },
+      "expert_heatmap": {
+        "_target_": "cosmos_framework.callbacks.expert_heatmap.ExpertHeatmap",
+        "every_n": 1000
+      },
+      "grad_clip": {
+        "_target_": "cosmos_framework.callbacks.grad_clip.GradClip",
+        "clip_norm": 1.0,
+        "force_finite": true,
+        "track_per_modality": true
+      },
+      "heart_beat": {
+        "_target_": "cosmos_framework.callbacks.heart_beat.HeartBeat",
+        "every_n": 200,
+        "save_s3": false,
+        "step_size": 1,
+        "update_interval_in_minute": 20
+      },
+      "iter_speed": {
+        "_target_": "cosmos_framework.callbacks.iter_speed.IterSpeed",
+        "every_n": 1,
+        "hit_thres": 50,
+        "save_s3": false,
+        "save_s3_every_log_n": 500
+      },
+      "load_pretrained": {
+        "_target_": "cosmos_framework.callbacks.load_pretrained.LoadPretrained",
+        "config": null,
+        "trainer": null
+      },
+      "low_precision": {
+        "_target_": "cosmos_framework.utils.callback.LowPrecisionCallback",
+        "config": null,
+        "trainer": null,
+        "update_iter": 1
+      },
+      "manual_gc": {
+        "_target_": "cosmos_framework.callbacks.manual_gc.ManualGarbageCollection",
+        "every_n": 5,
+        "gc_level": 1,
+        "warm_up": 1
+      },
+      "mfu": {
+        "_target_": "cosmos_framework.callbacks.mfu.MFUCallback",
+        "backwardpass_ratio": 2.0,
+        "every_n": 50,
+        "grad_accum_iter": 64,
+        "hit_thres": 5,
+        "include_padding": true,
+        "include_vae_encoder": true
+      },
+      "moe_specialization": {
+        "_target_": "cosmos_framework.callbacks.moe_specialization_callback.MoESpecializationCallback",
+        "every_n": 250
+      },
+      "moe_stability": {
+        "_target_": "cosmos_framework.callbacks.moe_stability_callback.MoEStabilityCallback",
+        "every_n": 250
+      },
+      "norm_monitor": {
+        "_target_": "cosmos_framework.callbacks.norm_monitor.NormMonitor",
+        "every_n": 100,
+        "layer_norm_only": false,
+        "log_stat_wandb": false,
+        "model_key": null,
+        "save_s3": false,
+        "step_size": 1,
+        "track_activations": true
+      },
+      "ofu": {
+        "_target_": "cosmos_framework.callbacks.ofu.OFUCallback",
+        "every_n": 50,
+        "hit_thres": 5
+      },
+      "param_count": {
+        "_target_": "cosmos_framework.callbacks.param_count.ParamCount",
+        "save_s3": false
+      },
+      "sequence_packing_padding": {
+        "_target_": "cosmos_framework.callbacks.sequence_packing_padding.SequencePackingPadding",
+        "every_n": 50
+      },
+      "sigma_loss_analysis": {
+        "_target_": "cosmos_framework.callbacks.sigma_loss_analysis.SigmaLossAnalysis",
+        "every_n": 5000,
+        "every_n_viz": 5000,
+        "save_s3": false
+      },
+      "skip_nan_step": {
+        "_target_": "cosmos_framework.callbacks.skip_nan_step.SkipNaNStep",
+        "max_consecutive_nan": 100
+      },
+      "termination_signal_checkpoint": {
+        "_target_": "cosmos_framework.callbacks.termination_signal_checkpoint.TerminationSignalCheckpoint",
+        "min_save_fraction": 0.3333333333333333
+      },
+      "training_stats": {
+        "log_freq": 100
+      },
+      "wandb": {
+        "_target_": "cosmos_framework.utils.callback.WandBCallback",
+        "config": null,
+        "trainer": null
+      },
+      "wandb_2x": {
+        "_target_": "cosmos_framework.callbacks.wandb_log.WandbCallback",
+        "logging_iter_multipler": 2,
+        "save_logging_iter_multipler": 1,
+        "save_s3": false
+      },
+      "wandb_val": {
+        "_target_": "cosmos_framework.callbacks.wandb_log_eval.WandbCallback",
+        "save_s3": false
+      }
+    },
+    "compile_config": {
+      "recompile_limit": 8,
+      "use_duck_shape": false
+    },
+    "cudnn": {
+      "benchmark": true,
+      "deterministic": false
+    },
+    "ddp": {
+      "broadcast_buffers": true,
+      "find_unused_parameters": false,
+      "static_graph": true
+    },
+    "distributed_parallelism": "fsdp",
+    "grad_accum_iter": 64,
+    "grad_scaler_args": {
+      "enabled": false
+    },
+    "logging_iter": 50,
+    "max_iter": 10000,
+    "max_val_iter": 50,
+    "memory_format": "torch.preserve_format",
+    "profiling": {
+      "enable_memory_snapshot": false,
+      "enable_nsys": false,
+      "enable_profiling": false,
+      "profile_freq": 10,
+      "profile_memory": false,
+      "profile_warmup": 3,
+      "record_shape": true,
+      "save_s3": false,
+      "target_ranks": [
+        0
+      ],
+      "with_modules": true,
+      "with_stack": false
+    },
+    "run_validation": false,
+    "run_validation_on_start": false,
+    "save_zero_checkpoint": false,
+    "seed": 42,
+    "straggler_detection": {
+      "analyze_backward": true,
+      "analyze_dataloading": true,
+      "analyze_forward": true,
+      "analyze_optimizer": true,
+      "enabled": false,
+      "max_diff": 2.0,
+      "profile_freq": 1,
+      "raise_error": true,
+      "report_freq": 100,
+      "save_s3": false
+    },
+    "timeout_period": 999999999,
+    "type": "cosmos_framework.trainer.ImaginaireTrainer",
+    "validation_iter": 100
+  },
+  "model": {
+    "_recursive_": false,
+    "_target_": "gazewam_model.models.gazewam_model.GazeWAMModel",
+    "config": {
+      "action_gen": true,
+      "activation_checkpointing": {
+        "determinism_check": "default",
+        "mode": "full",
+        "preserve_rng_state": true,
+        "save_ops_regex": [
+          "fmha"
+        ]
+      },
+      "causal_training_strategy": "none",
+      "color_jitter_brightness": 0.3,
+      "color_jitter_contrast": 0.4,
+      "color_jitter_hue": 0.08,
+      "color_jitter_saturation": 0.5,
+      "compile": {
+        "compile_dynamic": true,
+        "compiled_region": "language",
+        "coordinate_descent_tuning": false,
+        "enabled": true,
+        "max_autotune_pointwise": false,
+        "use_cuda_graphs": false
+      },
+      "diffusion_expert_config": {
+        "base_fps": 24,
+        "enable_fps_modulation": true,
+        "load_weights_from_pretrained": true,
+        "max_vae_latent_side_after_patchify": 20,
+        "patch_spatial": 2,
+        "position_embedding_type": "unified_3d_mrope",
+        "rope_h_extrapolation_ratio": 1.0,
+        "rope_t_extrapolation_ratio": 1.0,
+        "rope_w_extrapolation_ratio": 1.0,
+        "sound_base_temporal_compression_factor": null,
+        "timestep_range": 1.0,
+        "unified_3d_mrope_reset_spatial_ids": true,
+        "unified_3d_mrope_temporal_modality_margin": 15000,
+        "vision_temporal_position_mode": "latent_index"
+      },
+      "ema": {
+        "enabled": true,
+        "iteration_shift": 0,
+        "rate": 0.1
+      },
+      "exclude_reasoner_weights_from_checkpoint": false,
+      "fixed_step_sampler_config": null,
+      "input_caption_key": "ai_caption",
+      "input_image_key": "images",
+      "input_video_key": "video",
+      "joint_attn_implementation": "two_way",
+      "latent_downsample_factor": 16,
+      "lbl": {
+        "coeff_gen": null,
+        "coeff_und": null,
+        "method": "local"
+      },
+      "log_enc_time_every_n": 100,
+      "lora_alpha": 32,
+      "lora_enabled": false,
+      "lora_rank": 16,
+      "lora_target_modules": "q_proj_moe_gen,k_proj_moe_gen,v_proj_moe_gen,o_proj_moe_gen",
+      "max_action_dim": 64,
+      "max_num_tokens_after_packing": -1,
+      "natten_parameter_list": null,
+      "net": null,
+      "num_embodiment_domains": 1,
+      "num_history_vision_items": 0,
+      "parallelism": {
+        "cfg_parallel_shard_degree": 1,
+        "context_parallel_shard_degree": 1,
+        "data_parallel_replicate_degree": 2,
+        "data_parallel_shard_degree": 8,
+        "enable_inference_mode": false,
+        "fsdp_master_dtype": "float32"
+      },
+      "precision": "bfloat16",
+      "rectified_flow_inference_config": {
+        "num_train_timesteps": 1000,
+        "scheduler_type": "unipc",
+        "shift": 1,
+        "use_dynamic_shifting": false
+      },
+      "rectified_flow_training_config": {
+        "action_loss_weight": 13.333333333333334,
+        "compensate_caption_mask": false,
+        "high_sigma_ratio": 0.05,
+        "high_sigma_timesteps_max": 1000,
+        "high_sigma_timesteps_min": 995,
+        "image_loss_scale": 1.0,
+        "independent_action_schedule": false,
+        "independent_sound_schedule": false,
+        "loss_scale": 13.333333333333334,
+        "normalize_loss_by_active": false,
+        "shift": {
+          "256": 3,
+          "480": 5,
+          "720": 10
+        },
+        "shift_action": null,
+        "shift_sound": null,
+        "sound_loss_scale": null,
+        "train_time_action_distribution": "logitnormal",
+        "train_time_image_distribution": "logitnormal",
+        "train_time_sound_distribution": "logitnormal",
+        "train_time_video_distribution": "waver",
+        "train_time_weight": "uniform",
+        "use_discrete_rf": false,
+        "use_dynamic_shift": false,
+        "use_high_sigma_strategy": false,
+        "use_high_sigma_strategy_action": false,
+        "use_high_sigma_strategy_sound": false
+      },
+      "resolution": "720",
+      "sound_dim": null,
+      "sound_gen": false,
+      "sound_latent_fps": 25,
+      "sound_tokenizer": null,
+      "state_ch": 48,
+      "state_t": 300,
+      "tokenizer": {
+        "_target_": "cosmos_framework.model.vfm.tokenizers.wan2pt2_vae_4x16x16.Wan2pt2VAEInterface",
+        "bucket_name": "",
+        "causal": true,
+        "chunk_duration": 93,
+        "encode_bucket_multiple": null,
+        "encode_chunk_frames": {
+          "256": 68,
+          "480": 24,
+          "720": 12
+        },
+        "encode_exact_durations": [
+          45
+        ],
+        "keep_decoder_cache": false,
+        "spatial_compression_factor": 16,
+        "temporal_compression_factor": 4,
+        "temporal_window": null,
+        "use_streaming_encode": false,
+        "vae_path": "<local asset configured in paths.json>"
+      },
+      "video_temporal_causal": false,
+      "vision_gen": true,
+      "vlm_config": {
+        "layer_module": "Qwen2MoTDecoderLayer",
+        "model_instance": {
+          "_target_": "cosmos_framework.model.vfm.mot.unified_mot.Qwen3VLTextForCausalLM",
+          "config": {
+            "_target_": "cosmos_framework.configs.base.defaults.vlm.create_vlm_config",
+            "base_config": {
+              "_target_": "cosmos_framework.model.vfm.mot.unified_mot.Qwen3VLMoTConfig.from_json_file",
+              "json_file": "cosmos_framework/model/vfm/vlm/qwen3_vl/configs/Qwen3-VL-8B-Instruct.json"
+            },
+            "freeze_und": false,
+            "include_visual": true,
+            "layer_module": "MoTDecoderLayer",
+            "qk_norm_for_text": true,
+            "tie_word_embeddings": true
+          }
+        },
+        "model_name": "Qwen/Qwen3-VL-8B-Instruct",
+        "pretrained_weights": {
+          "backbone_path": "<local asset configured in paths.json>",
+          "checkpoint_format": null,
+          "enable_gcs_patch_in_boto3": true,
+          "enabled": true
+        },
+        "qk_norm": false,
+        "safetensors_path": "",
+        "tie_word_embeddings": false,
+        "tokenizer": {
+          "_target_": "cosmos_framework.data.vfm.processors.build_processor_lazy",
+          "config_variant": "gcp",
+          "repository": null,
+          "revision": null,
+          "subdir": "",
+          "tokenizer_type": "<local asset configured in paths.json>"
+        },
+        "use_system_prompt": false
+      }
+    }
+  },
+  "dataloader_train": {
+    "_target_": "cosmos_framework.data.vfm.joint_dataloader.PackingDataLoader",
+    "audio_sample_rate": 48000,
+    "dataloader": {
+      "_target_": "cosmos_framework.data.vfm.joint_dataloader.RankPartitionedDataLoader",
+      "batch_size": 1,
+      "datasets": {
+        "hard_negative": {
+          "dataset": {
+            "_target_": "gazewam_model.datasets.gazewam_dataset.get_gazewam_dataset",
+            "cfg_dropout_rate": 0.1,
+            "max_action_dim": 64,
+            "max_shards": null,
+            "resolution": "480",
+            "root": "<local asset configured in paths.json>",
+            "split": "train.RN_only",
+            "tokenizer_config": {
+              "_target_": "cosmos_framework.data.vfm.processors.build_processor_lazy",
+              "config_variant": "gcp",
+              "repository": null,
+              "revision": null,
+              "subdir": "",
+              "tokenizer_type": "<local asset configured in paths.json>"
+            }
+          },
+          "ratio": 5
+        },
+        "random": {
+          "dataset": {
+            "_target_": "gazewam_model.datasets.gazewam_dataset.get_gazewam_dataset",
+            "cfg_dropout_rate": 0.1,
+            "max_action_dim": 64,
+            "max_shards": null,
+            "resolution": "480",
+            "root": "<local asset configured in paths.json>",
+            "split": "train",
+            "tokenizer_config": {
+              "_target_": "cosmos_framework.data.vfm.processors.build_processor_lazy",
+              "config_variant": "gcp",
+              "repository": null,
+              "revision": null,
+              "subdir": "",
+              "tokenizer_type": "<local asset configured in paths.json>"
+            }
+          },
+          "ratio": 7
+        },
+        "v3": {
+          "dataset": {
+            "_target_": "gazewam_model.datasets.gazewam_dataset.get_gazewam_dataset",
+            "cfg_dropout_rate": 0.1,
+            "max_action_dim": 64,
+            "max_shards": null,
+            "resolution": "480",
+            "root": "<local asset configured in paths.json>",
+            "split": "train.V3",
+            "tokenizer_config": {
+              "_target_": "cosmos_framework.data.vfm.processors.build_processor_lazy",
+              "config_variant": "gcp",
+              "repository": null,
+              "revision": null,
+              "subdir": "",
+              "tokenizer_type": "<local asset configured in paths.json>"
+            }
+          },
+          "ratio": 2
+        },
+        "v4_not_v3": {
+          "dataset": {
+            "_target_": "gazewam_model.datasets.gazewam_dataset.get_gazewam_dataset",
+            "cfg_dropout_rate": 0.1,
+            "max_action_dim": 64,
+            "max_shards": null,
+            "resolution": "480",
+            "root": "<local asset configured in paths.json>",
+            "split": "train.V4_not_V3",
+            "tokenizer_config": {
+              "_target_": "cosmos_framework.data.vfm.processors.build_processor_lazy",
+              "config_variant": "gcp",
+              "repository": null,
+              "revision": null,
+              "subdir": "",
+              "tokenizer_type": "<local asset configured in paths.json>"
+            }
+          },
+          "ratio": 2
+        }
+      },
+      "in_order": false,
+      "multiprocessing_context": "spawn",
+      "num_workers": 4,
+      "persistent_workers": true,
+      "pin_memory": true,
+      "prefetch_factor": 4,
+      "sampler": null
+    },
+    "dataset_name": "gazewam",
+    "lookahead_limit": 10,
+    "max_samples_per_batch": 1,
+    "max_sequence_length": null,
+    "patch_spatial": 2,
+    "shard_resume": false,
+    "sound_latent_fps": 0,
+    "tokenizer_spatial_compression_factor": 16,
+    "tokenizer_temporal_compression_factor": 4,
+    "uniae_chunk_frames": null,
+    "uniae_pad_frames": null
+  }
+}

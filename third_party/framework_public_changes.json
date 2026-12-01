@@ -1,0 +1,153 @@
+{
+  "source_revision": "f43fcb8b44314922e4666c184480ec1494fe1830",
+  "source_files": 635,
+  "changed_files": [
+    {
+      "file": "callbacks/compile_tokenizer.py",
+      "source_sha256": "5bc72c5c46bd9caed9d452473bb4097c6d6bf1db03d1f3926c9a7146bb8fcb2a",
+      "public_sha256": "3f10d50ddc1f8a44b8044d87b346808feff763293d3b940bb8cfce7d20c86a5c",
+      "identical_ast": true
+    },
+    {
+      "file": "callbacks/grad_clip.py",
+      "source_sha256": "9baae06bdf9aaed670c9dfaa453a1ec65f51ef466fe9f1151fa13eaaf27b4c13",
+      "public_sha256": "29d0a4ed28130d49930e739b2439c3fc43378027476853bad81f262e9383cc30",
+      "identical_ast": true
+    },
+    {
+      "file": "checkpoint/dcp.py",
+      "source_sha256": "fed981bc88bf4904d6d739041bbd98a38e82ab61db5cb7597dcf69505d42c3a6",
+      "public_sha256": "05fb26a72f4207f52d9abeced80f6b0d4f565fdd0770e5a72696102b855db956",
+      "identical_ast": true
+    },
+    {
+      "file": "configs/base/config.py",
+      "source_sha256": "89f04c08d44f1a28a76cd84828ac24b54a9b300ab85044ecc081a68855984861",
+      "public_sha256": "da86153f2f7e3a4604646d37fa1306b680736100f81d759e0a66feca76261fa8",
+      "identical_ast": false
+    },
+    {
+      "file": "configs/toml_config/sft_config.py",
+      "source_sha256": "ed807aaadf2289b952eb06cb641e1d54d860f21189a6ecce6433324c54acf1b9",
+      "public_sha256": "1aa7aa682a014c34e3249ffd5e927bba8248c36a016471453bd407398f76e170",
+      "identical_ast": false
+    },
+    {
+      "file": "data/vfm/action/domain_utils.py",
+      "source_sha256": "b35619985e5c96cbba5f38e48e9a9e6bd53b308535fdf0dc4e3ce0933bf3845a",
+      "public_sha256": "99e863dcfa9eb718ee70c5dd540fb2f1f9d815fb130d5a793539ae7c341c67ae",
+      "identical_ast": true
+    },
+    {
+      "file": "data/vfm/action/transforms.py",
+      "source_sha256": "d1b4b28d7a45b0520086709db19ae0c9ac5b5289c483368726f9bfb97d5cbaa9",
+      "public_sha256": "535adb99ef3c765a01a2ff7dbc0066bfd9a825182e36dd7dbc635042f4c5bf6d",
+      "identical_ast": true
+    },
+    {
+      "file": "data/vfm/joint_dataloader.py",
+      "source_sha256": "f77c2974cc03171548be57ea914c75d6cd1d30697297a1b0a54bd44fa8697a07",
+      "public_sha256": "504ca716999f38e5193361d92bc8297c7bfc59d008173efe17afcff7e626a886",
+      "identical_ast": false
+    },
+    {
+      "file": "data/vfm/local_datasets/helper.py",
+      "source_sha256": "87e07fed3a64dcc05d46a0c1150dc828ccd564f528cb41893c02da4f90a29b27",
+      "public_sha256": "8a64137e1e1e6a1f539b803cafae2b8ed19c3a4b4d1a51a77a43795f1a10412c",
+      "identical_ast": false
+    },
+    {
+      "file": "model/attention/flash2/__init__.py",
+      "source_sha256": "11619c8e6467a72363c57e68b18bd7c7c2841d7be2cefd3d9e01c15fb80bfd74",
+      "public_sha256": "9bfda1c121fc0702e886677b0fbc2162beaf9aaac10cf3ca2587d32b42b163cb",
+      "identical_ast": true
+    },
+    {
+      "file": "model/attention/flash2/checks.py",
+      "source_sha256": "502086b4d4b27286abf0033a3ca9c697bcf6caca08986f44a2db1921b43e0f20",
+      "public_sha256": "43ae6fe479244a6606aab8ef123933b78205c9c385d7db3cda87a90f8b8f86f0",
+      "identical_ast": true
+    },
+    {
+      "file": "model/attention/flash2/functions.py",
+      "source_sha256": "651f5c368113eeea9640e998beda2d1c0753dbb836f1a93f5547a630fbb09bfe",
+      "public_sha256": "11130cff46878526812b2e6cb6470b8943b81c6fd152153dc679aac6b3873822",
+      "identical_ast": true
+    },
+    {
+      "file": "model/attention/flash3/__init__.py",
+      "source_sha256": "52bba9146b35c48793179d755bcba173a614a7314acbb6b57c7302321969a1c0",
+      "public_sha256": "f95c9d630d34f128e728622c93a9eb597b327bda775886e09aa7f27ffa23655e",
+      "identical_ast": false
+    },
+    {
+      "file": "model/attention/flash3/functions.py",
+      "source_sha256": "c1eb755e848a750e8392057afb0463cb8bd9c5aea3fb0ba5d2e6076e7666ad2e",
+      "public_sha256": "fa6bab66466c674e7c9d180f6e0358b2f07ac95eb08a57e14a065c1f876ae208",
+      "identical_ast": false
+    },
+    {
+      "file": "model/vfm/omni_mot_model.py",
+      "source_sha256": "987adb810d7a9a511a99eb91b983fbf16c74d52e9ba67f617b5b351c75c7be88",
+      "public_sha256": "330004affcc6b9dd0ac672fa741cb19b63aa26137d250fb81b0b7f8c6657b311",
+      "identical_ast": false
+    },
+    {
+      "file": "model/vfm/tokenizers/wan2pt2_vae_4x16x16.py",
+      "source_sha256": "12450e16de3b847d4d0ade386ad7424de6b4c9d12bfec8a116fa3b9b58369da8",
+      "public_sha256": "18d9547447966d2d2a40fac4064a8bad23e82a8952120d05751db554038c57c5",
+      "identical_ast": false
+    },
+    {
+      "file": "scripts/action_policy_server_robolab.py",
+      "source_sha256": "f18a0a8acbfbe19f62711d0491937e65f91b1120f18d9da96a1d56d18bfd63cf",
+      "public_sha256": "ec76cc5d9503ee5297febf675c8873a05415a15f9d43e6640437ea086d6b8920",
+      "identical_ast": false
+    },
+    {
+      "file": "utils/config.py",
+      "source_sha256": "a78b3c553429cffc326f5702ae4f8b337ce74db3d3307ca0b7af47be5a493dec",
+      "public_sha256": "d583207e64c72c0e6ab5778431aaa7de8b9fcf87c6617ba0bd48e40262d5ee1b",
+      "identical_ast": true
+    },
+    {
+      "file": "utils/distributed.py",
+      "source_sha256": "96c1dd60c377220e7773de7b82c994dda6f6f35d8cfba367a28143b1e75b2fe9",
+      "public_sha256": "6e2adf7e54321322c561906772ffc45b98db2074615888537457b67ffb2a7961",
+      "identical_ast": true
+    },
+    {
+      "file": "utils/easy_io/backends/msc_backend.py",
+      "source_sha256": "3f2a1480a6cc706889093148e6262931ebb6a0c39908641b54189134b3b783e2",
+      "public_sha256": "0118a2986a55bc3431c66ea4c76cb396e2753a6eb258134d2ba15c8af0ea3a0a",
+      "identical_ast": true
+    },
+    {
+      "file": "utils/easy_io/handlers/opencv_video_handler.py",
+      "source_sha256": "29651614f4c43fe57e62b6a6e6edfcb67dae72666a6db677758ba43f95ba1a8e",
+      "public_sha256": "ecbb719e2437b947a2145d2c5d2f57ce68277fbac5083202a8a6dd435101786d",
+      "identical_ast": true
+    },
+    {
+      "file": "utils/easy_io/handlers/registry_utils.py",
+      "source_sha256": "2e67bdfd1d20b783877f9e650ccb5641bb0c052546ed3a7dfe48386cd31fb1ce",
+      "public_sha256": "6ce93c5dff603effd3dff5a20ebe92743466a7ebe5c71d234bfca170bf276a49",
+      "identical_ast": true
+    },
+    {
+      "file": "utils/vfm/parallelism.py",
+      "source_sha256": "34e24fa4ed313a4ba7349f048699da2617cb75b3970b7c3c8f2baa867b851cfe",
+      "public_sha256": "356503729d0c043d1fd65890b49759963045fcb2a46a05071a27e066b4af30f7",
+      "identical_ast": true
+    },
+    {
+      "file": "utils/wandb_util.py",
+      "source_sha256": "276291af86938fbdf699fb0080ba162190d77647650f9916cf71314835a9a706",
+      "public_sha256": "0bc2979bc1ce103e30c86d3dc8ebd92e566d31c598d4feea6c09d4b457c4ab92",
+      "identical_ast": false
+    }
+  ],
+  "change": "The internal Hopper FlashAttention 3 import is replaced by the public module name flash_attn_3_nv used by NVIDIA cosmos-framework (model/attention/flash3); comments that referred to internal infrastructure are reworded (identical_ast: true); the help text of CompileTokenizerCallback.aot_pt2_dir is reworded; the default W&B host for an explicit login is the public endpoint (only used when W&B logging is enabled; this release disables it). Modules that nothing in this release imports (statically or at run time in training and inference) are removed.; local change markers read [LOCAL] / [LOCAL PATCH], and docstrings, help texts and one log message that named internal code or storage are reworded (no executable statement changes) For the public release, each changed file carries an added line 'Copyright (c) Meta Platforms, Inc. and affiliates.' after the NVIDIA notices, which are kept unchanged.",
+  "retained_files": 395,
+  "removed_files": 240
+}
