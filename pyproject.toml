@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gazewam"
+version = "0.1.0rc1"
+description = "GazeWAM: a world action model that reads the wearer's eye gaze"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.2.1", "torch", "transformers==4.57.1", "omegaconf==2.2.3", "safetensors", "hydra-core", "einops", "qwen-vl-utils==0.0.14"]
+
+[project.optional-dependencies]
+eval = ["scipy", "pyarrow==18.0.0", "torchvision", "lpips==0.1.4", "clean-fid==0.1.35"]
+preprocess = ["pyarrow==18.0.0", "opencv-python", "Pillow", "av", "projectaria-tools", "pymomentum", "scipy"]
+
+[tool.setuptools.packages.find]
+where = ["src", "third_party"]
+include = ["gazewam_model*", "gazewam_data*", "gazewam_eval*", "gazewam_release*", "cosmos_framework*"]
+
+[tool.setuptools.package-data]
+cosmos_framework = ["**/*.json", "**/*.yaml", "**/*.toml"]

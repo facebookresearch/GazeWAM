@@ -1,0 +1,2207 @@
+[
+  {
+    "sequence_id": "20230614_s0_elizabeth_sandoval_act0_bzf7du",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230614_s0_elizabeth_sandoval_act2_xff5r9",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230614_s1_matthew_harper_act0_e1qur5",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230614_s1_matthew_harper_act1_cimupu",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230615_s0_dawn_heath_act1_9s9e13",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230615_s0_dawn_heath_act2_q8e6lr",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230615_s0_dawn_heath_act3_k68qig",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230615_s1_vincent_bell_act0_s0kg0n",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230616_s1_michael_griffin_act0_g5u8n8",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230619_s1_eric_martin_act0_oeiu1g",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230619_s1_eric_martin_act1_5hreq7",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230620_s0_marie_vasquez_act0_5vd9yy",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230620_s0_marie_vasquez_act1_b412hh",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230620_s0_marie_vasquez_act3_9fyaun",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230620_s0_marie_vasquez_act4_dhbf58",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230620_s1_alison_carter_act1_2s9yqg",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230620_s1_alison_carter_act2_l87ypf",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230621_s0_sergio_howard_act1_b6l7nx",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230621_s0_sergio_howard_act3_crpegp",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230621_s0_sergio_howard_act4_vnpap9",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230621_s1_kevin_davis_act0_b3fcsx",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230621_s1_kevin_davis_act2_1aywrw",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230622_s0_john_solomon_act0_0vq3nd",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230622_s0_john_solomon_act1_z0ttbq",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230622_s1_sherri_scott_act0_hy4alw",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230622_s1_sherri_scott_act1_p0za9g",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230623_s0_erin_mccormick_act1_fccuax",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230623_s0_erin_mccormick_act3_1rnp69",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230623_s1_joshua_thompson_act0_nbqvca",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230623_s1_joshua_thompson_act2_v4el6f",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230628_s0_adriana_gonzalez_act0_e587mn",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230628_s0_adriana_gonzalez_act1_2vshuw",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230628_s0_adriana_gonzalez_act4_rzxlmo",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230628_s1_hayley_little_act2_95pn9m",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230628_s1_hayley_little_act4_0sndzh",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230630_s0_gloria_carr_act3_6gxzvl",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230630_s0_gloria_carr_act4_6a49eh",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230630_s1_linda_coleman_act0_qqfupk",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230630_s1_linda_coleman_act4_3yy1gt",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230703_s0_tommy_ayala_act0_c07rbi",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230705_s0_william_davis_act3_rjlblk",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230705_s0_william_davis_act4_h94ovw",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230706_s0_breanna_reese_act1_sigk2m",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230706_s0_breanna_reese_act2_7x816l",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230706_s0_breanna_reese_act4_ff1ki2",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230706_s1_morgan_terrell_act3_9ops7e",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230707_s0_anthony_perez_act0_wghngx",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230707_s0_anthony_perez_act1_6l760p",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230707_s0_anthony_perez_act2_bkj751",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230707_s1_elizabeth_tucker_act4_cbml7d",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230710_s0_barbara_norman_act4_ebaqa8",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230711_s0_frederick_young_act2_t45o7e",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230711_s0_frederick_young_act4_0qrbux",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230711_s1_maria_duran_act1_8ighm1",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230711_s1_maria_duran_act2_xjgg2h",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230713_s0_brian_wheeler_act3_rhb1ew",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230713_s0_brian_wheeler_act4_2w74x1",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230713_s1_amy_crawford_act0_gnlv1f",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230713_s1_amy_crawford_act1_py6756",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230713_s1_amy_crawford_act4_7nrb9d",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230714_s0_christopher_rush_act0_dtff4h",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230714_s0_christopher_rush_act2_50m5w7",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230714_s0_christopher_rush_act3_05gv1n",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230717_s0_danielle_ortiz_act3_yzdujl",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230717_s1_janice_lopez_act1_gfdrb1",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230717_s1_janice_lopez_act3_ukd5l3",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230718_s0_timothy_velasquez_act1_14egxa",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230718_s0_timothy_velasquez_act2_7fn1g3",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230718_s0_timothy_velasquez_act4_1njxtx",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230718_s1_john_williams_act0_bh2eua",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230718_s1_john_williams_act1_5mmoa6",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230718_s1_john_williams_act2_t4th30",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230718_s1_john_williams_act3_noz9v2",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230718_s1_john_williams_act4_gv55cd",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230719_s0_shane_smith_act1_fuugcm",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230719_s0_shane_smith_act2_eooqs5",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230719_s0_shane_smith_act3_sfxa5j",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230720_s0_robert_ballard_act1_kdpfj8",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230720_s0_robert_ballard_act2_qf6btf",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230720_s0_robert_ballard_act3_4j92fn",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230720_s0_robert_ballard_act4_k3tu8l",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230721_s0_mitchell_mcdonald_act0_7q34xb",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230721_s0_mitchell_mcdonald_act2_9dgqpv",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230721_s0_mitchell_mcdonald_act3_k11m1g",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230721_s1_david_ramirez_act3_e90ru8",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230724_s0_tyler_ayers_act0_bhdzn3",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230724_s0_tyler_ayers_act1_2izlqf",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230724_s0_tyler_ayers_act3_sslzab",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230724_s1_justin_heath_act0_5gtnkm",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230724_s1_justin_heath_act3_1eyt1k",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230724_s1_justin_heath_act4_zdlau3",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230725_s0_stephanie_moses_act0_uk2jx1",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230725_s0_stephanie_moses_act1_z5e8ru",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230725_s0_stephanie_moses_act2_c2e3sp",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230725_s1_julie_taylor_act0_o75254",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230725_s1_julie_taylor_act1_ken21c",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230725_s1_julie_taylor_act2_mnhq5i",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230725_s1_julie_taylor_act3_qtbv6w",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230725_s1_julie_taylor_act4_iemk0l",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230727_s0_joanne_white_act0_dcujfb",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230727_s0_joanne_white_act1_5cv2fd",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230727_s0_joanne_white_act2_za4o6u",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230727_s1_jeremy_gill_act0_f2neoo",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230727_s1_jeremy_gill_act1_9zemc6",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230727_s1_jeremy_gill_act4_8aq66y",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230728_s0_lauren_mayer_act0_wv6a30",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230728_s0_lauren_mayer_act1_8hf4dv",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230728_s0_lauren_mayer_act2_8nao6y",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230728_s0_lauren_mayer_act3_m63vl0",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230728_s0_lauren_mayer_act4_p65q7g",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230728_s1_bradley_herman_act2_ksrwyv",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230731_s0_tammy_campos_act0_d3blev",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230731_s0_tammy_campos_act2_6ndoea",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230731_s0_tammy_campos_act4_m94oql",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230731_s1_angela_mclean_act0_y7gxwk",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230731_s1_angela_mclean_act1_ds7nat",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230731_s1_angela_mclean_act2_4h0qz3",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230731_s1_angela_mclean_act3_nwakzz",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230801_s0_aimee_davis_act0_afguuq",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230801_s0_aimee_davis_act4_mizdat",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230801_s1_alexis_hernandez_act0_abfhom",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230801_s1_alexis_hernandez_act1_4km3up",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230801_s1_alexis_hernandez_act3_2d7k2y",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230801_s1_alexis_hernandez_act4_jydg4c",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230803_s0_robert_howard_act1_bs6pug",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230803_s0_robert_howard_act4_e29s94",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230807_s0_dominique_frye_act0_331fgc",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230807_s0_dominique_frye_act3_lysseo",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230807_s1_vanessa_chavez_act2_vvedi0",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230807_s1_vanessa_chavez_act3_srm23t",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230807_s1_vanessa_chavez_act4_4x4ib3",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230808_s1_erin_jones_act0_dnanle",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230808_s1_erin_jones_act1_fopolt",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230808_s1_erin_jones_act2_mcj8mg",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230808_s1_erin_jones_act3_zjg2py",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230808_s1_erin_jones_act4_77wkz6",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230809_s1_laura_smith_act1_iarj4m",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230814_s0_leah_gaines_act1_4u9p3x",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230814_s0_leah_gaines_act4_6up73n",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230814_s1_david_hall_act0_n9k3wo",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230814_s1_david_hall_act2_p5fpnm",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230814_s1_david_hall_act3_wtgp87",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230815_s0_samantha_lester_act0_513kae",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230815_s1_lisa_colon_act3_okbf3p",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230815_s1_lisa_colon_act4_9e2tlp",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230816_s0_mary_ortiz_act0_5nkmtn",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230816_s0_mary_ortiz_act1_iw5z7u",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230816_s0_mary_ortiz_act2_c3xkh3",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230816_s0_mary_ortiz_act3_6rti4q",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230816_s1_jeffery_bryant_act2_3x9cx1",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230816_s1_jeffery_bryant_act3_ln6bpy",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230817_s0_brittney_powell_act0_gpjfxe",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230817_s0_brittney_powell_act1_tdosac",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230817_s0_brittney_powell_act2_87vydu",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230817_s0_brittney_powell_act3_1t2she",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230817_s1_rebecca_ward_act0_jwnzwk",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230817_s1_rebecca_ward_act1_v7qxvk",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230818_s0_amy_padilla_act2_tcmqjj",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230818_s0_amy_padilla_act4_dq1iuq",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230818_s1_daniel_gregory_act0_mfziu6",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230821_s1_william_wilson_act0_y0uh8p",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230821_s1_william_wilson_act2_4pmg5k",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230821_s1_william_wilson_act3_gnf0bz",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230822_s0_kyle_parker_act0_8uuizk",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230822_s0_kyle_parker_act1_0t4wnw",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230822_s0_kyle_parker_act2_y3l7lv",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230822_s0_kyle_parker_act4_dqa50g",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230822_s1_joshua_rice_act0_b4rale",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230822_s1_joshua_rice_act3_mw83hw",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230822_s1_joshua_rice_act4_nud8gw",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230823_s0_evelyn_moody_act0_zkzw4v",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230823_s0_evelyn_moody_act1_s82p2e",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230823_s0_evelyn_moody_act2_scckao",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230823_s0_evelyn_moody_act3_agwz0y",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230823_s1_alison_riddle_act0_xf9eze",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230823_s1_alison_riddle_act1_ayav9z",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230823_s1_alison_riddle_act2_oetobg",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230823_s1_alison_riddle_act3_ij6e0r",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230823_s1_alison_riddle_act4_cj51l5",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230824_s0_kim_wilkins_act0_ymr6tw",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230824_s0_kim_wilkins_act4_vkjf3l",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230824_s1_jenna_farmer_act0_xx0xn9",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230824_s1_jenna_farmer_act1_q7ykv2",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230824_s1_jenna_farmer_act2_k23z0y",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230825_s0_carrie_robinson_act0_08nph3",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230825_s0_carrie_robinson_act1_kzs086",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230825_s0_carrie_robinson_act3_b7mbgc",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230825_s0_carrie_robinson_act4_uo8b2x",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230825_s1_alejandra_reynolds_act0_pbn5z4",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230825_s1_alejandra_reynolds_act1_5i0rcc",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230825_s1_alejandra_reynolds_act3_b3i6kj",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230825_s1_alejandra_reynolds_act4_qmtzl9",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230828_s0_kaylee_johnson_act0_h03kly",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230828_s0_kaylee_johnson_act1_svrk6s",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230828_s0_kaylee_johnson_act2_2ew9cq",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230828_s0_kaylee_johnson_act4_lt2qge",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230828_s1_omar_patterson_act0_gc76xs",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230828_s1_omar_patterson_act1_jtvh4v",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230828_s1_omar_patterson_act2_qvj1is",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230828_s1_omar_patterson_act3_8fvdhs",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230828_s1_omar_patterson_act4_seazrw",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230829_s0_ray_humphrey_act0_bqdgv9",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230829_s0_ray_humphrey_act1_24twv4",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230829_s0_ray_humphrey_act3_2xl28v",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230829_s1_angel_roberts_act0_ufwa0v",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230829_s1_angel_roberts_act1_pid42h",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230829_s1_angel_roberts_act3_7weiod",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230829_s1_angel_roberts_act4_nsvu15",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230830_s0_jason_vaughn_act1_wjd3ye",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230830_s1_christy_ramirez_act3_xb7h1m",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230901_s0_thomas_marks_act3_1a99i8",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230901_s1_hannah_brown_act1_tfcxk8",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230901_s1_hannah_brown_act3_2r6hss",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230906_s0_pam_nelson_act0_29c839",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230906_s0_pam_nelson_act1_qihxej",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230906_s0_pam_nelson_act3_0b72qt",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230906_s0_pam_nelson_act4_6st6k5",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230906_s1_ashley_owens_act0_jhib9w",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230907_s0_margaret_mccormick_act1_rwed0h",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230907_s0_margaret_mccormick_act3_zra054",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230907_s0_margaret_mccormick_act4_s9mmh0",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230907_s1_mary_cook_act1_hgs3yt",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230907_s1_mary_cook_act2_3nxql3",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230907_s1_mary_cook_act3_979xby",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230908_s0_joel_anderson_act1_qpe9b0",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230908_s0_joel_anderson_act2_cfyj2k",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230908_s0_joel_anderson_act3_4lnd3h",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230908_s0_joel_anderson_act4_b695jn",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230908_s1_danielle_pierce_act0_p1h27l",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230908_s1_danielle_pierce_act1_y2zcso",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230908_s1_danielle_pierce_act3_3pm96n",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230908_s1_danielle_pierce_act4_3twnu1",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230927_s0_zachary_price_act2_rk9hk8",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230927_s0_zachary_price_act3_u0z922",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230927_s0_zachary_price_act4_casc9i",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230927_s1_samantha_may_act1_428xjd",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230927_s1_samantha_may_act3_tidgnk",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230927_s1_samantha_may_act4_48becz",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230928_s0_grace_randolph_act3_090k3i",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230928_s0_grace_randolph_act4_j1cw74",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230928_s1_barbara_sandoval_act1_79yqea",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230928_s1_barbara_sandoval_act2_btx6gv",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230928_s1_barbara_sandoval_act3_3v1muu",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230928_s1_barbara_sandoval_act4_pr1raw",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230929_s0_samuel_campos_act0_vprj3h",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230929_s0_samuel_campos_act2_uxt33r",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230929_s0_samuel_campos_act3_o6q574",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230929_s0_samuel_campos_act4_5kbgah",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230929_s1_alan_burns_act0_06krf1",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230929_s1_alan_burns_act3_dxzzwb",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20230929_s1_alan_burns_act4_zch0c7",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231002_s0_benjamin_bailey_act0_k8w6gq",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231002_s0_benjamin_bailey_act2_k1957t",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231002_s0_benjamin_bailey_act3_foh43k",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231002_s0_benjamin_bailey_act4_4h4p54",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231002_s1_larry_thompson_act0_ypjx1g",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231002_s1_larry_thompson_act2_oyamz7",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231002_s1_larry_thompson_act3_lj6ene",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231002_s1_larry_thompson_act4_fi6ia3",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231003_s0_thomas_tanner_act3_sbdxpo",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231003_s1_allen_evans_act0_1w2b7b",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231003_s1_allen_evans_act2_7pj863",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231003_s1_allen_evans_act3_4xx4gr",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231003_s1_allen_evans_act4_cv3qh0",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231004_s0_corey_coleman_act0_rr7mz0",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231004_s0_corey_coleman_act2_8nhznh",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231004_s0_corey_coleman_act3_45q7f3",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231004_s0_corey_coleman_act4_270i8e",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231004_s1_ashley_reyes_act0_gzwj6y",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231004_s1_ashley_reyes_act2_25pwky",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231004_s1_ashley_reyes_act4_mhhxmg",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231005_s0_glenn_richardson_act0_ubz6ea",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231005_s0_glenn_richardson_act2_fwephr",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231005_s0_glenn_richardson_act3_hi1apl",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231005_s0_glenn_richardson_act4_bg6k8j",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231006_s0_david_vega_act0_6p16ou",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231006_s0_david_vega_act2_n6de6h",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231006_s0_david_vega_act3_eql8yh",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231006_s0_david_vega_act4_6bkz0c",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231006_s1_kirk_flowers_act0_hfjvo9",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231006_s1_kirk_flowers_act2_lx53pr",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231006_s1_kirk_flowers_act4_62iape",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231009_s0_clayton_bradley_act0_8iksyy",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231009_s0_clayton_bradley_act2_o6beth",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231009_s0_clayton_bradley_act3_0e6w6j",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231009_s1_patrick_hall_act0_mow3jx",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231009_s1_patrick_hall_act2_a92orm",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231009_s1_patrick_hall_act3_i0pz1j",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231009_s1_patrick_hall_act4_m3hjzg",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231010_s0_albert_hammond_act0_k4ikpb",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231010_s0_albert_hammond_act2_op7b8a",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231010_s0_albert_hammond_act3_wshdw5",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231010_s1_cheryl_johnson_act0_7geogn",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231010_s1_cheryl_johnson_act2_xssrc8",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231010_s1_cheryl_johnson_act3_fn3vci",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231011_s0_devon_norris_act0_1q00q5",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231011_s0_devon_norris_act3_pc8aac",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231011_s0_devon_norris_act4_pt4a8p",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231011_s1_daniel_kim_act0_czkjpc",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231011_s1_daniel_kim_act2_6lxp22",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231011_s1_daniel_kim_act3_j72s9x",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231011_s1_daniel_kim_act4_guulez",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231012_s1_johnathan_good_act0_jph686",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231012_s1_johnathan_good_act3_r33pvo",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231012_s1_johnathan_good_act4_jvtyeo",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231013_s0_shelley_jones_act0_86mz1k",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231013_s0_shelley_jones_act2_7g21c5",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231013_s1_lucas_flores_act0_fh8eql",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231013_s1_lucas_flores_act4_j0mhhv",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231023_s0_christopher_green_act0_xmkg1h",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231023_s0_christopher_green_act2_uqfh8o",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231023_s0_christopher_green_act3_y3ve5x",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231023_s0_christopher_green_act4_fzytyg",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231025_s1_alicia_drake_act0_vqu3n9",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231025_s1_alicia_drake_act2_ns2euv",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231025_s1_alicia_drake_act3_dja4ib",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231026_s0_arthur_byrd_act0_8yzivt",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231026_s0_arthur_byrd_act1_xqvggh",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231026_s0_arthur_byrd_act2_rl36dt",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231026_s0_arthur_byrd_act3_ju7xvg",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231026_s0_arthur_byrd_act4_gyd99i",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231026_s1_amy_rosales_act1_gw4r7y",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231026_s1_amy_rosales_act2_2a0ejg",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231026_s1_amy_rosales_act3_8zoku8",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231026_s1_amy_rosales_act4_m0nqli",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231027_s0_george_james_act0_geiicu",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231027_s0_george_james_act4_xnaxx4",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231027_s1_stacie_cross_act0_0ii1m7",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231027_s1_stacie_cross_act2_kijh3i",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231027_s1_stacie_cross_act3_xkxv6y",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231027_s1_stacie_cross_act4_1anme8",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231030_s0_angela_garcia_act2_wedtsu",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231030_s0_angela_garcia_act3_9mvz9c",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231030_s0_angela_garcia_act4_sqneyr",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231030_s1_allison_harris_act3_fe2ruo",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231030_s1_allison_harris_act4_n8ko8d",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231031_s0_jason_brown_act3_2h0n5a",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231031_s1_eric_dickerson_act2_4si35n",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231031_s1_eric_dickerson_act4_u8zs9t",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231101_s0_joshua_smith_act0_9obbs3",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231101_s0_joshua_smith_act3_xl7p9n",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231101_s1_dean_krause_act0_e3myru",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231101_s1_dean_krause_act2_zfclo4",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231101_s1_dean_krause_act3_682crw",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231101_s1_dean_krause_act4_1fmih5",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231102_s0_samuel_rogers_act3_680kij",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231102_s0_samuel_rogers_act4_m069p6",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231102_s1_trevor_riley_act4_01db8d",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231103_s1_erica_sims_act1_2cr1ms",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231103_s1_erica_sims_act3_vp6p7a",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231103_s1_erica_sims_act4_japnpv",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231106_s1_amanda_rodgers_act0_uu42ld",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231106_s1_amanda_rodgers_act2_snceed",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231106_s1_amanda_rodgers_act4_kli4b8",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231107_s0_amy_snow_act0_hi4pzu",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231107_s0_amy_snow_act2_rd02py",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231107_s0_amy_snow_act3_y044ox",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231107_s1_gregory_townsend_act0_8valif",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231107_s1_gregory_townsend_act2_h4udvj",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231107_s1_gregory_townsend_act3_pf21bg",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231107_s1_gregory_townsend_act4_2xpcxm",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231108_s0_nicholas_hicks_act0_g5hz4p",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231108_s0_nicholas_hicks_act2_fuuo13",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231108_s0_nicholas_hicks_act3_j7bheq",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231108_s0_nicholas_hicks_act4_fga6of",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231108_s1_kurt_young_act0_xjdx7y",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231108_s1_kurt_young_act2_g8p6we",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231108_s1_kurt_young_act3_hfomju",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231109_s0_janet_walsh_act0_tx6dli",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231109_s0_janet_walsh_act1_ch667b",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231109_s0_janet_walsh_act2_yjr1qh",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231109_s0_janet_walsh_act3_1uklre",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231109_s0_janet_walsh_act4_whrohp",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231110_s0_thomas_brown_act0_app64m",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231110_s0_thomas_brown_act1_ne6008",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231110_s0_thomas_brown_act2_y79qwk",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231110_s0_thomas_brown_act4_x3t73z",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231110_s1_jerry_shaffer_act1_f9viqk",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231110_s1_jerry_shaffer_act2_295gtc",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231110_s1_jerry_shaffer_act3_051bbw",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231117_s0_randy_martin_act0_gmuv89",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231117_s0_randy_martin_act1_uwz691",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231117_s0_randy_martin_act3_unetns",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231117_s0_randy_martin_act4_hernaf",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231117_s1_brooke_butler_act0_2stj2b",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231117_s1_brooke_butler_act1_n6qbu8",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231117_s1_brooke_butler_act2_yhi7zj",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231117_s1_brooke_butler_act3_ka03fn",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231117_s1_brooke_butler_act4_w8xkvt",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231120_s1_anna_chambers_act0_ozwnxp",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231120_s1_anna_chambers_act2_io7hdm",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231120_s1_anna_chambers_act3_8d840m",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231120_s1_anna_chambers_act4_bbrita",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231121_s0_alexandria_griffith_act0_945arb",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231121_s0_alexandria_griffith_act1_za20h3",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231121_s0_alexandria_griffith_act3_6rhdue",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231121_s1_christopher_martinez_act0_cj8p79",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231121_s1_christopher_martinez_act2_k0tjlc",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231122_s0_frank_hayden_act0_1wz6gh",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231122_s0_frank_hayden_act1_zqs91r",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231122_s0_frank_hayden_act2_rjtf5a",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231122_s0_frank_hayden_act4_d1pep2",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231122_s1_harold_copeland_act1_suxmfb",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231122_s1_harold_copeland_act2_k1ngjh",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231122_s1_harold_copeland_act3_tx1y5l",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231122_s1_harold_copeland_act4_jxdyqy",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231127_s0_steven_vang_act0_ajubls",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231127_s0_steven_vang_act3_p25237",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231127_s0_steven_vang_act4_mbwlha",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231127_s1_robyn_blackburn_act0_tzq7vv",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231127_s1_robyn_blackburn_act1_9uhvnc",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231127_s1_robyn_blackburn_act2_0d50c2",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231127_s1_robyn_blackburn_act3_t4abeq",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231128_s0_paul_nguyen_act0_3iqj71",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231128_s0_paul_nguyen_act1_5i49b8",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231128_s0_paul_nguyen_act2_thvxg9",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231128_s1_michael_vargas_act0_yvskcx",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231128_s1_michael_vargas_act2_16jyco",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231128_s1_michael_vargas_act3_yhtokg",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231128_s1_michael_vargas_act4_nrf2pr",
+    "split": "train",
+    "orig_split": "train"
+  },
+  {
+    "sequence_id": "20231129_s0_brittney_goodwin_act0_4n2i8x",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231129_s0_brittney_goodwin_act1_q5w3fs",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231129_s0_brittney_goodwin_act2_5v65nb",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231129_s0_brittney_goodwin_act3_es7voc",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231129_s1_dylan_jones_act0_4o5mmd",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231129_s1_dylan_jones_act1_w6uh3m",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231129_s1_dylan_jones_act2_9ctp9s",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231129_s1_dylan_jones_act3_rznb4r",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231129_s1_dylan_jones_act4_qz9ol4",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231130_s0_danielle_wu_act0_qgltbz",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231130_s0_danielle_wu_act2_yugj1m",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231130_s0_danielle_wu_act3_hpixqf",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231130_s0_danielle_wu_act4_re8xz8",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231130_s1_mary_barker_act0_v5jpt3",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231130_s1_mary_barker_act1_pkk8nb",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231130_s1_mary_barker_act3_i1lsvk",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231130_s1_mary_barker_act4_mgpfgc",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231201_s1_daniel_wiley_act0_ok1mm7",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231201_s1_daniel_wiley_act1_jsgb9x",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231201_s1_daniel_wiley_act2_9qypr0",
+    "split": "train",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20231201_s1_daniel_wiley_act4_jyipqj",
+    "split": "train",
+    "orig_split": "val"
+  }
+]

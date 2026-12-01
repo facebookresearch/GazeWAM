@@ -1,0 +1,7 @@
+This repository contains work copyright Meta Platforms, Inc. and affiliates and, in third_party/cosmos_framework, work copyright NVIDIA CORPORATION & AFFILIATES. Source notices are retained in each file.
+
+The majority of GazeWAM is licensed under CC-BY-NC, however portions of the project are available under separate license terms: https://github.com/NVIDIA/cosmos-framework is licensed under the OpenMDW-1.1 license. The CC-BY-NC license text is in LICENSE.
+
+The vendored Cosmos framework is licensed under OpenMDW-1.1, as declared in its source headers; the license text is in licenses/OpenMDW-1.1.txt, and third_party/PATCHES.md lists the local changes.
+
+NymeriaPlus terms are in licenses/NymeriaPlus_LICENSE.txt (non-audio content under CC BY-NC 4.0). No NymeriaPlus audio is used or redistributed. Cosmos3-Nano, Qwen3-VL and Wan2.2 weights are not redistributed here and are used under their own licenses.
