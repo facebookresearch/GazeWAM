@@ -1,6 +1,6 @@
 # Versions in the paper's environment of the packages this code imports.
 # PyTorch, CUDA and the FlashAttention builds are described in docs/MODELS.md.
-transformers==4.57.1
+transformers==5.10.1
 numpy==2.2.1
 av==8.1.0
 pyarrow==18.0.0
