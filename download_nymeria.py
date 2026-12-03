@@ -51,6 +51,12 @@ def main() -> None:
     p.add_argument("--official-manifest", type=Path, required=True)
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--verify-only", action="store_true")
+    p.add_argument(
+        "--sequences",
+        type=Path,
+        default=root / "data/sequences.json",
+        help="JSON list of the frozen sequences to download, e.g. data/sequences_test.json",
+    )
     a = p.parse_args()
     from gazewam_data.nymeria_public import (
         load_public_manifest,
@@ -59,9 +65,12 @@ def main() -> None:
     )
 
     manifest = load_public_manifest(a.official_manifest)
-    ids = {
+    frozen = {
         r["sequence_id"] for r in json.loads((root / "data/sequences.json").read_text())
     }
+    ids = {r["sequence_id"] for r in json.loads(a.sequences.read_text())}
+    if not ids <= frozen:
+        raise ValueError("--sequences lists sequences outside data/sequences.json")
     if not ids.issubset(manifest["sequences"]):
         raise ValueError("Official release is missing frozen sequences")
     artifacts = selected_artifacts(manifest, sequence_ids=ids)

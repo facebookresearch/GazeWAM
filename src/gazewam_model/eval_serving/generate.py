@@ -27,6 +27,7 @@ import json
 import logging
 import math
 import sys
+import tarfile
 from pathlib import Path
 from typing import Any
 
@@ -149,13 +150,42 @@ def shard_rows(
 
 
 def _resolve_sources(
-    rows: list[tuple[int, str, str]], records: list[tuple[str, int]]
+    rows: list[tuple[int, str, str]], dataset: Any
 ) -> list[tuple[int, str, str]]:
-    sources = {Path(source).name: source for source, _count in records}
-    missing = sorted({name for _i, _s, name in rows if name not in sources})
-    if missing:
-        raise ValueError(f"selection shards absent from dataset records: {missing[:5]}")
-    return [(index, sample_id, sources[name]) for index, sample_id, name in rows]
+    """Find the shard holding each selected sample.
+
+    The selections name the frozen test shards. A dataset rebuilt from NymeriaPlus
+    packs the same windows into differently numbered shards, so a sample missing
+    from its named shard is looked up by member name across the split's shards.
+    """
+    sources = {Path(source).name: source for source, _count in dataset.records}
+    members: dict[str, set[str]] = {}
+
+    def names(source: str) -> set[str]:
+        if source not in members:
+            with tarfile.open(dataset.stage_shard(source), "r") as archive:
+                members[source] = set(archive.getnames())
+        return members[source]
+
+    owners: dict[str, list[str]] | None = None
+    resolved = []
+    for index, sample_id, name in rows:
+        member = f"{sample_id}.npz"
+        source = sources.get(name)
+        if source is None or member not in names(source):
+            if owners is None:
+                owners = {}
+                for candidate, _count in dataset.records:
+                    for held in names(candidate):
+                        owners.setdefault(held, []).append(candidate)
+            found = owners.get(member, [])
+            if len(found) != 1:
+                raise ValueError(
+                    f"{member} is in {len(found)} shards of split {dataset.split!r}"
+                )
+            source = found[0]
+        resolved.append((index, sample_id, source))
+    return resolved
 
 
 def _roi_psnr(
@@ -452,7 +482,7 @@ def run() -> None:
     dataset = _make_dataset(
         args.dataset_root, config.model.config.vlm_config.tokenizer, args.split
     )
-    rows = _resolve_sources(rows, dataset.records)
+    rows = _resolve_sources(rows, dataset)
     init_output_dir(setup.output_dir)
     setup = disable_runtime_ema_for_frozen_config(setup)
     pipe = OmniInference.create(setup)

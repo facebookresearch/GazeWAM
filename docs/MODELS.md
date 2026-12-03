@@ -29,3 +29,12 @@ The motion encoder used by the motion metrics is stored as safetensors plus NPZ 
 ## GPU runtime
 
 The paper's runs used PyTorch 2.15 (development build), CUDA 13.3, transformers 4.57.1, transformer_engine, FlashAttention 2 and, on H100, FlashAttention 3. The code imports FlashAttention 3 as `flash_attn_3_nv` (the module name used by NVIDIA cosmos-framework); on A100 the framework uses FlashAttention 2. `python preflight.py --report outputs/runtime_preflight.json` records the local runtime and checks that the framework imports and the training runtime starts.
+
+The framework accepts FlashAttention 2 versions 2.7.0 to 2.8.3 (`third_party/cosmos_framework/model/attention/flash2/__init__.py`). With the PyPI PyTorch 2.15 build, flash-attn 2.8.3 compiles only as C++20: its `setup.py` sets `-std=c++17`, which PyTorch 2.15's headers do not accept. A working build from the flash-attn 2.8.3 source distribution:
+
+```sh
+sed -i 's/-std=c++17/-std=c++20/g' setup.py
+FLASH_ATTENTION_FORCE_BUILD=TRUE FLASH_ATTN_CUDA_ARCHS="80;90" MAX_JOBS=8 python -m pip install --no-build-isolation .
+```
+
+The CUDA compiler must match PyTorch's CUDA version (13.2 for `torch==2.15.0+cu132`); with the pip CUDA packages, install `nvidia-cuda-nvcc`, `nvidia-nvvm` and `nvidia-cuda-crt` at the same version (13.2.86), set `CUDA_HOME` to `site-packages/nvidia/cu13` and add `libcudart.so` there as a link to `libcudart.so.13`. Each parallel compile job needs several GB of memory.

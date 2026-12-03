@@ -21,7 +21,9 @@ In an intervention, the condition replaces the observed context gaze (yaw, pitch
 
 ## Scoring inputs
 
-Object-decision scorers need, per part, a directory `$GAZE_EVAL_DIR` with the Stage A sidecars of the test sequences (`sidecar/SEQUENCE.tar`), the R5 object tables (`r5/SEQUENCE/{instances.json,scene_objects.parquet,3dbb.parquet}`), `strict_records.parquet` from `data/datasets/GROUP/index/` and the hand-eye calibration `data/handeye_GROUP.json` copied to `handeye.json`; `$STRICTV_SELECTION` names the part's selection. `configs/eval_paths.example.json` and `configs/motion_parts.example.json` are templates for the settings passed with `--settings`.
+Object-decision scorers need, per part, a directory `$GAZE_EVAL_DIR` with the Stage A sidecars of the test sequences (`sidecar/SEQUENCE.tar`), the R5 object tables (`r5/SEQUENCE/{instances.json,scene_objects.parquet,3dbb.parquet}`), `strict_records.parquet` from `data/datasets/GROUP/index/` and the hand-eye calibration `data/handeye_GROUP.json` copied to `handeye.json`; `$STRICTV_SELECTION` names the part's selection. In a dataset rebuilt from NymeriaPlus (`docs/DATA.md`), the sidecars are `work/stage_a/sidecar/test/SEQUENCE.tar` and the object tables are in `assets/r5/sequences/SEQUENCE/objects/`. `configs/eval_paths.example.json` and `configs/motion_parts.example.json` are templates for the settings passed with `--settings`.
+
+The video features use three public weight files, checked against the SHA-256 in `ARTIFACTS.json`: I3D `i3d_torchscript.pt` (StyleGAN-V; also on Hugging Face as `flateon/FVD-I3D-torchscript`), the pytorch-fid Inception `pt_inception-2015-12-05-6726825d.pth` and the torchvision AlexNet `alexnet-owt-7be5be79.pth`.
 
 ```sh
 python score.py SCORER --settings configs/eval_paths.json -- ARGS

@@ -1,5 +1,5 @@
 {
-  "status": "template; review actual official zip member names before use",
+  "status": "member names of the official NymeriaPlus v1.0 archives",
   "members": [
     {"artifact_key": "metadata_json", "member": null, "destination": "metadata.json"},
     {"artifact_key": "recording_head_data_data_vrs", "member": null, "destination": "recording_head/data/data.vrs"},

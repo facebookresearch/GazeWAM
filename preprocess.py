@@ -27,10 +27,9 @@ STAGES = {
 }
 
 
-def generate_labels(root: Path, r5: Path, work: Path) -> None:
+def generate_labels(sequences: list[dict], r5: Path, work: Path) -> None:
     from gazewam_data.labels import inputs, refined_labels, strict_labels
 
-    sequences = json.loads((root / "data/sequences.json").read_text())
     inputs.LOCAL = str(work / "objects")
     for row in sequences:
         if row["split"] != "train":
@@ -63,15 +62,22 @@ def main() -> None:
     args, trailing = parser.parse_known_args()
     os.environ["GAZEWAM_R5_ROOT"] = str(args.r5_root.resolve())
     os.environ["NYMERIA_RAW_ROOT"] = str(args.raw_root.resolve())
+    if args.stage in ("r5", "labels"):
+        # The later stages take their own --sequences, so it is parsed only here.
+        listing = argparse.ArgumentParser()
+        listing.add_argument(
+            "--sequences", type=Path, default=root / "data/sequences.json"
+        )
+        sequences = json.loads(listing.parse_args(trailing).sequences.read_text())
     if args.stage == "labels":
-        generate_labels(root, args.r5_root, args.work_root)
+        generate_labels(sequences, args.r5_root, args.work_root)
         return
     if args.stage == "r5":
         from gazewam_data.r5_builder import build_r5_sequence
 
         catalog = json.loads((args.raw_root / "source_catalog.json").read_text())
         manifest_rows = []
-        for row in json.loads((root / "data/sequences.json").read_text()):
+        for row in sequences:
             seq = row["sequence_id"]
             build_r5_sequence(
                 sequence_id=seq,

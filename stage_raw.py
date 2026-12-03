@@ -51,11 +51,17 @@ def main() -> None:
         required=True,
         help="Reviewed per-artifact source-member and destination mapping",
     )
+    p.add_argument(
+        "--sequences",
+        type=Path,
+        default=root / "data/sequences.json",
+        help="JSON list of the sequences to stage",
+    )
     a = p.parse_args()
     catalog = json.loads((a.raw_root / "source_catalog.json").read_text())
     layout = json.loads(a.layout.read_text())
     records = []
-    for sequence in json.loads((root / "data/sequences.json").read_text()):
+    for sequence in json.loads(a.sequences.read_text()):
         seq = sequence["sequence_id"]
         for rule in layout["members"]:
             key = rule["artifact_key"]

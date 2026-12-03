@@ -8,11 +8,11 @@ version = "0.1.0rc1"
 description = "GazeWAM: a world action model that reads the wearer's eye gaze"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = ["numpy==2.2.1", "torch", "transformers==4.57.1", "omegaconf==2.2.3", "safetensors", "hydra-core", "einops", "qwen-vl-utils==0.0.14"]
+dependencies = ["numpy==2.2.1", "torch", "torchvision", "transformers==4.57.1", "omegaconf==2.2.3", "safetensors", "hydra-core", "einops", "qwen-vl-utils==0.0.14", "av", "opencv-python-headless", "Pillow", "pyarrow==18.0.0", "diffusers==0.32.2", "pydantic==2.12.4", "webdataset==0.2.111", "loguru", "cattrs", "tyro", "termcolor", "pytz", "nvidia-ml-py", "iopath", "boto3", "trimesh", "wandb"]
 
 [project.optional-dependencies]
-eval = ["scipy", "pyarrow==18.0.0", "torchvision", "lpips==0.1.4", "clean-fid==0.1.35"]
-preprocess = ["pyarrow==18.0.0", "opencv-python", "Pillow", "av", "projectaria-tools", "pymomentum", "scipy"]
+eval = ["scipy==1.16.1", "lpips==0.1.4", "clean-fid==0.1.35"]
+preprocess = ["projectaria-tools", "scipy==1.16.1"]
 
 [tool.setuptools.packages.find]
 where = ["src", "third_party"]

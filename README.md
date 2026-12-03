@@ -23,12 +23,13 @@ Python 3.12. Install the package with its dependencies, then run the checks:
 
 ```sh
 python -m pip install -e '.[eval,preprocess]'
+python -m pip install --no-deps pymomentum-cpu==0.1.115.post0 pymomentum-core==0.1.115.post0
 python verify_release.py
 python -m unittest discover -s tests -v
 python preflight.py --report outputs/runtime_preflight.json
 ```
 
-`environment/requirements-reference.txt` lists the package versions of the paper's environment. On H100 the FlashAttention 3 build must import as `flash_attn_3_nv`; on A100 the framework uses FlashAttention 2 (`docs/MODELS.md`).
+`pymomentum-cpu` reads the MHR body files when the dataset is rebuilt; it pins an older PyTorch, hence `--no-deps`. `environment/requirements-reference.txt` lists the package versions of the paper's environment. Sampling and training also need FlashAttention: on H100 the FlashAttention 3 build must import as `flash_attn_3_nv`; on A100 the framework uses FlashAttention 2; training also needs `transformer_engine` (`docs/MODELS.md`).
 
 ## Downloads
 
@@ -43,10 +44,10 @@ The release files are hosted at [huggingface.co/facebook/GazeWAM](https://huggin
 ## Data
 
 1. Download the frozen payload (Downloads) and extract it (labels and dataset contracts): `python extract_dataset.py --archive artifacts/gazewam_frozen_data_v1.zip`.
-2. Obtain NymeriaPlus through the official provider with your own download manifest and run `python download_nymeria.py --official-manifest manifest.json --output assets/raw`. Sizes and SHA-1 are checked against the manifest and the 462 preview videos against `data/preview_manifest.json`.
-3. Prepare the dataset shards: `python prepare_dataset.py --group main --source-root SOURCE --output-root assets/main` and the same for `--group loc0405`; `--split test` prepares only the evaluation shards. Every source shard is checked against `data/datasets/*/shards.json`.
+2. Obtain NymeriaPlus through the official provider with your own download manifest and run `python download_nymeria.py --official-manifest manifest.json --output assets/raw`. Sizes and SHA-1 are checked against the manifest and the 462 preview videos against `data/preview_manifest.json`. For evaluation only, add `--sequences data/sequences_test.json` to download the 79 test sequences.
+3. Rebuild the dataset shards from the raw files with `stage_raw.py` and `preprocess.py` (`docs/DATA.md`, "Rebuilding from the official NymeriaPlus release").
 
-`docs/DATA.md` describes the pools, the evaluation sets and how to rebuild the dataset from the raw NymeriaPlus files.
+`docs/DATA.md` describes the pools, the evaluation sets and every rebuild step.
 
 ## Training
 
