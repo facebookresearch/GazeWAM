@@ -6,7 +6,7 @@ av==8.1.0
 pyarrow==18.0.0
 omegaconf==2.2.3
 einops==0.8.2
-diffusers==0.32.2
+diffusers==0.38.0
 safetensors==0.7.0
 huggingface-hub==0.35.3
 qwen-vl-utils==0.0.14
