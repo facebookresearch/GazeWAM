@@ -1,6 +1,6 @@
 {
   "gazewam": {
-    "status": "exported and verified; to be uploaded to Hugging Face after acceptance (about 63 GB)",
+    "status": "Hugging Face facebook/GazeWAM, gazewam_ema_v1/ (coming soon; about 63 GB)",
     "configuration": "configs/gazewam.toml",
     "format": "gazewam_ema_v1",
     "ema_tensor_count": 1171,
@@ -9,7 +9,7 @@
     "url": null
   },
   "motion_encoder": {
-    "status": "included (artifacts/weights/motion_encoder)",
+    "status": "Hugging Face facebook/GazeWAM, motion_encoder/ (coming soon)",
     "format": "safetensors_npz_json",
     "files": {
       "config.json": "5871c7245721babb77faaf1431bde3d06b44df3c21ffea4f2b0410fa418a05ee",

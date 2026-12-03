@@ -2,8 +2,8 @@
   "NYMERIA_WDS_ROOT": "../assets/main",
   "NYMERIA_RAW_ROOT": "../assets/raw",
   "WAN_VAE_PATH": "../assets/Wan2.2_VAE.pth",
-  "TOKENIZER_PATH": "../assets/qwen_tokenizer",
-  "QWEN_VLM_PATH": "../assets/qwen_visual",
+  "TOKENIZER_PATH": "../assets/Qwen3-VL-8B-Instruct",
+  "QWEN_VLM_PATH": "../assets/Qwen3-VL-8B-Instruct",
   "BASE_CHECKPOINT_PATH": "../assets/cosmos3_nano_dcp",
   "NYMERIA_PREVIEW_MANIFEST": "../data/preview_manifest.json"
 }

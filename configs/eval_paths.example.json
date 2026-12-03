@@ -1,5 +1,5 @@
 {
-  "GAZE_EVAL_DIR": "assets/scoring/strictv",
+  "GAZE_EVAL_DIR": "assets/scoring/main",
   "STRICTV_SELECTION": "data/selections/nymeria_gaze_intent_selection_strictv_test_v1.json",
   "WORKERS": "6",
   "STEP": "000010000",

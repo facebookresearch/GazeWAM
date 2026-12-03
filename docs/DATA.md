@@ -41,20 +41,47 @@ Every selection row keeps its original `output_index`; sampling seeds are derive
 
 ## Rebuilding from the official NymeriaPlus release
 
-1. `download_nymeria.py --official-manifest MANIFEST --output assets/raw` downloads the required artifacts of the 462 sequences from your own accepted NymeriaPlus download manifest (official size and SHA-1 are checked; the 462 preview videos must match `data/preview_manifest.json`; audio is not downloaded).
+1. `download_nymeria.py --official-manifest nymeria_plus_download_urls.json --output assets/raw` downloads the required artifacts of the 462 sequences with your own NymeriaPlus download file (README, step 2; official size and SHA-1 are checked; the 462 preview videos must match `data/preview_manifest.json`; audio is not downloaded).
 2. `stage_raw.py --raw-root assets/raw --output-root work/raw --layout configs/raw_layout.example.json` extracts the declared members of the NymeriaPlus v1.0 archives into `work/raw/SEQUENCE/`, rejecting path escapes and conflicting files.
 3. `preprocess.py r5 --r5-root assets/r5 --raw-root assets/raw --work-root work/raw` builds the R5 sequence tables and timing.
 4. `preprocess.py labels --r5-root assets/r5 --raw-root assets/raw --work-root work/labels` rebuilds the training labels into `work/labels/out_ctx` (strict) and `out_ctx3` (refined). Test labels are taken from the frozen payload.
 5. `preprocess.py windows ... --strict-dir ... --refined-dir ... --rgb-dir ... --sequences data/sequences_GROUP.json --output-dir work/windows` builds window lists, flags and cells; test windows are restricted to `data/test_windows.json`.
 6. `preprocess.py stage-a ... --windows-root work/windows --sequences data/sequences_GROUP.json --output-root work/stage_a` builds every field except the video latents.
-7. `torchrun ... preprocess.py latents ... --stage-a-root work/stage_a --sequences data/sequences_GROUP.json --wan-vae-path assets/Wan2.2_VAE.pth --output-root assets/rebuilt` encodes the Wan2.2 latents and writes the shards.
-8. `preprocess.py finalize ... --output-root assets/rebuilt --stage-a-root work/stage_a --windows-root work/windows --wan-vae-path assets/Wan2.2_VAE.pth --sequences data/sequences_GROUP.json` writes the pool metadata and indexes.
+7. `torchrun ... preprocess.py latents ... --stage-a-root work/stage_a --sequences data/sequences_GROUP.json --wan-vae-path assets/Wan2.2_VAE.pth --output-root $PWD/assets/GROUP` encodes the Wan2.2 latents and writes the shards.
+8. `preprocess.py finalize ... --output-root $PWD/assets/GROUP --stage-a-root work/stage_a --windows-root work/windows --wan-vae-path assets/Wan2.2_VAE.pth --sequences data/sequences_GROUP.json` writes the pool metadata and indexes.
 
-Steps 1–4 process all 462 sequences of `data/sequences.json`; `--sequences FILE` restricts them to a list in the same format. In steps 5–8, `...` stands for the `--r5-root`, `--raw-root` and `--work-root` arguments of step 4. Run them once per group, with a separate output root for each: `data/sequences_main.json` (441 sequences: all training and the main test sequences) and `data/sequences_loc0405.json` (21 test sequences). For evaluation only, steps 1–3 take `--sequences data/sequences_test.json` (the 79 test sequences), step 4 is skipped, and steps 5–8 take `data/sequences_main_test.json` (58 main test sequences) and `data/sequences_loc0405.json`. `--strict-dir` and `--refined-dir` must hold one file per listed sequence: the rebuilt training labels plus the frozen test labels in `data/labels/GROUP/out_ctx` and `out_ctx3` (the frozen directories also hold the training labels, for comparison with the rebuilt ones). `--rgb-dir` holds `SEQUENCE.parquet` copies of `assets/r5/sequences/SEQUENCE/rgb_frames.parquet`. Give `--output-root` as an absolute path: shards are recorded under the given path, and training joins relative paths to the dataset root again.
+Steps 1–4 process all 462 sequences of `data/sequences.json`; `--sequences FILE` restricts them to a list in the same format. In steps 5–8, `...` stands for the `--r5-root`, `--raw-root` and `--work-root` arguments of step 4. Run them once per group, with a separate output root for each: `data/sequences_main.json` (441 sequences: all training and the main test sequences) and `data/sequences_loc0405.json` (21 test sequences). `--strict-dir` and `--refined-dir` must hold one file per listed sequence: the rebuilt training labels plus the frozen test labels in `data/labels/GROUP/out_ctx` and `out_ctx3` (the frozen directories also hold the training labels, for comparison with the rebuilt ones). `--rgb-dir` holds `SEQUENCE.parquet` copies of `assets/r5/sequences/SEQUENCE/rgb_frames.parquet`. Give `--output-root` as an absolute path: shards are recorded under the given path, and training joins relative paths to the dataset root again.
 
 The Loc_04/05 sequences were recorded at about 15 FPS with 30 Hz gaze. Build them with `--low-fps-repeat-frames --decimate-30hz-gaze` (Stage A), `--allow-repeat-frames --stage-a-revision gaze_intent_stage_a_v1_20261003+lowfps_repeat_34ms+gaze_30hz_keep_every_3rd --cache-protocol nymeria_cosmos3_wan22_r5_21_480p16_gaze_intent_loc0405_v1` (latents) and `--low-fps-repeat-frames --decimate-30hz-gaze --cache-protocol nymeria_cosmos3_wan22_r5_21_480p16_gaze_intent_loc0405_v1` (finalize), as recorded in `data/datasets/loc0405/metadata_template.json`.
 
 R5 tables built locally record local source paths, so their provenance fingerprints differ from those embedded in the frozen shards; compare numerical arrays, pool membership and order against the frozen dataset before training on a rebuilt copy. The evaluation selections name the frozen test shards; a rebuild packs the published test windows into differently numbered shards, and `sample.py` finds each selected sample by its id among the shards of the requested split.
+
+### Rebuilding the test set
+
+The evaluation needs only the 79 test sequences (`data/sequences_test.json`, downloaded in step 1 with `--sequences data/sequences_test.json`). Their labels come from the frozen payload, so step 4 is skipped. Run from the repository root:
+
+```sh
+python stage_raw.py --raw-root assets/raw --output-root work/raw --layout configs/raw_layout.example.json \
+  --sequences data/sequences_test.json
+python preprocess.py r5 --r5-root assets/r5 --raw-root assets/raw --work-root work/raw \
+  --sequences data/sequences_test.json
+
+G=main; SEQ=data/sequences_main_test.json; W=work/$G
+C="--r5-root assets/r5 --raw-root assets/raw --work-root $W"
+mkdir -p $W/rgb
+for S in $(python -c "import json, sys; print(*[r['sequence_id'] for r in json.load(open(sys.argv[1]))])" $SEQ); do
+  cp assets/r5/sequences/$S/rgb_frames.parquet $W/rgb/$S.parquet
+done
+python preprocess.py windows $C --strict-dir data/labels/$G/out_ctx --refined-dir data/labels/$G/out_ctx3 \
+  --rgb-dir $W/rgb --sequences $SEQ --output-dir $W/windows
+python preprocess.py stage-a $C --windows-root $W/windows --sequences $SEQ --output-root $W/stage_a
+torchrun --nproc_per_node=8 preprocess.py latents $C --stage-a-root $W/stage_a --sequences $SEQ \
+  --wan-vae-path assets/Wan2.2_VAE.pth --output-root $PWD/assets/$G
+python preprocess.py finalize $C --output-root $PWD/assets/$G --stage-a-root $W/stage_a \
+  --windows-root $W/windows --wan-vae-path assets/Wan2.2_VAE.pth --sequences $SEQ
+```
+
+Then run the block from `G=` on again with `G=loc0405; SEQ=data/sequences_loc0405.json`, adding the Loc_04/05 flags above to the `stage-a`, `latents` and `finalize` commands. Set `--nproc_per_node` to the number of GPUs (plain `python` works on one GPU). The result is `assets/main` and `assets/loc0405`, the `--dataset-root` of `sample.py`; `work/GROUP/stage_a` also holds the sidecars the scorers read (`docs/EVALUATION.md`).
 
 ## License
 

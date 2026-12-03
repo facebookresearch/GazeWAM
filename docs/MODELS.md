@@ -16,7 +16,7 @@ Code: `src/gazewam_model/models/gazewam_network.py` (network), `gazewam_model.py
 | --- | --- | --- |
 | `BASE_CHECKPOINT_PATH` | Cosmos3-Nano base checkpoint in DCP format (training only) | `python convert_base_checkpoint.py -o assets/cosmos3_nano_dcp --checkpoint-path Cosmos3-Nano` converts the public `nvidia/Cosmos3-Nano` release (revision `03c14e74a6dd` or later; the transformer and vision-encoder files are unchanged across revisions) with the framework's converter. It downloads with `uvx hf download`, so it needs `uv` and network access, or pass a local snapshot. |
 | `WAN_VAE_PATH` | `Wan2.2_VAE.pth` from `Wan-AI/Wan2.2-TI2V-5B` | SHA-256 `20eb789667fa5e60e7516bf509512f6cb61f01b0aa0695eadaea930c13892b36`. |
-| `TOKENIZER_PATH` | Qwen3-VL-8B-Instruct processor files | Directory with `tokenizer.json`, `vocab.json`, `merges.txt`, `chat_template.json`, `preprocessor_config.json`. |
+| `TOKENIZER_PATH` | Qwen3-VL-8B-Instruct processor files | The `Qwen/Qwen3-VL-8B-Instruct` download (the same directory as `QWEN_VLM_PATH`); the processor reads `tokenizer.json`, `vocab.json`, `merges.txt`, `chat_template.json` and `preprocessor_config.json`. |
 | `QWEN_VLM_PATH` | Full `Qwen/Qwen3-VL-8B-Instruct` directory | Training loads only its ViT (`visual.*`) weights; the reasoner weights come from the base checkpoint. Inference restores every weight from the GazeWAM checkpoint but needs the directory to build the model. |
 | `NYMERIA_WDS_ROOT`, `NYMERIA_RAW_ROOT`, `NYMERIA_PREVIEW_MANIFEST` | Prepared dataset, NymeriaPlus raw files, `data/preview_manifest.json` | See `docs/DATA.md`. The preview videos are needed for the gaze crops. |
 
