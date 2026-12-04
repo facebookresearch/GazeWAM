@@ -50,8 +50,15 @@ def load_public_manifest(path: str | Path) -> dict[str, Any]:
 def validate_public_manifest(value: object) -> dict[str, Any]:
     if not isinstance(value, dict):
         raise TypeError("NymeriaPlus manifest must be a JSON object")
-    if not isinstance(value.get("sequence_config"), dict):
-        raise ValueError("manifest is missing sequence_config")
+    # The same page also offers the download file of the original Nymeria release.
+    config = value.get("sequence_config")
+    name = config.get("dataset_name") if isinstance(config, dict) else None
+    if name != "NymeriaPlus":
+        raise ValueError(
+            f"not a NymeriaPlus download file (dataset_name: {name!r}): download "
+            "nymeria_plus_download_urls.json for NymeriaPlus, not the file of the original "
+            "Nymeria release, from https://www.projectaria.com/datasets/nymeria/"
+        )
     if not isinstance(value.get("sequences"), dict):
         raise ValueError("manifest is missing sequences")
     return value
@@ -67,7 +74,12 @@ def selected_artifacts(
         if sequence_ids is not None and sequence_id not in sequence_ids:
             continue
         entries = sequences[sequence_id]
-        for artifact_key in sorted(selected_keys & entries.keys()):
+        missing = selected_keys - entries.keys()
+        if missing:
+            raise ValueError(
+                f"{sequence_id}: the download file lacks {sorted(missing)}"
+            )
+        for artifact_key in sorted(selected_keys):
             entry = entries[artifact_key]
             artifacts.append(
                 PublicArtifact(

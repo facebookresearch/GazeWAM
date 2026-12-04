@@ -34,7 +34,7 @@ python -m unittest discover -s tests      # 25 CPU tests
 
 | What | Where | Put it at |
 | --- | --- | --- |
-| NymeriaPlus v1.0 (raw data) | [projectaria.com/datasets/nymeria](https://www.projectaria.com/datasets/nymeria/), "Download the dataset": accept the license and save your personal download file `nymeria_plus_download_urls.json` | fetched in step 3 |
+| NymeriaPlus v1.0 (raw data) | [projectaria.com/datasets/nymeria](https://www.projectaria.com/datasets/nymeria/), "Download the dataset": accept the license and save your personal download file for **NymeriaPlus**, `nymeria_plus_download_urls.json` (not the file of the original Nymeria release). It only lists download links; step 3 fetches the files GazeWAM needs | fetched in step 3 |
 | GazeWAM weights, frozen data, motion encoder | [huggingface.co/facebook/GazeWAM](https://huggingface.co/facebook/GazeWAM) (coming soon; accept the license on the page) | `assets/gazewam/` |
 | Qwen3-VL-8B-Instruct | [Qwen/Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) | `assets/Qwen3-VL-8B-Instruct/` |
 | Wan2.2 VAE | `Wan2.2_VAE.pth` from [Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B) | `assets/Wan2.2_VAE.pth` |
