@@ -1,0 +1,397 @@
+[
+  {
+    "sequence_id": "20230719_s0_shane_smith_act1_fuugcm",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230719_s0_shane_smith_act2_eooqs5",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230719_s0_shane_smith_act3_sfxa5j",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230720_s0_robert_ballard_act1_kdpfj8",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230720_s0_robert_ballard_act2_qf6btf",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230720_s0_robert_ballard_act3_4j92fn",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230720_s0_robert_ballard_act4_k3tu8l",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230721_s0_mitchell_mcdonald_act0_7q34xb",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230721_s0_mitchell_mcdonald_act2_9dgqpv",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230721_s0_mitchell_mcdonald_act3_k11m1g",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230721_s1_david_ramirez_act3_e90ru8",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230803_s0_robert_howard_act1_bs6pug",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230803_s0_robert_howard_act4_e29s94",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230828_s0_kaylee_johnson_act0_h03kly",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230828_s0_kaylee_johnson_act1_svrk6s",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230828_s0_kaylee_johnson_act2_2ew9cq",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230828_s0_kaylee_johnson_act4_lt2qge",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230828_s1_omar_patterson_act0_gc76xs",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230828_s1_omar_patterson_act1_jtvh4v",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230828_s1_omar_patterson_act2_qvj1is",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230828_s1_omar_patterson_act3_8fvdhs",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230828_s1_omar_patterson_act4_seazrw",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230829_s0_ray_humphrey_act0_bqdgv9",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230829_s0_ray_humphrey_act1_24twv4",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230829_s0_ray_humphrey_act3_2xl28v",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230829_s1_angel_roberts_act0_ufwa0v",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230829_s1_angel_roberts_act1_pid42h",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230829_s1_angel_roberts_act3_7weiod",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230829_s1_angel_roberts_act4_nsvu15",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231030_s0_angela_garcia_act2_wedtsu",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231030_s0_angela_garcia_act3_9mvz9c",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231030_s0_angela_garcia_act4_sqneyr",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231030_s1_allison_harris_act3_fe2ruo",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231030_s1_allison_harris_act4_n8ko8d",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231031_s0_jason_brown_act3_2h0n5a",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231031_s1_eric_dickerson_act2_4si35n",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231031_s1_eric_dickerson_act4_u8zs9t",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231101_s0_joshua_smith_act0_9obbs3",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231101_s0_joshua_smith_act3_xl7p9n",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231101_s1_dean_krause_act0_e3myru",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231101_s1_dean_krause_act2_zfclo4",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231101_s1_dean_krause_act3_682crw",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231101_s1_dean_krause_act4_1fmih5",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231102_s0_samuel_rogers_act3_680kij",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231102_s0_samuel_rogers_act4_m069p6",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231102_s1_trevor_riley_act4_01db8d",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231103_s1_erica_sims_act1_2cr1ms",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231103_s1_erica_sims_act3_vp6p7a",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231103_s1_erica_sims_act4_japnpv",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231117_s0_randy_martin_act0_gmuv89",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231117_s0_randy_martin_act1_uwz691",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231117_s0_randy_martin_act3_unetns",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231117_s0_randy_martin_act4_hernaf",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231117_s1_brooke_butler_act0_2stj2b",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231117_s1_brooke_butler_act1_n6qbu8",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231117_s1_brooke_butler_act2_yhi7zj",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231117_s1_brooke_butler_act3_ka03fn",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20231117_s1_brooke_butler_act4_w8xkvt",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230607_s0_james_johnson_act0_e72nhq",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230607_s0_james_johnson_act1_7xwm28",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230607_s0_james_johnson_act3_ifj2gc",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230607_s1_barbara_wheeler_act0_cvxtsi",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230607_s1_barbara_wheeler_act1_nkg6zo",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230607_s1_barbara_wheeler_act4_5adv12",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230609_s0_angela_harrell_act3_rk26s0",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230609_s0_angela_harrell_act4_egucf6",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230609_s1_heather_becker_act0_pxfo7n",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230609_s1_heather_becker_act1_jkyybw",
+    "split": "test",
+    "orig_split": "test"
+  },
+  {
+    "sequence_id": "20230612_s0_jason_smith_act0_perjr7",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230612_s0_jason_smith_act1_vu03d2",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230612_s0_jason_smith_act2_yf5id3",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230612_s0_jason_smith_act3_c6na21",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230612_s0_jason_smith_act4_r35kbc",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230612_s1_christina_jones_act0_u2r0z8",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230612_s1_christina_jones_act1_ixxtbh",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230613_s0_virginia_rivera_act0_b6hopn",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230613_s0_virginia_rivera_act1_i7nw11",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230613_s0_virginia_rivera_act3_oc60s5",
+    "split": "test",
+    "orig_split": "val"
+  },
+  {
+    "sequence_id": "20230613_s0_virginia_rivera_act4_7gekom",
+    "split": "test",
+    "orig_split": "val"
+  }
+]

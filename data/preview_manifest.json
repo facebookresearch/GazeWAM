@@ -1,0 +1,2312 @@
+{
+  "NymeriaPlus_v1.0_20230614_s0_elizabeth_sandoval_act0_bzf7du_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230614_s0_elizabeth_sandoval_act0_bzf7du/NymeriaPlus_v1.0_20230614_s0_elizabeth_sandoval_act0_bzf7du_preview_rgb.mp4",
+    "sha1": "6bc3d64364a1596e679a85b19429be8e621c2eb6",
+    "sequence_id": "20230614_s0_elizabeth_sandoval_act0_bzf7du"
+  },
+  "NymeriaPlus_v1.0_20230614_s0_elizabeth_sandoval_act2_xff5r9_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230614_s0_elizabeth_sandoval_act2_xff5r9/NymeriaPlus_v1.0_20230614_s0_elizabeth_sandoval_act2_xff5r9_preview_rgb.mp4",
+    "sha1": "8051a65e5cabe20e900f663ac2dca3d79c3a9783",
+    "sequence_id": "20230614_s0_elizabeth_sandoval_act2_xff5r9"
+  },
+  "NymeriaPlus_v1.0_20230614_s1_matthew_harper_act0_e1qur5_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230614_s1_matthew_harper_act0_e1qur5/NymeriaPlus_v1.0_20230614_s1_matthew_harper_act0_e1qur5_preview_rgb.mp4",
+    "sha1": "12cd9e330c225535f8f32c049ddce399661c97ac",
+    "sequence_id": "20230614_s1_matthew_harper_act0_e1qur5"
+  },
+  "NymeriaPlus_v1.0_20230614_s1_matthew_harper_act1_cimupu_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230614_s1_matthew_harper_act1_cimupu/NymeriaPlus_v1.0_20230614_s1_matthew_harper_act1_cimupu_preview_rgb.mp4",
+    "sha1": "8d45a34a02f6f11412761b45fa2e5785bae01d4c",
+    "sequence_id": "20230614_s1_matthew_harper_act1_cimupu"
+  },
+  "NymeriaPlus_v1.0_20230615_s0_dawn_heath_act1_9s9e13_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230615_s0_dawn_heath_act1_9s9e13/NymeriaPlus_v1.0_20230615_s0_dawn_heath_act1_9s9e13_preview_rgb.mp4",
+    "sha1": "6102d301444ef7550ae926d8ab04ce8c4981efc2",
+    "sequence_id": "20230615_s0_dawn_heath_act1_9s9e13"
+  },
+  "NymeriaPlus_v1.0_20230615_s0_dawn_heath_act2_q8e6lr_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230615_s0_dawn_heath_act2_q8e6lr/NymeriaPlus_v1.0_20230615_s0_dawn_heath_act2_q8e6lr_preview_rgb.mp4",
+    "sha1": "cfca6960dc6b48b302f3162b4a4bddb7633de349",
+    "sequence_id": "20230615_s0_dawn_heath_act2_q8e6lr"
+  },
+  "NymeriaPlus_v1.0_20230615_s0_dawn_heath_act3_k68qig_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230615_s0_dawn_heath_act3_k68qig/NymeriaPlus_v1.0_20230615_s0_dawn_heath_act3_k68qig_preview_rgb.mp4",
+    "sha1": "b3c5a222ac7f5eea8965ea6434e61e64a94b9d53",
+    "sequence_id": "20230615_s0_dawn_heath_act3_k68qig"
+  },
+  "NymeriaPlus_v1.0_20230615_s1_vincent_bell_act0_s0kg0n_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230615_s1_vincent_bell_act0_s0kg0n/NymeriaPlus_v1.0_20230615_s1_vincent_bell_act0_s0kg0n_preview_rgb.mp4",
+    "sha1": "41792f4011bb3e64e39615e5b7439779d7390726",
+    "sequence_id": "20230615_s1_vincent_bell_act0_s0kg0n"
+  },
+  "NymeriaPlus_v1.0_20230616_s1_michael_griffin_act0_g5u8n8_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230616_s1_michael_griffin_act0_g5u8n8/NymeriaPlus_v1.0_20230616_s1_michael_griffin_act0_g5u8n8_preview_rgb.mp4",
+    "sha1": "dd13d8b9d7a44229c6c0a3543f69787a0d291828",
+    "sequence_id": "20230616_s1_michael_griffin_act0_g5u8n8"
+  },
+  "NymeriaPlus_v1.0_20230619_s1_eric_martin_act0_oeiu1g_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230619_s1_eric_martin_act0_oeiu1g/NymeriaPlus_v1.0_20230619_s1_eric_martin_act0_oeiu1g_preview_rgb.mp4",
+    "sha1": "1042bb45b9818a576377c114e968703028ebb25a",
+    "sequence_id": "20230619_s1_eric_martin_act0_oeiu1g"
+  },
+  "NymeriaPlus_v1.0_20230619_s1_eric_martin_act1_5hreq7_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230619_s1_eric_martin_act1_5hreq7/NymeriaPlus_v1.0_20230619_s1_eric_martin_act1_5hreq7_preview_rgb.mp4",
+    "sha1": "02b0fdb85f8de4ddc88a9ada23659c5bb5617695",
+    "sequence_id": "20230619_s1_eric_martin_act1_5hreq7"
+  },
+  "NymeriaPlus_v1.0_20230620_s0_marie_vasquez_act0_5vd9yy_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230620_s0_marie_vasquez_act0_5vd9yy/NymeriaPlus_v1.0_20230620_s0_marie_vasquez_act0_5vd9yy_preview_rgb.mp4",
+    "sha1": "d242eb8cd23faadb002795eef04549625cd2ab6d",
+    "sequence_id": "20230620_s0_marie_vasquez_act0_5vd9yy"
+  },
+  "NymeriaPlus_v1.0_20230620_s0_marie_vasquez_act1_b412hh_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230620_s0_marie_vasquez_act1_b412hh/NymeriaPlus_v1.0_20230620_s0_marie_vasquez_act1_b412hh_preview_rgb.mp4",
+    "sha1": "43056808c0ae783e0ef1d77f34075e1b8d53301e",
+    "sequence_id": "20230620_s0_marie_vasquez_act1_b412hh"
+  },
+  "NymeriaPlus_v1.0_20230620_s0_marie_vasquez_act3_9fyaun_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230620_s0_marie_vasquez_act3_9fyaun/NymeriaPlus_v1.0_20230620_s0_marie_vasquez_act3_9fyaun_preview_rgb.mp4",
+    "sha1": "8bd70ad9c998fc95906eab2f170cdc6f55e92823",
+    "sequence_id": "20230620_s0_marie_vasquez_act3_9fyaun"
+  },
+  "NymeriaPlus_v1.0_20230620_s0_marie_vasquez_act4_dhbf58_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230620_s0_marie_vasquez_act4_dhbf58/NymeriaPlus_v1.0_20230620_s0_marie_vasquez_act4_dhbf58_preview_rgb.mp4",
+    "sha1": "490c02674bedb499f2d401700402e9c83affd66c",
+    "sequence_id": "20230620_s0_marie_vasquez_act4_dhbf58"
+  },
+  "NymeriaPlus_v1.0_20230620_s1_alison_carter_act1_2s9yqg_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230620_s1_alison_carter_act1_2s9yqg/NymeriaPlus_v1.0_20230620_s1_alison_carter_act1_2s9yqg_preview_rgb.mp4",
+    "sha1": "8c8a184dfdfc008e1e42ff9fb9822c3e1dbb6796",
+    "sequence_id": "20230620_s1_alison_carter_act1_2s9yqg"
+  },
+  "NymeriaPlus_v1.0_20230620_s1_alison_carter_act2_l87ypf_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230620_s1_alison_carter_act2_l87ypf/NymeriaPlus_v1.0_20230620_s1_alison_carter_act2_l87ypf_preview_rgb.mp4",
+    "sha1": "54bb47adc69be3e7b10938f6811e2a8b04355c71",
+    "sequence_id": "20230620_s1_alison_carter_act2_l87ypf"
+  },
+  "NymeriaPlus_v1.0_20230621_s0_sergio_howard_act1_b6l7nx_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230621_s0_sergio_howard_act1_b6l7nx/NymeriaPlus_v1.0_20230621_s0_sergio_howard_act1_b6l7nx_preview_rgb.mp4",
+    "sha1": "06178aaa613ac2b4348b4d2aba42efa606d0d868",
+    "sequence_id": "20230621_s0_sergio_howard_act1_b6l7nx"
+  },
+  "NymeriaPlus_v1.0_20230621_s0_sergio_howard_act3_crpegp_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230621_s0_sergio_howard_act3_crpegp/NymeriaPlus_v1.0_20230621_s0_sergio_howard_act3_crpegp_preview_rgb.mp4",
+    "sha1": "f3bf21cbca68c20a4be4171387b8260ee04d66a3",
+    "sequence_id": "20230621_s0_sergio_howard_act3_crpegp"
+  },
+  "NymeriaPlus_v1.0_20230621_s0_sergio_howard_act4_vnpap9_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230621_s0_sergio_howard_act4_vnpap9/NymeriaPlus_v1.0_20230621_s0_sergio_howard_act4_vnpap9_preview_rgb.mp4",
+    "sha1": "c65d5cc0868e7d8ca713268e1193dabb411949c3",
+    "sequence_id": "20230621_s0_sergio_howard_act4_vnpap9"
+  },
+  "NymeriaPlus_v1.0_20230621_s1_kevin_davis_act0_b3fcsx_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230621_s1_kevin_davis_act0_b3fcsx/NymeriaPlus_v1.0_20230621_s1_kevin_davis_act0_b3fcsx_preview_rgb.mp4",
+    "sha1": "63ada50f679e22bca63f72e17e68aa951a857dfd",
+    "sequence_id": "20230621_s1_kevin_davis_act0_b3fcsx"
+  },
+  "NymeriaPlus_v1.0_20230621_s1_kevin_davis_act2_1aywrw_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230621_s1_kevin_davis_act2_1aywrw/NymeriaPlus_v1.0_20230621_s1_kevin_davis_act2_1aywrw_preview_rgb.mp4",
+    "sha1": "0ce43b92a7707fa71dd4ecb52586e9baab9b38e8",
+    "sequence_id": "20230621_s1_kevin_davis_act2_1aywrw"
+  },
+  "NymeriaPlus_v1.0_20230622_s0_john_solomon_act0_0vq3nd_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230622_s0_john_solomon_act0_0vq3nd/NymeriaPlus_v1.0_20230622_s0_john_solomon_act0_0vq3nd_preview_rgb.mp4",
+    "sha1": "19b59fee76f95c2aeaf1a42be4253aa9ad2676c4",
+    "sequence_id": "20230622_s0_john_solomon_act0_0vq3nd"
+  },
+  "NymeriaPlus_v1.0_20230622_s0_john_solomon_act1_z0ttbq_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230622_s0_john_solomon_act1_z0ttbq/NymeriaPlus_v1.0_20230622_s0_john_solomon_act1_z0ttbq_preview_rgb.mp4",
+    "sha1": "62db68398fc0eb180816468c86a314668a157570",
+    "sequence_id": "20230622_s0_john_solomon_act1_z0ttbq"
+  },
+  "NymeriaPlus_v1.0_20230622_s1_sherri_scott_act0_hy4alw_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230622_s1_sherri_scott_act0_hy4alw/NymeriaPlus_v1.0_20230622_s1_sherri_scott_act0_hy4alw_preview_rgb.mp4",
+    "sha1": "f8ad015d07716a85487b59e8dc5f59d11b3218b5",
+    "sequence_id": "20230622_s1_sherri_scott_act0_hy4alw"
+  },
+  "NymeriaPlus_v1.0_20230622_s1_sherri_scott_act1_p0za9g_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230622_s1_sherri_scott_act1_p0za9g/NymeriaPlus_v1.0_20230622_s1_sherri_scott_act1_p0za9g_preview_rgb.mp4",
+    "sha1": "dd3394d40c777a816ffcbaeed12c2863481f1848",
+    "sequence_id": "20230622_s1_sherri_scott_act1_p0za9g"
+  },
+  "NymeriaPlus_v1.0_20230623_s0_erin_mccormick_act1_fccuax_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230623_s0_erin_mccormick_act1_fccuax/NymeriaPlus_v1.0_20230623_s0_erin_mccormick_act1_fccuax_preview_rgb.mp4",
+    "sha1": "aa03d3998451412471feecfe7187a550e5f200d4",
+    "sequence_id": "20230623_s0_erin_mccormick_act1_fccuax"
+  },
+  "NymeriaPlus_v1.0_20230623_s0_erin_mccormick_act3_1rnp69_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230623_s0_erin_mccormick_act3_1rnp69/NymeriaPlus_v1.0_20230623_s0_erin_mccormick_act3_1rnp69_preview_rgb.mp4",
+    "sha1": "a034ba6c2c2abbf30e1a19d16b112c287823d779",
+    "sequence_id": "20230623_s0_erin_mccormick_act3_1rnp69"
+  },
+  "NymeriaPlus_v1.0_20230623_s1_joshua_thompson_act0_nbqvca_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230623_s1_joshua_thompson_act0_nbqvca/NymeriaPlus_v1.0_20230623_s1_joshua_thompson_act0_nbqvca_preview_rgb.mp4",
+    "sha1": "63a56f1d431903397f794c3b17b6096bdf6262b5",
+    "sequence_id": "20230623_s1_joshua_thompson_act0_nbqvca"
+  },
+  "NymeriaPlus_v1.0_20230623_s1_joshua_thompson_act2_v4el6f_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230623_s1_joshua_thompson_act2_v4el6f/NymeriaPlus_v1.0_20230623_s1_joshua_thompson_act2_v4el6f_preview_rgb.mp4",
+    "sha1": "8fec0be1f6b1f33df2988451978d56fa2a601086",
+    "sequence_id": "20230623_s1_joshua_thompson_act2_v4el6f"
+  },
+  "NymeriaPlus_v1.0_20230628_s0_adriana_gonzalez_act0_e587mn_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230628_s0_adriana_gonzalez_act0_e587mn/NymeriaPlus_v1.0_20230628_s0_adriana_gonzalez_act0_e587mn_preview_rgb.mp4",
+    "sha1": "8b5fc9bdcec8af3994548069837e9b484d58be32",
+    "sequence_id": "20230628_s0_adriana_gonzalez_act0_e587mn"
+  },
+  "NymeriaPlus_v1.0_20230628_s0_adriana_gonzalez_act1_2vshuw_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230628_s0_adriana_gonzalez_act1_2vshuw/NymeriaPlus_v1.0_20230628_s0_adriana_gonzalez_act1_2vshuw_preview_rgb.mp4",
+    "sha1": "053de6dd8e61c57ae3f6afb3c0c8d5019526c38d",
+    "sequence_id": "20230628_s0_adriana_gonzalez_act1_2vshuw"
+  },
+  "NymeriaPlus_v1.0_20230628_s0_adriana_gonzalez_act4_rzxlmo_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230628_s0_adriana_gonzalez_act4_rzxlmo/NymeriaPlus_v1.0_20230628_s0_adriana_gonzalez_act4_rzxlmo_preview_rgb.mp4",
+    "sha1": "c39dae48046d86024061eae7e5d696b4e37d4ea6",
+    "sequence_id": "20230628_s0_adriana_gonzalez_act4_rzxlmo"
+  },
+  "NymeriaPlus_v1.0_20230628_s1_hayley_little_act2_95pn9m_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230628_s1_hayley_little_act2_95pn9m/NymeriaPlus_v1.0_20230628_s1_hayley_little_act2_95pn9m_preview_rgb.mp4",
+    "sha1": "da044d054278045f49d686ec64638c4095faac02",
+    "sequence_id": "20230628_s1_hayley_little_act2_95pn9m"
+  },
+  "NymeriaPlus_v1.0_20230628_s1_hayley_little_act4_0sndzh_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230628_s1_hayley_little_act4_0sndzh/NymeriaPlus_v1.0_20230628_s1_hayley_little_act4_0sndzh_preview_rgb.mp4",
+    "sha1": "e204f0c0fbef52bc789309018417e4294748c22c",
+    "sequence_id": "20230628_s1_hayley_little_act4_0sndzh"
+  },
+  "NymeriaPlus_v1.0_20230630_s0_gloria_carr_act3_6gxzvl_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230630_s0_gloria_carr_act3_6gxzvl/NymeriaPlus_v1.0_20230630_s0_gloria_carr_act3_6gxzvl_preview_rgb.mp4",
+    "sha1": "f95ac79ad073bab6734e5c604fb642920744decb",
+    "sequence_id": "20230630_s0_gloria_carr_act3_6gxzvl"
+  },
+  "NymeriaPlus_v1.0_20230630_s0_gloria_carr_act4_6a49eh_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230630_s0_gloria_carr_act4_6a49eh/NymeriaPlus_v1.0_20230630_s0_gloria_carr_act4_6a49eh_preview_rgb.mp4",
+    "sha1": "01f58263bcc09bf07b2e1b39790d94b96f2278c4",
+    "sequence_id": "20230630_s0_gloria_carr_act4_6a49eh"
+  },
+  "NymeriaPlus_v1.0_20230630_s1_linda_coleman_act0_qqfupk_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230630_s1_linda_coleman_act0_qqfupk/NymeriaPlus_v1.0_20230630_s1_linda_coleman_act0_qqfupk_preview_rgb.mp4",
+    "sha1": "41bdee0cd20e2f7dee48cc28e70e7e5c0b2ec2de",
+    "sequence_id": "20230630_s1_linda_coleman_act0_qqfupk"
+  },
+  "NymeriaPlus_v1.0_20230630_s1_linda_coleman_act4_3yy1gt_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230630_s1_linda_coleman_act4_3yy1gt/NymeriaPlus_v1.0_20230630_s1_linda_coleman_act4_3yy1gt_preview_rgb.mp4",
+    "sha1": "0632527175b01c84aa30be4148617915fdc19dec",
+    "sequence_id": "20230630_s1_linda_coleman_act4_3yy1gt"
+  },
+  "NymeriaPlus_v1.0_20230703_s0_tommy_ayala_act0_c07rbi_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230703_s0_tommy_ayala_act0_c07rbi/NymeriaPlus_v1.0_20230703_s0_tommy_ayala_act0_c07rbi_preview_rgb.mp4",
+    "sha1": "e106b82977edabddff07345aae1bcea0432a3aa2",
+    "sequence_id": "20230703_s0_tommy_ayala_act0_c07rbi"
+  },
+  "NymeriaPlus_v1.0_20230705_s0_william_davis_act3_rjlblk_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230705_s0_william_davis_act3_rjlblk/NymeriaPlus_v1.0_20230705_s0_william_davis_act3_rjlblk_preview_rgb.mp4",
+    "sha1": "558c8213911808ed84f7824c0c28c63801971779",
+    "sequence_id": "20230705_s0_william_davis_act3_rjlblk"
+  },
+  "NymeriaPlus_v1.0_20230705_s0_william_davis_act4_h94ovw_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230705_s0_william_davis_act4_h94ovw/NymeriaPlus_v1.0_20230705_s0_william_davis_act4_h94ovw_preview_rgb.mp4",
+    "sha1": "9b9a266e8567618fad6e9443ea7209bdd1b184b8",
+    "sequence_id": "20230705_s0_william_davis_act4_h94ovw"
+  },
+  "NymeriaPlus_v1.0_20230706_s0_breanna_reese_act1_sigk2m_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230706_s0_breanna_reese_act1_sigk2m/NymeriaPlus_v1.0_20230706_s0_breanna_reese_act1_sigk2m_preview_rgb.mp4",
+    "sha1": "c9e08cec928aa3b2f7231409a7998f74cf9b45d1",
+    "sequence_id": "20230706_s0_breanna_reese_act1_sigk2m"
+  },
+  "NymeriaPlus_v1.0_20230706_s0_breanna_reese_act2_7x816l_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230706_s0_breanna_reese_act2_7x816l/NymeriaPlus_v1.0_20230706_s0_breanna_reese_act2_7x816l_preview_rgb.mp4",
+    "sha1": "35d37834cdeac8d5a71c658249fe70e711b0104b",
+    "sequence_id": "20230706_s0_breanna_reese_act2_7x816l"
+  },
+  "NymeriaPlus_v1.0_20230706_s0_breanna_reese_act4_ff1ki2_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230706_s0_breanna_reese_act4_ff1ki2/NymeriaPlus_v1.0_20230706_s0_breanna_reese_act4_ff1ki2_preview_rgb.mp4",
+    "sha1": "0b1e476d140064006e859adcdd0d9f0e15c4d11a",
+    "sequence_id": "20230706_s0_breanna_reese_act4_ff1ki2"
+  },
+  "NymeriaPlus_v1.0_20230706_s1_morgan_terrell_act3_9ops7e_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230706_s1_morgan_terrell_act3_9ops7e/NymeriaPlus_v1.0_20230706_s1_morgan_terrell_act3_9ops7e_preview_rgb.mp4",
+    "sha1": "3ac4c48f7ab59be693e98d8d61cb1f6a48a4feff",
+    "sequence_id": "20230706_s1_morgan_terrell_act3_9ops7e"
+  },
+  "NymeriaPlus_v1.0_20230707_s0_anthony_perez_act0_wghngx_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230707_s0_anthony_perez_act0_wghngx/NymeriaPlus_v1.0_20230707_s0_anthony_perez_act0_wghngx_preview_rgb.mp4",
+    "sha1": "c73eddfbbf5e9101ec35f8e2127be84b6d445fcb",
+    "sequence_id": "20230707_s0_anthony_perez_act0_wghngx"
+  },
+  "NymeriaPlus_v1.0_20230707_s0_anthony_perez_act1_6l760p_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230707_s0_anthony_perez_act1_6l760p/NymeriaPlus_v1.0_20230707_s0_anthony_perez_act1_6l760p_preview_rgb.mp4",
+    "sha1": "f8a37794395d6beb011e70c54717fe53b1912f36",
+    "sequence_id": "20230707_s0_anthony_perez_act1_6l760p"
+  },
+  "NymeriaPlus_v1.0_20230707_s0_anthony_perez_act2_bkj751_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230707_s0_anthony_perez_act2_bkj751/NymeriaPlus_v1.0_20230707_s0_anthony_perez_act2_bkj751_preview_rgb.mp4",
+    "sha1": "b1620a6b38db56f621b42de5992f36788a43013c",
+    "sequence_id": "20230707_s0_anthony_perez_act2_bkj751"
+  },
+  "NymeriaPlus_v1.0_20230707_s1_elizabeth_tucker_act4_cbml7d_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230707_s1_elizabeth_tucker_act4_cbml7d/NymeriaPlus_v1.0_20230707_s1_elizabeth_tucker_act4_cbml7d_preview_rgb.mp4",
+    "sha1": "06c8c283475bf5f399acc4c9c7702812c37f5054",
+    "sequence_id": "20230707_s1_elizabeth_tucker_act4_cbml7d"
+  },
+  "NymeriaPlus_v1.0_20230710_s0_barbara_norman_act4_ebaqa8_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230710_s0_barbara_norman_act4_ebaqa8/NymeriaPlus_v1.0_20230710_s0_barbara_norman_act4_ebaqa8_preview_rgb.mp4",
+    "sha1": "74ede232246fa66bda74d06e860ded54dd224ab9",
+    "sequence_id": "20230710_s0_barbara_norman_act4_ebaqa8"
+  },
+  "NymeriaPlus_v1.0_20230711_s0_frederick_young_act2_t45o7e_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230711_s0_frederick_young_act2_t45o7e/NymeriaPlus_v1.0_20230711_s0_frederick_young_act2_t45o7e_preview_rgb.mp4",
+    "sha1": "0bc51d7978ece39c7fe3449e112142644e660002",
+    "sequence_id": "20230711_s0_frederick_young_act2_t45o7e"
+  },
+  "NymeriaPlus_v1.0_20230711_s0_frederick_young_act4_0qrbux_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230711_s0_frederick_young_act4_0qrbux/NymeriaPlus_v1.0_20230711_s0_frederick_young_act4_0qrbux_preview_rgb.mp4",
+    "sha1": "7fbe1af748efb9754c9054cbcc747903fbe9b6d7",
+    "sequence_id": "20230711_s0_frederick_young_act4_0qrbux"
+  },
+  "NymeriaPlus_v1.0_20230711_s1_maria_duran_act1_8ighm1_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230711_s1_maria_duran_act1_8ighm1/NymeriaPlus_v1.0_20230711_s1_maria_duran_act1_8ighm1_preview_rgb.mp4",
+    "sha1": "7ebd5768fa80ba40fed412b73cbf2c27cb4bfafd",
+    "sequence_id": "20230711_s1_maria_duran_act1_8ighm1"
+  },
+  "NymeriaPlus_v1.0_20230711_s1_maria_duran_act2_xjgg2h_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230711_s1_maria_duran_act2_xjgg2h/NymeriaPlus_v1.0_20230711_s1_maria_duran_act2_xjgg2h_preview_rgb.mp4",
+    "sha1": "8d15f0ca93b3bc751662e9efb2c8dd56bd8b3c7d",
+    "sequence_id": "20230711_s1_maria_duran_act2_xjgg2h"
+  },
+  "NymeriaPlus_v1.0_20230713_s0_brian_wheeler_act3_rhb1ew_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230713_s0_brian_wheeler_act3_rhb1ew/NymeriaPlus_v1.0_20230713_s0_brian_wheeler_act3_rhb1ew_preview_rgb.mp4",
+    "sha1": "db2988df1ae485157456e0ea0a52c8767449f57a",
+    "sequence_id": "20230713_s0_brian_wheeler_act3_rhb1ew"
+  },
+  "NymeriaPlus_v1.0_20230713_s0_brian_wheeler_act4_2w74x1_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230713_s0_brian_wheeler_act4_2w74x1/NymeriaPlus_v1.0_20230713_s0_brian_wheeler_act4_2w74x1_preview_rgb.mp4",
+    "sha1": "db5bd1583a160cbe1a868aa61320ec1f3ce249df",
+    "sequence_id": "20230713_s0_brian_wheeler_act4_2w74x1"
+  },
+  "NymeriaPlus_v1.0_20230713_s1_amy_crawford_act0_gnlv1f_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230713_s1_amy_crawford_act0_gnlv1f/NymeriaPlus_v1.0_20230713_s1_amy_crawford_act0_gnlv1f_preview_rgb.mp4",
+    "sha1": "7d4635b093eddd74817066d4b33f87fc7a7cc24b",
+    "sequence_id": "20230713_s1_amy_crawford_act0_gnlv1f"
+  },
+  "NymeriaPlus_v1.0_20230713_s1_amy_crawford_act1_py6756_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230713_s1_amy_crawford_act1_py6756/NymeriaPlus_v1.0_20230713_s1_amy_crawford_act1_py6756_preview_rgb.mp4",
+    "sha1": "830a7813dde97a71d9c261b9f9a2db022188f521",
+    "sequence_id": "20230713_s1_amy_crawford_act1_py6756"
+  },
+  "NymeriaPlus_v1.0_20230713_s1_amy_crawford_act4_7nrb9d_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230713_s1_amy_crawford_act4_7nrb9d/NymeriaPlus_v1.0_20230713_s1_amy_crawford_act4_7nrb9d_preview_rgb.mp4",
+    "sha1": "843dadc1e6fb5e58fcc54819af31ed4abf2d1bb5",
+    "sequence_id": "20230713_s1_amy_crawford_act4_7nrb9d"
+  },
+  "NymeriaPlus_v1.0_20230714_s0_christopher_rush_act0_dtff4h_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230714_s0_christopher_rush_act0_dtff4h/NymeriaPlus_v1.0_20230714_s0_christopher_rush_act0_dtff4h_preview_rgb.mp4",
+    "sha1": "8fbb586daa1630581e78f0939492fb207721cbc0",
+    "sequence_id": "20230714_s0_christopher_rush_act0_dtff4h"
+  },
+  "NymeriaPlus_v1.0_20230714_s0_christopher_rush_act2_50m5w7_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230714_s0_christopher_rush_act2_50m5w7/NymeriaPlus_v1.0_20230714_s0_christopher_rush_act2_50m5w7_preview_rgb.mp4",
+    "sha1": "f05d990212d5e308922e4462fd68f580d1155780",
+    "sequence_id": "20230714_s0_christopher_rush_act2_50m5w7"
+  },
+  "NymeriaPlus_v1.0_20230714_s0_christopher_rush_act3_05gv1n_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230714_s0_christopher_rush_act3_05gv1n/NymeriaPlus_v1.0_20230714_s0_christopher_rush_act3_05gv1n_preview_rgb.mp4",
+    "sha1": "c955211c29213acc81dceaf9707a99f78eb52176",
+    "sequence_id": "20230714_s0_christopher_rush_act3_05gv1n"
+  },
+  "NymeriaPlus_v1.0_20230717_s0_danielle_ortiz_act3_yzdujl_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230717_s0_danielle_ortiz_act3_yzdujl/NymeriaPlus_v1.0_20230717_s0_danielle_ortiz_act3_yzdujl_preview_rgb.mp4",
+    "sha1": "23b46954aaca3bb936df7768fe70db811cba0662",
+    "sequence_id": "20230717_s0_danielle_ortiz_act3_yzdujl"
+  },
+  "NymeriaPlus_v1.0_20230717_s1_janice_lopez_act1_gfdrb1_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230717_s1_janice_lopez_act1_gfdrb1/NymeriaPlus_v1.0_20230717_s1_janice_lopez_act1_gfdrb1_preview_rgb.mp4",
+    "sha1": "86c0a6bb2085e82433ff8555cd6eec7f42397175",
+    "sequence_id": "20230717_s1_janice_lopez_act1_gfdrb1"
+  },
+  "NymeriaPlus_v1.0_20230717_s1_janice_lopez_act3_ukd5l3_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230717_s1_janice_lopez_act3_ukd5l3/NymeriaPlus_v1.0_20230717_s1_janice_lopez_act3_ukd5l3_preview_rgb.mp4",
+    "sha1": "ca7e571299566b13f3a62421c3a139e55c22d0cc",
+    "sequence_id": "20230717_s1_janice_lopez_act3_ukd5l3"
+  },
+  "NymeriaPlus_v1.0_20230718_s0_timothy_velasquez_act1_14egxa_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230718_s0_timothy_velasquez_act1_14egxa/NymeriaPlus_v1.0_20230718_s0_timothy_velasquez_act1_14egxa_preview_rgb.mp4",
+    "sha1": "2072e20dc1c71b6dc6f30202c2eff2d5046d3ea6",
+    "sequence_id": "20230718_s0_timothy_velasquez_act1_14egxa"
+  },
+  "NymeriaPlus_v1.0_20230718_s0_timothy_velasquez_act2_7fn1g3_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230718_s0_timothy_velasquez_act2_7fn1g3/NymeriaPlus_v1.0_20230718_s0_timothy_velasquez_act2_7fn1g3_preview_rgb.mp4",
+    "sha1": "0cb6390734022c5e9afd5275f5f97e57f9f4416f",
+    "sequence_id": "20230718_s0_timothy_velasquez_act2_7fn1g3"
+  },
+  "NymeriaPlus_v1.0_20230718_s0_timothy_velasquez_act4_1njxtx_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230718_s0_timothy_velasquez_act4_1njxtx/NymeriaPlus_v1.0_20230718_s0_timothy_velasquez_act4_1njxtx_preview_rgb.mp4",
+    "sha1": "1ccc1f62251039e9624d72ad1cc83f2b7b91f9fc",
+    "sequence_id": "20230718_s0_timothy_velasquez_act4_1njxtx"
+  },
+  "NymeriaPlus_v1.0_20230718_s1_john_williams_act0_bh2eua_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230718_s1_john_williams_act0_bh2eua/NymeriaPlus_v1.0_20230718_s1_john_williams_act0_bh2eua_preview_rgb.mp4",
+    "sha1": "bc2fc4d5c022680bba87679917121fafb8c48cdc",
+    "sequence_id": "20230718_s1_john_williams_act0_bh2eua"
+  },
+  "NymeriaPlus_v1.0_20230718_s1_john_williams_act1_5mmoa6_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230718_s1_john_williams_act1_5mmoa6/NymeriaPlus_v1.0_20230718_s1_john_williams_act1_5mmoa6_preview_rgb.mp4",
+    "sha1": "ec7f24ac2a9695565d3a9acb91e48a8d66dee39d",
+    "sequence_id": "20230718_s1_john_williams_act1_5mmoa6"
+  },
+  "NymeriaPlus_v1.0_20230718_s1_john_williams_act2_t4th30_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230718_s1_john_williams_act2_t4th30/NymeriaPlus_v1.0_20230718_s1_john_williams_act2_t4th30_preview_rgb.mp4",
+    "sha1": "66da1c2ab1b2fe9f8a445c15c1c159b205d6616c",
+    "sequence_id": "20230718_s1_john_williams_act2_t4th30"
+  },
+  "NymeriaPlus_v1.0_20230718_s1_john_williams_act3_noz9v2_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230718_s1_john_williams_act3_noz9v2/NymeriaPlus_v1.0_20230718_s1_john_williams_act3_noz9v2_preview_rgb.mp4",
+    "sha1": "2df0a6970b2cb3520a20c3af7fadd60710f26a93",
+    "sequence_id": "20230718_s1_john_williams_act3_noz9v2"
+  },
+  "NymeriaPlus_v1.0_20230718_s1_john_williams_act4_gv55cd_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230718_s1_john_williams_act4_gv55cd/NymeriaPlus_v1.0_20230718_s1_john_williams_act4_gv55cd_preview_rgb.mp4",
+    "sha1": "9566e66bc915f143aaa46b7755babab674f155b8",
+    "sequence_id": "20230718_s1_john_williams_act4_gv55cd"
+  },
+  "NymeriaPlus_v1.0_20230719_s0_shane_smith_act1_fuugcm_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230719_s0_shane_smith_act1_fuugcm/NymeriaPlus_v1.0_20230719_s0_shane_smith_act1_fuugcm_preview_rgb.mp4",
+    "sha1": "d1e3b76bcb45420f35c71513db51076b9e2dcde8",
+    "sequence_id": "20230719_s0_shane_smith_act1_fuugcm"
+  },
+  "NymeriaPlus_v1.0_20230719_s0_shane_smith_act2_eooqs5_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230719_s0_shane_smith_act2_eooqs5/NymeriaPlus_v1.0_20230719_s0_shane_smith_act2_eooqs5_preview_rgb.mp4",
+    "sha1": "5fb76ca06e5e74f1a507e9d80b23cfe6969b9c18",
+    "sequence_id": "20230719_s0_shane_smith_act2_eooqs5"
+  },
+  "NymeriaPlus_v1.0_20230719_s0_shane_smith_act3_sfxa5j_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230719_s0_shane_smith_act3_sfxa5j/NymeriaPlus_v1.0_20230719_s0_shane_smith_act3_sfxa5j_preview_rgb.mp4",
+    "sha1": "7e84f7097201b42aa4ff193486c48eb9490a4280",
+    "sequence_id": "20230719_s0_shane_smith_act3_sfxa5j"
+  },
+  "NymeriaPlus_v1.0_20230720_s0_robert_ballard_act1_kdpfj8_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230720_s0_robert_ballard_act1_kdpfj8/NymeriaPlus_v1.0_20230720_s0_robert_ballard_act1_kdpfj8_preview_rgb.mp4",
+    "sha1": "2daa6435ddbc5b371a88b6f1b018537f438b40e1",
+    "sequence_id": "20230720_s0_robert_ballard_act1_kdpfj8"
+  },
+  "NymeriaPlus_v1.0_20230720_s0_robert_ballard_act2_qf6btf_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230720_s0_robert_ballard_act2_qf6btf/NymeriaPlus_v1.0_20230720_s0_robert_ballard_act2_qf6btf_preview_rgb.mp4",
+    "sha1": "b1053be8d4c132c9d2693d0d5641206329393bc9",
+    "sequence_id": "20230720_s0_robert_ballard_act2_qf6btf"
+  },
+  "NymeriaPlus_v1.0_20230720_s0_robert_ballard_act3_4j92fn_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230720_s0_robert_ballard_act3_4j92fn/NymeriaPlus_v1.0_20230720_s0_robert_ballard_act3_4j92fn_preview_rgb.mp4",
+    "sha1": "6fde3d605d6309704940968e342f089de4113550",
+    "sequence_id": "20230720_s0_robert_ballard_act3_4j92fn"
+  },
+  "NymeriaPlus_v1.0_20230720_s0_robert_ballard_act4_k3tu8l_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230720_s0_robert_ballard_act4_k3tu8l/NymeriaPlus_v1.0_20230720_s0_robert_ballard_act4_k3tu8l_preview_rgb.mp4",
+    "sha1": "5522270ff387537cee79ddef9d9b31550e0546d8",
+    "sequence_id": "20230720_s0_robert_ballard_act4_k3tu8l"
+  },
+  "NymeriaPlus_v1.0_20230721_s0_mitchell_mcdonald_act0_7q34xb_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230721_s0_mitchell_mcdonald_act0_7q34xb/NymeriaPlus_v1.0_20230721_s0_mitchell_mcdonald_act0_7q34xb_preview_rgb.mp4",
+    "sha1": "86316fadaaf9c674e757fbd1ed28c6c1e34dbda7",
+    "sequence_id": "20230721_s0_mitchell_mcdonald_act0_7q34xb"
+  },
+  "NymeriaPlus_v1.0_20230721_s0_mitchell_mcdonald_act2_9dgqpv_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230721_s0_mitchell_mcdonald_act2_9dgqpv/NymeriaPlus_v1.0_20230721_s0_mitchell_mcdonald_act2_9dgqpv_preview_rgb.mp4",
+    "sha1": "d56fe1011e65952a76b125b1523433ee081d05c5",
+    "sequence_id": "20230721_s0_mitchell_mcdonald_act2_9dgqpv"
+  },
+  "NymeriaPlus_v1.0_20230721_s0_mitchell_mcdonald_act3_k11m1g_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230721_s0_mitchell_mcdonald_act3_k11m1g/NymeriaPlus_v1.0_20230721_s0_mitchell_mcdonald_act3_k11m1g_preview_rgb.mp4",
+    "sha1": "e76d7984b94439b25c118b4d980f8af6976a5d0d",
+    "sequence_id": "20230721_s0_mitchell_mcdonald_act3_k11m1g"
+  },
+  "NymeriaPlus_v1.0_20230721_s1_david_ramirez_act3_e90ru8_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230721_s1_david_ramirez_act3_e90ru8/NymeriaPlus_v1.0_20230721_s1_david_ramirez_act3_e90ru8_preview_rgb.mp4",
+    "sha1": "10a928140f6146aab1bcc7f019444cd1aea35240",
+    "sequence_id": "20230721_s1_david_ramirez_act3_e90ru8"
+  },
+  "NymeriaPlus_v1.0_20230724_s0_tyler_ayers_act0_bhdzn3_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230724_s0_tyler_ayers_act0_bhdzn3/NymeriaPlus_v1.0_20230724_s0_tyler_ayers_act0_bhdzn3_preview_rgb.mp4",
+    "sha1": "95edcc48b79d0d462cc5b6a35da8c66dca9c7c46",
+    "sequence_id": "20230724_s0_tyler_ayers_act0_bhdzn3"
+  },
+  "NymeriaPlus_v1.0_20230724_s0_tyler_ayers_act1_2izlqf_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230724_s0_tyler_ayers_act1_2izlqf/NymeriaPlus_v1.0_20230724_s0_tyler_ayers_act1_2izlqf_preview_rgb.mp4",
+    "sha1": "83e92d10254f658022e1980ac102d17eafb08d59",
+    "sequence_id": "20230724_s0_tyler_ayers_act1_2izlqf"
+  },
+  "NymeriaPlus_v1.0_20230724_s0_tyler_ayers_act3_sslzab_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230724_s0_tyler_ayers_act3_sslzab/NymeriaPlus_v1.0_20230724_s0_tyler_ayers_act3_sslzab_preview_rgb.mp4",
+    "sha1": "edf28ab9122ab6ac0f9751db71f381baebe8586d",
+    "sequence_id": "20230724_s0_tyler_ayers_act3_sslzab"
+  },
+  "NymeriaPlus_v1.0_20230724_s1_justin_heath_act0_5gtnkm_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230724_s1_justin_heath_act0_5gtnkm/NymeriaPlus_v1.0_20230724_s1_justin_heath_act0_5gtnkm_preview_rgb.mp4",
+    "sha1": "6910b182d0c36f3dee89637da9abe710045df17e",
+    "sequence_id": "20230724_s1_justin_heath_act0_5gtnkm"
+  },
+  "NymeriaPlus_v1.0_20230724_s1_justin_heath_act3_1eyt1k_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230724_s1_justin_heath_act3_1eyt1k/NymeriaPlus_v1.0_20230724_s1_justin_heath_act3_1eyt1k_preview_rgb.mp4",
+    "sha1": "a300545d21ee39d7fbb4d7d069f4ce1dc1b9a9e0",
+    "sequence_id": "20230724_s1_justin_heath_act3_1eyt1k"
+  },
+  "NymeriaPlus_v1.0_20230724_s1_justin_heath_act4_zdlau3_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230724_s1_justin_heath_act4_zdlau3/NymeriaPlus_v1.0_20230724_s1_justin_heath_act4_zdlau3_preview_rgb.mp4",
+    "sha1": "3f1ed4804aecbce39bd0620506a8aad849e993e2",
+    "sequence_id": "20230724_s1_justin_heath_act4_zdlau3"
+  },
+  "NymeriaPlus_v1.0_20230725_s0_stephanie_moses_act0_uk2jx1_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230725_s0_stephanie_moses_act0_uk2jx1/NymeriaPlus_v1.0_20230725_s0_stephanie_moses_act0_uk2jx1_preview_rgb.mp4",
+    "sha1": "e4de441e9d64fd8813159a9188ea568d314745c9",
+    "sequence_id": "20230725_s0_stephanie_moses_act0_uk2jx1"
+  },
+  "NymeriaPlus_v1.0_20230725_s0_stephanie_moses_act1_z5e8ru_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230725_s0_stephanie_moses_act1_z5e8ru/NymeriaPlus_v1.0_20230725_s0_stephanie_moses_act1_z5e8ru_preview_rgb.mp4",
+    "sha1": "718dd11964fe25a293caaf1b48a07d4cbdd7dcda",
+    "sequence_id": "20230725_s0_stephanie_moses_act1_z5e8ru"
+  },
+  "NymeriaPlus_v1.0_20230725_s0_stephanie_moses_act2_c2e3sp_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230725_s0_stephanie_moses_act2_c2e3sp/NymeriaPlus_v1.0_20230725_s0_stephanie_moses_act2_c2e3sp_preview_rgb.mp4",
+    "sha1": "4e257a7ee38fd1c4054fc8184bd99c86d5abfd52",
+    "sequence_id": "20230725_s0_stephanie_moses_act2_c2e3sp"
+  },
+  "NymeriaPlus_v1.0_20230725_s1_julie_taylor_act0_o75254_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230725_s1_julie_taylor_act0_o75254/NymeriaPlus_v1.0_20230725_s1_julie_taylor_act0_o75254_preview_rgb.mp4",
+    "sha1": "2345a97c0569aa2f28434e9e104c1b9794cbf786",
+    "sequence_id": "20230725_s1_julie_taylor_act0_o75254"
+  },
+  "NymeriaPlus_v1.0_20230725_s1_julie_taylor_act1_ken21c_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230725_s1_julie_taylor_act1_ken21c/NymeriaPlus_v1.0_20230725_s1_julie_taylor_act1_ken21c_preview_rgb.mp4",
+    "sha1": "bf0bf84d3b593f3141fae68b9d51cb42184551c3",
+    "sequence_id": "20230725_s1_julie_taylor_act1_ken21c"
+  },
+  "NymeriaPlus_v1.0_20230725_s1_julie_taylor_act2_mnhq5i_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230725_s1_julie_taylor_act2_mnhq5i/NymeriaPlus_v1.0_20230725_s1_julie_taylor_act2_mnhq5i_preview_rgb.mp4",
+    "sha1": "36310f1a0aa37246b8594e2155c6b2a33329a464",
+    "sequence_id": "20230725_s1_julie_taylor_act2_mnhq5i"
+  },
+  "NymeriaPlus_v1.0_20230725_s1_julie_taylor_act3_qtbv6w_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230725_s1_julie_taylor_act3_qtbv6w/NymeriaPlus_v1.0_20230725_s1_julie_taylor_act3_qtbv6w_preview_rgb.mp4",
+    "sha1": "4106c86c98d55d62ff2e406c5d9b9129432985f5",
+    "sequence_id": "20230725_s1_julie_taylor_act3_qtbv6w"
+  },
+  "NymeriaPlus_v1.0_20230725_s1_julie_taylor_act4_iemk0l_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230725_s1_julie_taylor_act4_iemk0l/NymeriaPlus_v1.0_20230725_s1_julie_taylor_act4_iemk0l_preview_rgb.mp4",
+    "sha1": "8f7890fa72c6e35962fdac102a608c2dd3f92812",
+    "sequence_id": "20230725_s1_julie_taylor_act4_iemk0l"
+  },
+  "NymeriaPlus_v1.0_20230727_s0_joanne_white_act0_dcujfb_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230727_s0_joanne_white_act0_dcujfb/NymeriaPlus_v1.0_20230727_s0_joanne_white_act0_dcujfb_preview_rgb.mp4",
+    "sha1": "757ae83b948b0fb9717b9c6524e14b1e534609af",
+    "sequence_id": "20230727_s0_joanne_white_act0_dcujfb"
+  },
+  "NymeriaPlus_v1.0_20230727_s0_joanne_white_act1_5cv2fd_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230727_s0_joanne_white_act1_5cv2fd/NymeriaPlus_v1.0_20230727_s0_joanne_white_act1_5cv2fd_preview_rgb.mp4",
+    "sha1": "c25764f0fde5c78409666e788dc63debc5ed14c2",
+    "sequence_id": "20230727_s0_joanne_white_act1_5cv2fd"
+  },
+  "NymeriaPlus_v1.0_20230727_s0_joanne_white_act2_za4o6u_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230727_s0_joanne_white_act2_za4o6u/NymeriaPlus_v1.0_20230727_s0_joanne_white_act2_za4o6u_preview_rgb.mp4",
+    "sha1": "1e0a2e4d003c4768db59297621994d1de8279f0f",
+    "sequence_id": "20230727_s0_joanne_white_act2_za4o6u"
+  },
+  "NymeriaPlus_v1.0_20230727_s1_jeremy_gill_act0_f2neoo_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230727_s1_jeremy_gill_act0_f2neoo/NymeriaPlus_v1.0_20230727_s1_jeremy_gill_act0_f2neoo_preview_rgb.mp4",
+    "sha1": "c1289d1741b41b7351be89b6cd13af75533cd14e",
+    "sequence_id": "20230727_s1_jeremy_gill_act0_f2neoo"
+  },
+  "NymeriaPlus_v1.0_20230727_s1_jeremy_gill_act1_9zemc6_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230727_s1_jeremy_gill_act1_9zemc6/NymeriaPlus_v1.0_20230727_s1_jeremy_gill_act1_9zemc6_preview_rgb.mp4",
+    "sha1": "656488f78f0aff3d66faaaf6772a60bb92fad19d",
+    "sequence_id": "20230727_s1_jeremy_gill_act1_9zemc6"
+  },
+  "NymeriaPlus_v1.0_20230727_s1_jeremy_gill_act4_8aq66y_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230727_s1_jeremy_gill_act4_8aq66y/NymeriaPlus_v1.0_20230727_s1_jeremy_gill_act4_8aq66y_preview_rgb.mp4",
+    "sha1": "00dc7051e92a7427ea35eec5f51fcb0843ca79ea",
+    "sequence_id": "20230727_s1_jeremy_gill_act4_8aq66y"
+  },
+  "NymeriaPlus_v1.0_20230728_s0_lauren_mayer_act0_wv6a30_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230728_s0_lauren_mayer_act0_wv6a30/NymeriaPlus_v1.0_20230728_s0_lauren_mayer_act0_wv6a30_preview_rgb.mp4",
+    "sha1": "91cb1ca7a7d0f16baa56e585525624ad6e100948",
+    "sequence_id": "20230728_s0_lauren_mayer_act0_wv6a30"
+  },
+  "NymeriaPlus_v1.0_20230728_s0_lauren_mayer_act1_8hf4dv_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230728_s0_lauren_mayer_act1_8hf4dv/NymeriaPlus_v1.0_20230728_s0_lauren_mayer_act1_8hf4dv_preview_rgb.mp4",
+    "sha1": "a210dbd2c655d3ff7a9a72ab2727804ba277f502",
+    "sequence_id": "20230728_s0_lauren_mayer_act1_8hf4dv"
+  },
+  "NymeriaPlus_v1.0_20230728_s0_lauren_mayer_act2_8nao6y_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230728_s0_lauren_mayer_act2_8nao6y/NymeriaPlus_v1.0_20230728_s0_lauren_mayer_act2_8nao6y_preview_rgb.mp4",
+    "sha1": "f56eb074d40b9c377506c408c10c03494eb210f6",
+    "sequence_id": "20230728_s0_lauren_mayer_act2_8nao6y"
+  },
+  "NymeriaPlus_v1.0_20230728_s0_lauren_mayer_act3_m63vl0_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230728_s0_lauren_mayer_act3_m63vl0/NymeriaPlus_v1.0_20230728_s0_lauren_mayer_act3_m63vl0_preview_rgb.mp4",
+    "sha1": "35430720c2323aab82696bd33e5f1e0d8eceeaaa",
+    "sequence_id": "20230728_s0_lauren_mayer_act3_m63vl0"
+  },
+  "NymeriaPlus_v1.0_20230728_s0_lauren_mayer_act4_p65q7g_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230728_s0_lauren_mayer_act4_p65q7g/NymeriaPlus_v1.0_20230728_s0_lauren_mayer_act4_p65q7g_preview_rgb.mp4",
+    "sha1": "a63d3d90d8745b109ab78e8ef0213d7c3ec24688",
+    "sequence_id": "20230728_s0_lauren_mayer_act4_p65q7g"
+  },
+  "NymeriaPlus_v1.0_20230728_s1_bradley_herman_act2_ksrwyv_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230728_s1_bradley_herman_act2_ksrwyv/NymeriaPlus_v1.0_20230728_s1_bradley_herman_act2_ksrwyv_preview_rgb.mp4",
+    "sha1": "4df89ee1b7017f0cd6c03226809a75e480c35332",
+    "sequence_id": "20230728_s1_bradley_herman_act2_ksrwyv"
+  },
+  "NymeriaPlus_v1.0_20230731_s0_tammy_campos_act0_d3blev_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230731_s0_tammy_campos_act0_d3blev/NymeriaPlus_v1.0_20230731_s0_tammy_campos_act0_d3blev_preview_rgb.mp4",
+    "sha1": "91252319072c151c1779293ab43836b90626b22f",
+    "sequence_id": "20230731_s0_tammy_campos_act0_d3blev"
+  },
+  "NymeriaPlus_v1.0_20230731_s0_tammy_campos_act2_6ndoea_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230731_s0_tammy_campos_act2_6ndoea/NymeriaPlus_v1.0_20230731_s0_tammy_campos_act2_6ndoea_preview_rgb.mp4",
+    "sha1": "66f44d35e053819d1e9b857ceab691ed35135efa",
+    "sequence_id": "20230731_s0_tammy_campos_act2_6ndoea"
+  },
+  "NymeriaPlus_v1.0_20230731_s0_tammy_campos_act4_m94oql_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230731_s0_tammy_campos_act4_m94oql/NymeriaPlus_v1.0_20230731_s0_tammy_campos_act4_m94oql_preview_rgb.mp4",
+    "sha1": "05620496f6bfdc72d6426426285a97a2f592bf4a",
+    "sequence_id": "20230731_s0_tammy_campos_act4_m94oql"
+  },
+  "NymeriaPlus_v1.0_20230731_s1_angela_mclean_act0_y7gxwk_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230731_s1_angela_mclean_act0_y7gxwk/NymeriaPlus_v1.0_20230731_s1_angela_mclean_act0_y7gxwk_preview_rgb.mp4",
+    "sha1": "0faf35aebe2644c6b7778e97edcb58d16189f965",
+    "sequence_id": "20230731_s1_angela_mclean_act0_y7gxwk"
+  },
+  "NymeriaPlus_v1.0_20230731_s1_angela_mclean_act1_ds7nat_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230731_s1_angela_mclean_act1_ds7nat/NymeriaPlus_v1.0_20230731_s1_angela_mclean_act1_ds7nat_preview_rgb.mp4",
+    "sha1": "6c5aaa3664ba3e1a39e846febdc5e983b94e614a",
+    "sequence_id": "20230731_s1_angela_mclean_act1_ds7nat"
+  },
+  "NymeriaPlus_v1.0_20230731_s1_angela_mclean_act2_4h0qz3_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230731_s1_angela_mclean_act2_4h0qz3/NymeriaPlus_v1.0_20230731_s1_angela_mclean_act2_4h0qz3_preview_rgb.mp4",
+    "sha1": "7bae6c97276322092b0ce1fa4cbbf368a797abbe",
+    "sequence_id": "20230731_s1_angela_mclean_act2_4h0qz3"
+  },
+  "NymeriaPlus_v1.0_20230731_s1_angela_mclean_act3_nwakzz_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230731_s1_angela_mclean_act3_nwakzz/NymeriaPlus_v1.0_20230731_s1_angela_mclean_act3_nwakzz_preview_rgb.mp4",
+    "sha1": "26c0eb9542025ea36403da2fbb5ed2c1439d7803",
+    "sequence_id": "20230731_s1_angela_mclean_act3_nwakzz"
+  },
+  "NymeriaPlus_v1.0_20230801_s0_aimee_davis_act0_afguuq_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230801_s0_aimee_davis_act0_afguuq/NymeriaPlus_v1.0_20230801_s0_aimee_davis_act0_afguuq_preview_rgb.mp4",
+    "sha1": "fa8c53bd0f99031c010d90e5225b46178e8b57a6",
+    "sequence_id": "20230801_s0_aimee_davis_act0_afguuq"
+  },
+  "NymeriaPlus_v1.0_20230801_s0_aimee_davis_act4_mizdat_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230801_s0_aimee_davis_act4_mizdat/NymeriaPlus_v1.0_20230801_s0_aimee_davis_act4_mizdat_preview_rgb.mp4",
+    "sha1": "88ba47ecc669567b0fb8f1c6d7a6a4c7a0292e53",
+    "sequence_id": "20230801_s0_aimee_davis_act4_mizdat"
+  },
+  "NymeriaPlus_v1.0_20230801_s1_alexis_hernandez_act0_abfhom_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230801_s1_alexis_hernandez_act0_abfhom/NymeriaPlus_v1.0_20230801_s1_alexis_hernandez_act0_abfhom_preview_rgb.mp4",
+    "sha1": "ab8874c652628b4c6ed0527484f3749daf405196",
+    "sequence_id": "20230801_s1_alexis_hernandez_act0_abfhom"
+  },
+  "NymeriaPlus_v1.0_20230801_s1_alexis_hernandez_act1_4km3up_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230801_s1_alexis_hernandez_act1_4km3up/NymeriaPlus_v1.0_20230801_s1_alexis_hernandez_act1_4km3up_preview_rgb.mp4",
+    "sha1": "39e83f86597400c5c807fc4e557cb46ae02639a8",
+    "sequence_id": "20230801_s1_alexis_hernandez_act1_4km3up"
+  },
+  "NymeriaPlus_v1.0_20230801_s1_alexis_hernandez_act3_2d7k2y_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230801_s1_alexis_hernandez_act3_2d7k2y/NymeriaPlus_v1.0_20230801_s1_alexis_hernandez_act3_2d7k2y_preview_rgb.mp4",
+    "sha1": "891939b0dee21a8faea9c9a5bd5f305a62e389cc",
+    "sequence_id": "20230801_s1_alexis_hernandez_act3_2d7k2y"
+  },
+  "NymeriaPlus_v1.0_20230801_s1_alexis_hernandez_act4_jydg4c_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230801_s1_alexis_hernandez_act4_jydg4c/NymeriaPlus_v1.0_20230801_s1_alexis_hernandez_act4_jydg4c_preview_rgb.mp4",
+    "sha1": "b37dafbafcca99136811de058a30d712bf49d98c",
+    "sequence_id": "20230801_s1_alexis_hernandez_act4_jydg4c"
+  },
+  "NymeriaPlus_v1.0_20230803_s0_robert_howard_act1_bs6pug_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230803_s0_robert_howard_act1_bs6pug/NymeriaPlus_v1.0_20230803_s0_robert_howard_act1_bs6pug_preview_rgb.mp4",
+    "sha1": "ae1b3501ba22d96556d3ae522adeb596efedfa6c",
+    "sequence_id": "20230803_s0_robert_howard_act1_bs6pug"
+  },
+  "NymeriaPlus_v1.0_20230803_s0_robert_howard_act4_e29s94_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230803_s0_robert_howard_act4_e29s94/NymeriaPlus_v1.0_20230803_s0_robert_howard_act4_e29s94_preview_rgb.mp4",
+    "sha1": "f890d9f4bd34f42078d608e4c8dfde3b0c5748a7",
+    "sequence_id": "20230803_s0_robert_howard_act4_e29s94"
+  },
+  "NymeriaPlus_v1.0_20230807_s0_dominique_frye_act0_331fgc_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230807_s0_dominique_frye_act0_331fgc/NymeriaPlus_v1.0_20230807_s0_dominique_frye_act0_331fgc_preview_rgb.mp4",
+    "sha1": "311720d3a904297d964655f361444d273f8fa4e3",
+    "sequence_id": "20230807_s0_dominique_frye_act0_331fgc"
+  },
+  "NymeriaPlus_v1.0_20230807_s0_dominique_frye_act3_lysseo_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230807_s0_dominique_frye_act3_lysseo/NymeriaPlus_v1.0_20230807_s0_dominique_frye_act3_lysseo_preview_rgb.mp4",
+    "sha1": "e468d11d6bab042d608fbbd71bc7830578069721",
+    "sequence_id": "20230807_s0_dominique_frye_act3_lysseo"
+  },
+  "NymeriaPlus_v1.0_20230807_s1_vanessa_chavez_act2_vvedi0_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230807_s1_vanessa_chavez_act2_vvedi0/NymeriaPlus_v1.0_20230807_s1_vanessa_chavez_act2_vvedi0_preview_rgb.mp4",
+    "sha1": "5213a6f691010b25552a6ae9a74ed88ee9bd961d",
+    "sequence_id": "20230807_s1_vanessa_chavez_act2_vvedi0"
+  },
+  "NymeriaPlus_v1.0_20230807_s1_vanessa_chavez_act3_srm23t_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230807_s1_vanessa_chavez_act3_srm23t/NymeriaPlus_v1.0_20230807_s1_vanessa_chavez_act3_srm23t_preview_rgb.mp4",
+    "sha1": "4e9ff9eaea367907b0f972b28059d75710a081cb",
+    "sequence_id": "20230807_s1_vanessa_chavez_act3_srm23t"
+  },
+  "NymeriaPlus_v1.0_20230807_s1_vanessa_chavez_act4_4x4ib3_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230807_s1_vanessa_chavez_act4_4x4ib3/NymeriaPlus_v1.0_20230807_s1_vanessa_chavez_act4_4x4ib3_preview_rgb.mp4",
+    "sha1": "fef5204979efefc3eb4b6d519df2497dff7e4848",
+    "sequence_id": "20230807_s1_vanessa_chavez_act4_4x4ib3"
+  },
+  "NymeriaPlus_v1.0_20230808_s1_erin_jones_act0_dnanle_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230808_s1_erin_jones_act0_dnanle/NymeriaPlus_v1.0_20230808_s1_erin_jones_act0_dnanle_preview_rgb.mp4",
+    "sha1": "ad34808d6de28316cd2e8c08d97341f0acbf5e5a",
+    "sequence_id": "20230808_s1_erin_jones_act0_dnanle"
+  },
+  "NymeriaPlus_v1.0_20230808_s1_erin_jones_act1_fopolt_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230808_s1_erin_jones_act1_fopolt/NymeriaPlus_v1.0_20230808_s1_erin_jones_act1_fopolt_preview_rgb.mp4",
+    "sha1": "3aa0e03620d8023ff0242ec5dd9261ea74c436bd",
+    "sequence_id": "20230808_s1_erin_jones_act1_fopolt"
+  },
+  "NymeriaPlus_v1.0_20230808_s1_erin_jones_act2_mcj8mg_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230808_s1_erin_jones_act2_mcj8mg/NymeriaPlus_v1.0_20230808_s1_erin_jones_act2_mcj8mg_preview_rgb.mp4",
+    "sha1": "950b4a9fa5ea44b203e41cd077f08b3552e89820",
+    "sequence_id": "20230808_s1_erin_jones_act2_mcj8mg"
+  },
+  "NymeriaPlus_v1.0_20230808_s1_erin_jones_act3_zjg2py_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230808_s1_erin_jones_act3_zjg2py/NymeriaPlus_v1.0_20230808_s1_erin_jones_act3_zjg2py_preview_rgb.mp4",
+    "sha1": "1cf4373f9fd4b12c70c07e805367601752fff482",
+    "sequence_id": "20230808_s1_erin_jones_act3_zjg2py"
+  },
+  "NymeriaPlus_v1.0_20230808_s1_erin_jones_act4_77wkz6_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230808_s1_erin_jones_act4_77wkz6/NymeriaPlus_v1.0_20230808_s1_erin_jones_act4_77wkz6_preview_rgb.mp4",
+    "sha1": "11903e2a282dc358457640fa5d59bfc84be88c6b",
+    "sequence_id": "20230808_s1_erin_jones_act4_77wkz6"
+  },
+  "NymeriaPlus_v1.0_20230809_s1_laura_smith_act1_iarj4m_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230809_s1_laura_smith_act1_iarj4m/NymeriaPlus_v1.0_20230809_s1_laura_smith_act1_iarj4m_preview_rgb.mp4",
+    "sha1": "51a9911635e5a7756997cbc564dada7ed9bb8ddc",
+    "sequence_id": "20230809_s1_laura_smith_act1_iarj4m"
+  },
+  "NymeriaPlus_v1.0_20230814_s0_leah_gaines_act1_4u9p3x_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230814_s0_leah_gaines_act1_4u9p3x/NymeriaPlus_v1.0_20230814_s0_leah_gaines_act1_4u9p3x_preview_rgb.mp4",
+    "sha1": "56b2633dc36ebfbf319726cb3b08d20d1e8f5465",
+    "sequence_id": "20230814_s0_leah_gaines_act1_4u9p3x"
+  },
+  "NymeriaPlus_v1.0_20230814_s0_leah_gaines_act4_6up73n_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230814_s0_leah_gaines_act4_6up73n/NymeriaPlus_v1.0_20230814_s0_leah_gaines_act4_6up73n_preview_rgb.mp4",
+    "sha1": "d22668910b9b4a54033ecbfb2d2b49bae7fdf2ff",
+    "sequence_id": "20230814_s0_leah_gaines_act4_6up73n"
+  },
+  "NymeriaPlus_v1.0_20230814_s1_david_hall_act0_n9k3wo_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230814_s1_david_hall_act0_n9k3wo/NymeriaPlus_v1.0_20230814_s1_david_hall_act0_n9k3wo_preview_rgb.mp4",
+    "sha1": "6d2d604ed92b987d0a3417f9e6e2657753ac11b9",
+    "sequence_id": "20230814_s1_david_hall_act0_n9k3wo"
+  },
+  "NymeriaPlus_v1.0_20230814_s1_david_hall_act2_p5fpnm_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230814_s1_david_hall_act2_p5fpnm/NymeriaPlus_v1.0_20230814_s1_david_hall_act2_p5fpnm_preview_rgb.mp4",
+    "sha1": "6171206456662d05036fa4a6893d0815b320d877",
+    "sequence_id": "20230814_s1_david_hall_act2_p5fpnm"
+  },
+  "NymeriaPlus_v1.0_20230814_s1_david_hall_act3_wtgp87_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230814_s1_david_hall_act3_wtgp87/NymeriaPlus_v1.0_20230814_s1_david_hall_act3_wtgp87_preview_rgb.mp4",
+    "sha1": "110446d0760036ee426cf2516772b21ec40bb1c3",
+    "sequence_id": "20230814_s1_david_hall_act3_wtgp87"
+  },
+  "NymeriaPlus_v1.0_20230815_s0_samantha_lester_act0_513kae_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230815_s0_samantha_lester_act0_513kae/NymeriaPlus_v1.0_20230815_s0_samantha_lester_act0_513kae_preview_rgb.mp4",
+    "sha1": "c6f5f4e3edd02f2e62077a3bf6522afa7595d2e1",
+    "sequence_id": "20230815_s0_samantha_lester_act0_513kae"
+  },
+  "NymeriaPlus_v1.0_20230815_s1_lisa_colon_act3_okbf3p_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230815_s1_lisa_colon_act3_okbf3p/NymeriaPlus_v1.0_20230815_s1_lisa_colon_act3_okbf3p_preview_rgb.mp4",
+    "sha1": "a4c4cab1bccdc5aa1479ff9c81b0d4e3bc0299cd",
+    "sequence_id": "20230815_s1_lisa_colon_act3_okbf3p"
+  },
+  "NymeriaPlus_v1.0_20230815_s1_lisa_colon_act4_9e2tlp_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230815_s1_lisa_colon_act4_9e2tlp/NymeriaPlus_v1.0_20230815_s1_lisa_colon_act4_9e2tlp_preview_rgb.mp4",
+    "sha1": "dd44f9b09fbeec5cfeb62b2e61a6082d0cc21d58",
+    "sequence_id": "20230815_s1_lisa_colon_act4_9e2tlp"
+  },
+  "NymeriaPlus_v1.0_20230816_s0_mary_ortiz_act0_5nkmtn_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230816_s0_mary_ortiz_act0_5nkmtn/NymeriaPlus_v1.0_20230816_s0_mary_ortiz_act0_5nkmtn_preview_rgb.mp4",
+    "sha1": "3eb3c003ee60fb38e09eaab12dee49c5db8d5218",
+    "sequence_id": "20230816_s0_mary_ortiz_act0_5nkmtn"
+  },
+  "NymeriaPlus_v1.0_20230816_s0_mary_ortiz_act1_iw5z7u_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230816_s0_mary_ortiz_act1_iw5z7u/NymeriaPlus_v1.0_20230816_s0_mary_ortiz_act1_iw5z7u_preview_rgb.mp4",
+    "sha1": "b2bfe1a65250c02f5acd528fdbe2b09676f32c4f",
+    "sequence_id": "20230816_s0_mary_ortiz_act1_iw5z7u"
+  },
+  "NymeriaPlus_v1.0_20230816_s0_mary_ortiz_act2_c3xkh3_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230816_s0_mary_ortiz_act2_c3xkh3/NymeriaPlus_v1.0_20230816_s0_mary_ortiz_act2_c3xkh3_preview_rgb.mp4",
+    "sha1": "4eb0b6dc0b61c2d67c23a8918fc1383a3045e176",
+    "sequence_id": "20230816_s0_mary_ortiz_act2_c3xkh3"
+  },
+  "NymeriaPlus_v1.0_20230816_s0_mary_ortiz_act3_6rti4q_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230816_s0_mary_ortiz_act3_6rti4q/NymeriaPlus_v1.0_20230816_s0_mary_ortiz_act3_6rti4q_preview_rgb.mp4",
+    "sha1": "6f5f18f8979344e6db0b303a1061324102583985",
+    "sequence_id": "20230816_s0_mary_ortiz_act3_6rti4q"
+  },
+  "NymeriaPlus_v1.0_20230816_s1_jeffery_bryant_act2_3x9cx1_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230816_s1_jeffery_bryant_act2_3x9cx1/NymeriaPlus_v1.0_20230816_s1_jeffery_bryant_act2_3x9cx1_preview_rgb.mp4",
+    "sha1": "9efdd468c81743c58fdfb4b16d8dd511afaee6cc",
+    "sequence_id": "20230816_s1_jeffery_bryant_act2_3x9cx1"
+  },
+  "NymeriaPlus_v1.0_20230816_s1_jeffery_bryant_act3_ln6bpy_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230816_s1_jeffery_bryant_act3_ln6bpy/NymeriaPlus_v1.0_20230816_s1_jeffery_bryant_act3_ln6bpy_preview_rgb.mp4",
+    "sha1": "c0ebdbe1a6fc4226435881a44bf5b7f3b2c92671",
+    "sequence_id": "20230816_s1_jeffery_bryant_act3_ln6bpy"
+  },
+  "NymeriaPlus_v1.0_20230817_s0_brittney_powell_act0_gpjfxe_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230817_s0_brittney_powell_act0_gpjfxe/NymeriaPlus_v1.0_20230817_s0_brittney_powell_act0_gpjfxe_preview_rgb.mp4",
+    "sha1": "389ed6bc362aa45befe43d9ce411407cdc313ad1",
+    "sequence_id": "20230817_s0_brittney_powell_act0_gpjfxe"
+  },
+  "NymeriaPlus_v1.0_20230817_s0_brittney_powell_act1_tdosac_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230817_s0_brittney_powell_act1_tdosac/NymeriaPlus_v1.0_20230817_s0_brittney_powell_act1_tdosac_preview_rgb.mp4",
+    "sha1": "e7ba4ce25ce15df4a3457bd55ab27f6eee403ac7",
+    "sequence_id": "20230817_s0_brittney_powell_act1_tdosac"
+  },
+  "NymeriaPlus_v1.0_20230817_s0_brittney_powell_act2_87vydu_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230817_s0_brittney_powell_act2_87vydu/NymeriaPlus_v1.0_20230817_s0_brittney_powell_act2_87vydu_preview_rgb.mp4",
+    "sha1": "5e005bd0a582b048b6ba6fd6956c66da404b1ae9",
+    "sequence_id": "20230817_s0_brittney_powell_act2_87vydu"
+  },
+  "NymeriaPlus_v1.0_20230817_s0_brittney_powell_act3_1t2she_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230817_s0_brittney_powell_act3_1t2she/NymeriaPlus_v1.0_20230817_s0_brittney_powell_act3_1t2she_preview_rgb.mp4",
+    "sha1": "1c09a6bf4214dd2d6d2bff999d622d20e22271e7",
+    "sequence_id": "20230817_s0_brittney_powell_act3_1t2she"
+  },
+  "NymeriaPlus_v1.0_20230817_s1_rebecca_ward_act0_jwnzwk_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230817_s1_rebecca_ward_act0_jwnzwk/NymeriaPlus_v1.0_20230817_s1_rebecca_ward_act0_jwnzwk_preview_rgb.mp4",
+    "sha1": "03901102a1944ba201eded5af38a36aef10ae97b",
+    "sequence_id": "20230817_s1_rebecca_ward_act0_jwnzwk"
+  },
+  "NymeriaPlus_v1.0_20230817_s1_rebecca_ward_act1_v7qxvk_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230817_s1_rebecca_ward_act1_v7qxvk/NymeriaPlus_v1.0_20230817_s1_rebecca_ward_act1_v7qxvk_preview_rgb.mp4",
+    "sha1": "7d84732422cc8d7a788dbdbcc43f5e4831ba0146",
+    "sequence_id": "20230817_s1_rebecca_ward_act1_v7qxvk"
+  },
+  "NymeriaPlus_v1.0_20230818_s0_amy_padilla_act2_tcmqjj_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230818_s0_amy_padilla_act2_tcmqjj/NymeriaPlus_v1.0_20230818_s0_amy_padilla_act2_tcmqjj_preview_rgb.mp4",
+    "sha1": "9380be102bb386bd5189320579cf0a3a97b5c3c5",
+    "sequence_id": "20230818_s0_amy_padilla_act2_tcmqjj"
+  },
+  "NymeriaPlus_v1.0_20230818_s0_amy_padilla_act4_dq1iuq_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230818_s0_amy_padilla_act4_dq1iuq/NymeriaPlus_v1.0_20230818_s0_amy_padilla_act4_dq1iuq_preview_rgb.mp4",
+    "sha1": "e439a422d02c35ea473b7cc86fdfdddfe743f7a6",
+    "sequence_id": "20230818_s0_amy_padilla_act4_dq1iuq"
+  },
+  "NymeriaPlus_v1.0_20230818_s1_daniel_gregory_act0_mfziu6_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230818_s1_daniel_gregory_act0_mfziu6/NymeriaPlus_v1.0_20230818_s1_daniel_gregory_act0_mfziu6_preview_rgb.mp4",
+    "sha1": "2406837fb8e8f5713e9d3d2ea4f462d4bcc2b097",
+    "sequence_id": "20230818_s1_daniel_gregory_act0_mfziu6"
+  },
+  "NymeriaPlus_v1.0_20230821_s1_william_wilson_act0_y0uh8p_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230821_s1_william_wilson_act0_y0uh8p/NymeriaPlus_v1.0_20230821_s1_william_wilson_act0_y0uh8p_preview_rgb.mp4",
+    "sha1": "bdfeabd84524988d2551aa3fb5c503c8e176e6dd",
+    "sequence_id": "20230821_s1_william_wilson_act0_y0uh8p"
+  },
+  "NymeriaPlus_v1.0_20230821_s1_william_wilson_act2_4pmg5k_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230821_s1_william_wilson_act2_4pmg5k/NymeriaPlus_v1.0_20230821_s1_william_wilson_act2_4pmg5k_preview_rgb.mp4",
+    "sha1": "de83159c77953ecbdead6455d3ef516580f66a47",
+    "sequence_id": "20230821_s1_william_wilson_act2_4pmg5k"
+  },
+  "NymeriaPlus_v1.0_20230821_s1_william_wilson_act3_gnf0bz_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230821_s1_william_wilson_act3_gnf0bz/NymeriaPlus_v1.0_20230821_s1_william_wilson_act3_gnf0bz_preview_rgb.mp4",
+    "sha1": "badf2d979853b044acbb24be491fcbb2ff3f7f36",
+    "sequence_id": "20230821_s1_william_wilson_act3_gnf0bz"
+  },
+  "NymeriaPlus_v1.0_20230822_s0_kyle_parker_act0_8uuizk_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230822_s0_kyle_parker_act0_8uuizk/NymeriaPlus_v1.0_20230822_s0_kyle_parker_act0_8uuizk_preview_rgb.mp4",
+    "sha1": "bd6b387ce48cef2639bd39b835876d59ff1f5b71",
+    "sequence_id": "20230822_s0_kyle_parker_act0_8uuizk"
+  },
+  "NymeriaPlus_v1.0_20230822_s0_kyle_parker_act1_0t4wnw_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230822_s0_kyle_parker_act1_0t4wnw/NymeriaPlus_v1.0_20230822_s0_kyle_parker_act1_0t4wnw_preview_rgb.mp4",
+    "sha1": "ba9459c1b32a812534140686a00a755295057182",
+    "sequence_id": "20230822_s0_kyle_parker_act1_0t4wnw"
+  },
+  "NymeriaPlus_v1.0_20230822_s0_kyle_parker_act2_y3l7lv_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230822_s0_kyle_parker_act2_y3l7lv/NymeriaPlus_v1.0_20230822_s0_kyle_parker_act2_y3l7lv_preview_rgb.mp4",
+    "sha1": "0dec77205ea4227409181e3c7560e5ff1fd6d6ab",
+    "sequence_id": "20230822_s0_kyle_parker_act2_y3l7lv"
+  },
+  "NymeriaPlus_v1.0_20230822_s0_kyle_parker_act4_dqa50g_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230822_s0_kyle_parker_act4_dqa50g/NymeriaPlus_v1.0_20230822_s0_kyle_parker_act4_dqa50g_preview_rgb.mp4",
+    "sha1": "e2144775b6cfaf874f2cefa5cd881a1d52e05875",
+    "sequence_id": "20230822_s0_kyle_parker_act4_dqa50g"
+  },
+  "NymeriaPlus_v1.0_20230822_s1_joshua_rice_act0_b4rale_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230822_s1_joshua_rice_act0_b4rale/NymeriaPlus_v1.0_20230822_s1_joshua_rice_act0_b4rale_preview_rgb.mp4",
+    "sha1": "84f8b0048fbb69f0471da9c09bc8abe5d196fd2e",
+    "sequence_id": "20230822_s1_joshua_rice_act0_b4rale"
+  },
+  "NymeriaPlus_v1.0_20230822_s1_joshua_rice_act3_mw83hw_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230822_s1_joshua_rice_act3_mw83hw/NymeriaPlus_v1.0_20230822_s1_joshua_rice_act3_mw83hw_preview_rgb.mp4",
+    "sha1": "1fa78778391b570cba6228d813e33c25f9f06483",
+    "sequence_id": "20230822_s1_joshua_rice_act3_mw83hw"
+  },
+  "NymeriaPlus_v1.0_20230822_s1_joshua_rice_act4_nud8gw_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230822_s1_joshua_rice_act4_nud8gw/NymeriaPlus_v1.0_20230822_s1_joshua_rice_act4_nud8gw_preview_rgb.mp4",
+    "sha1": "e9546243c9aa0e95d05d435dab30a2f477aa0cdd",
+    "sequence_id": "20230822_s1_joshua_rice_act4_nud8gw"
+  },
+  "NymeriaPlus_v1.0_20230823_s0_evelyn_moody_act0_zkzw4v_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230823_s0_evelyn_moody_act0_zkzw4v/NymeriaPlus_v1.0_20230823_s0_evelyn_moody_act0_zkzw4v_preview_rgb.mp4",
+    "sha1": "da8ea7a6a36d9803aa454c89a40ce673f9d30b0a",
+    "sequence_id": "20230823_s0_evelyn_moody_act0_zkzw4v"
+  },
+  "NymeriaPlus_v1.0_20230823_s0_evelyn_moody_act1_s82p2e_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230823_s0_evelyn_moody_act1_s82p2e/NymeriaPlus_v1.0_20230823_s0_evelyn_moody_act1_s82p2e_preview_rgb.mp4",
+    "sha1": "0ce68e96b2d4ece3a6c54cc601d0cb1d9e022b6e",
+    "sequence_id": "20230823_s0_evelyn_moody_act1_s82p2e"
+  },
+  "NymeriaPlus_v1.0_20230823_s0_evelyn_moody_act2_scckao_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230823_s0_evelyn_moody_act2_scckao/NymeriaPlus_v1.0_20230823_s0_evelyn_moody_act2_scckao_preview_rgb.mp4",
+    "sha1": "d73679907ef7092e08b0a5fee3bb4402ec6915ce",
+    "sequence_id": "20230823_s0_evelyn_moody_act2_scckao"
+  },
+  "NymeriaPlus_v1.0_20230823_s0_evelyn_moody_act3_agwz0y_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230823_s0_evelyn_moody_act3_agwz0y/NymeriaPlus_v1.0_20230823_s0_evelyn_moody_act3_agwz0y_preview_rgb.mp4",
+    "sha1": "5c598913705d826995eadee81495edc25182e268",
+    "sequence_id": "20230823_s0_evelyn_moody_act3_agwz0y"
+  },
+  "NymeriaPlus_v1.0_20230823_s1_alison_riddle_act0_xf9eze_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230823_s1_alison_riddle_act0_xf9eze/NymeriaPlus_v1.0_20230823_s1_alison_riddle_act0_xf9eze_preview_rgb.mp4",
+    "sha1": "76334b64d1df381be5ab378635d2cd6c35382367",
+    "sequence_id": "20230823_s1_alison_riddle_act0_xf9eze"
+  },
+  "NymeriaPlus_v1.0_20230823_s1_alison_riddle_act1_ayav9z_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230823_s1_alison_riddle_act1_ayav9z/NymeriaPlus_v1.0_20230823_s1_alison_riddle_act1_ayav9z_preview_rgb.mp4",
+    "sha1": "9e50cdf01cd981669a1aec8d8db2c6a38cb189b2",
+    "sequence_id": "20230823_s1_alison_riddle_act1_ayav9z"
+  },
+  "NymeriaPlus_v1.0_20230823_s1_alison_riddle_act2_oetobg_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230823_s1_alison_riddle_act2_oetobg/NymeriaPlus_v1.0_20230823_s1_alison_riddle_act2_oetobg_preview_rgb.mp4",
+    "sha1": "5d58c6a606a5fdeae9da9da67e50de49f319688e",
+    "sequence_id": "20230823_s1_alison_riddle_act2_oetobg"
+  },
+  "NymeriaPlus_v1.0_20230823_s1_alison_riddle_act3_ij6e0r_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230823_s1_alison_riddle_act3_ij6e0r/NymeriaPlus_v1.0_20230823_s1_alison_riddle_act3_ij6e0r_preview_rgb.mp4",
+    "sha1": "07a73850c47963183b1507b00cfb1f51dbb0fe07",
+    "sequence_id": "20230823_s1_alison_riddle_act3_ij6e0r"
+  },
+  "NymeriaPlus_v1.0_20230823_s1_alison_riddle_act4_cj51l5_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230823_s1_alison_riddle_act4_cj51l5/NymeriaPlus_v1.0_20230823_s1_alison_riddle_act4_cj51l5_preview_rgb.mp4",
+    "sha1": "2df743c65fea65b200b6a0830a401ec27b66e4bf",
+    "sequence_id": "20230823_s1_alison_riddle_act4_cj51l5"
+  },
+  "NymeriaPlus_v1.0_20230824_s0_kim_wilkins_act0_ymr6tw_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230824_s0_kim_wilkins_act0_ymr6tw/NymeriaPlus_v1.0_20230824_s0_kim_wilkins_act0_ymr6tw_preview_rgb.mp4",
+    "sha1": "8f4b7d0d79d7f5f3ed0cddb86421ef24a2b5f496",
+    "sequence_id": "20230824_s0_kim_wilkins_act0_ymr6tw"
+  },
+  "NymeriaPlus_v1.0_20230824_s0_kim_wilkins_act4_vkjf3l_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230824_s0_kim_wilkins_act4_vkjf3l/NymeriaPlus_v1.0_20230824_s0_kim_wilkins_act4_vkjf3l_preview_rgb.mp4",
+    "sha1": "1721327d3094e42f69577de5447c52913b7ce9cf",
+    "sequence_id": "20230824_s0_kim_wilkins_act4_vkjf3l"
+  },
+  "NymeriaPlus_v1.0_20230824_s1_jenna_farmer_act0_xx0xn9_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230824_s1_jenna_farmer_act0_xx0xn9/NymeriaPlus_v1.0_20230824_s1_jenna_farmer_act0_xx0xn9_preview_rgb.mp4",
+    "sha1": "2679b75aab6ed4039ea64c169227e02bc199c09d",
+    "sequence_id": "20230824_s1_jenna_farmer_act0_xx0xn9"
+  },
+  "NymeriaPlus_v1.0_20230824_s1_jenna_farmer_act1_q7ykv2_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230824_s1_jenna_farmer_act1_q7ykv2/NymeriaPlus_v1.0_20230824_s1_jenna_farmer_act1_q7ykv2_preview_rgb.mp4",
+    "sha1": "708abc44afbf53d3b5c943c5a15b6b827175b2d8",
+    "sequence_id": "20230824_s1_jenna_farmer_act1_q7ykv2"
+  },
+  "NymeriaPlus_v1.0_20230824_s1_jenna_farmer_act2_k23z0y_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230824_s1_jenna_farmer_act2_k23z0y/NymeriaPlus_v1.0_20230824_s1_jenna_farmer_act2_k23z0y_preview_rgb.mp4",
+    "sha1": "03b0290797a286b455cbcefe39792fa711ab5dfc",
+    "sequence_id": "20230824_s1_jenna_farmer_act2_k23z0y"
+  },
+  "NymeriaPlus_v1.0_20230825_s0_carrie_robinson_act0_08nph3_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230825_s0_carrie_robinson_act0_08nph3/NymeriaPlus_v1.0_20230825_s0_carrie_robinson_act0_08nph3_preview_rgb.mp4",
+    "sha1": "447c59988afd1d5486a5abf901b2c837841d3e32",
+    "sequence_id": "20230825_s0_carrie_robinson_act0_08nph3"
+  },
+  "NymeriaPlus_v1.0_20230825_s0_carrie_robinson_act1_kzs086_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230825_s0_carrie_robinson_act1_kzs086/NymeriaPlus_v1.0_20230825_s0_carrie_robinson_act1_kzs086_preview_rgb.mp4",
+    "sha1": "7881c07f7b94b869f446233addf8ac640325fccd",
+    "sequence_id": "20230825_s0_carrie_robinson_act1_kzs086"
+  },
+  "NymeriaPlus_v1.0_20230825_s0_carrie_robinson_act3_b7mbgc_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230825_s0_carrie_robinson_act3_b7mbgc/NymeriaPlus_v1.0_20230825_s0_carrie_robinson_act3_b7mbgc_preview_rgb.mp4",
+    "sha1": "a9a26cdb588e04627f4409a67122fa2b322a7e0b",
+    "sequence_id": "20230825_s0_carrie_robinson_act3_b7mbgc"
+  },
+  "NymeriaPlus_v1.0_20230825_s0_carrie_robinson_act4_uo8b2x_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230825_s0_carrie_robinson_act4_uo8b2x/NymeriaPlus_v1.0_20230825_s0_carrie_robinson_act4_uo8b2x_preview_rgb.mp4",
+    "sha1": "b84494f1be5c7ef32bc5f87c5bc3a7ebbbc77191",
+    "sequence_id": "20230825_s0_carrie_robinson_act4_uo8b2x"
+  },
+  "NymeriaPlus_v1.0_20230825_s1_alejandra_reynolds_act0_pbn5z4_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230825_s1_alejandra_reynolds_act0_pbn5z4/NymeriaPlus_v1.0_20230825_s1_alejandra_reynolds_act0_pbn5z4_preview_rgb.mp4",
+    "sha1": "d2b726c9088141036ab91b5431fe75ade058b80e",
+    "sequence_id": "20230825_s1_alejandra_reynolds_act0_pbn5z4"
+  },
+  "NymeriaPlus_v1.0_20230825_s1_alejandra_reynolds_act1_5i0rcc_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230825_s1_alejandra_reynolds_act1_5i0rcc/NymeriaPlus_v1.0_20230825_s1_alejandra_reynolds_act1_5i0rcc_preview_rgb.mp4",
+    "sha1": "b643069f295fda985b1d210ae938db135afad09c",
+    "sequence_id": "20230825_s1_alejandra_reynolds_act1_5i0rcc"
+  },
+  "NymeriaPlus_v1.0_20230825_s1_alejandra_reynolds_act3_b3i6kj_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230825_s1_alejandra_reynolds_act3_b3i6kj/NymeriaPlus_v1.0_20230825_s1_alejandra_reynolds_act3_b3i6kj_preview_rgb.mp4",
+    "sha1": "756e5638cb3bb8332dd415a9e065d530d6299054",
+    "sequence_id": "20230825_s1_alejandra_reynolds_act3_b3i6kj"
+  },
+  "NymeriaPlus_v1.0_20230825_s1_alejandra_reynolds_act4_qmtzl9_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230825_s1_alejandra_reynolds_act4_qmtzl9/NymeriaPlus_v1.0_20230825_s1_alejandra_reynolds_act4_qmtzl9_preview_rgb.mp4",
+    "sha1": "5aa0707a6dc590d805841e330b6b4a393ace40c8",
+    "sequence_id": "20230825_s1_alejandra_reynolds_act4_qmtzl9"
+  },
+  "NymeriaPlus_v1.0_20230828_s0_kaylee_johnson_act0_h03kly_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230828_s0_kaylee_johnson_act0_h03kly/NymeriaPlus_v1.0_20230828_s0_kaylee_johnson_act0_h03kly_preview_rgb.mp4",
+    "sha1": "742fddaa2455995a6a34eae92aae6c43a78593ec",
+    "sequence_id": "20230828_s0_kaylee_johnson_act0_h03kly"
+  },
+  "NymeriaPlus_v1.0_20230828_s0_kaylee_johnson_act1_svrk6s_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230828_s0_kaylee_johnson_act1_svrk6s/NymeriaPlus_v1.0_20230828_s0_kaylee_johnson_act1_svrk6s_preview_rgb.mp4",
+    "sha1": "0334d628c7fbb0675b6d7af49a539e1b329d5fa6",
+    "sequence_id": "20230828_s0_kaylee_johnson_act1_svrk6s"
+  },
+  "NymeriaPlus_v1.0_20230828_s0_kaylee_johnson_act2_2ew9cq_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230828_s0_kaylee_johnson_act2_2ew9cq/NymeriaPlus_v1.0_20230828_s0_kaylee_johnson_act2_2ew9cq_preview_rgb.mp4",
+    "sha1": "0c84c4dbcf0dc8f03fdf0c058bba6a393c8c05b0",
+    "sequence_id": "20230828_s0_kaylee_johnson_act2_2ew9cq"
+  },
+  "NymeriaPlus_v1.0_20230828_s0_kaylee_johnson_act4_lt2qge_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230828_s0_kaylee_johnson_act4_lt2qge/NymeriaPlus_v1.0_20230828_s0_kaylee_johnson_act4_lt2qge_preview_rgb.mp4",
+    "sha1": "df344908d5f22c2854c2943f101cf899ddd3add8",
+    "sequence_id": "20230828_s0_kaylee_johnson_act4_lt2qge"
+  },
+  "NymeriaPlus_v1.0_20230828_s1_omar_patterson_act0_gc76xs_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230828_s1_omar_patterson_act0_gc76xs/NymeriaPlus_v1.0_20230828_s1_omar_patterson_act0_gc76xs_preview_rgb.mp4",
+    "sha1": "e3a5c05cc7d4b01fe8e32ee3b22d429da5da58d9",
+    "sequence_id": "20230828_s1_omar_patterson_act0_gc76xs"
+  },
+  "NymeriaPlus_v1.0_20230828_s1_omar_patterson_act1_jtvh4v_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230828_s1_omar_patterson_act1_jtvh4v/NymeriaPlus_v1.0_20230828_s1_omar_patterson_act1_jtvh4v_preview_rgb.mp4",
+    "sha1": "d17f26145a9e739f024d5962e40f2e1c9839bb37",
+    "sequence_id": "20230828_s1_omar_patterson_act1_jtvh4v"
+  },
+  "NymeriaPlus_v1.0_20230828_s1_omar_patterson_act2_qvj1is_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230828_s1_omar_patterson_act2_qvj1is/NymeriaPlus_v1.0_20230828_s1_omar_patterson_act2_qvj1is_preview_rgb.mp4",
+    "sha1": "8730a0bd3cd5fb4c05f37f7200153509c0448fb6",
+    "sequence_id": "20230828_s1_omar_patterson_act2_qvj1is"
+  },
+  "NymeriaPlus_v1.0_20230828_s1_omar_patterson_act3_8fvdhs_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230828_s1_omar_patterson_act3_8fvdhs/NymeriaPlus_v1.0_20230828_s1_omar_patterson_act3_8fvdhs_preview_rgb.mp4",
+    "sha1": "7ecbfe6ed870928fff7bf0ecd361b2a599b7238e",
+    "sequence_id": "20230828_s1_omar_patterson_act3_8fvdhs"
+  },
+  "NymeriaPlus_v1.0_20230828_s1_omar_patterson_act4_seazrw_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230828_s1_omar_patterson_act4_seazrw/NymeriaPlus_v1.0_20230828_s1_omar_patterson_act4_seazrw_preview_rgb.mp4",
+    "sha1": "4b591e250ebef7671d557ea7d1e85789eba22ae1",
+    "sequence_id": "20230828_s1_omar_patterson_act4_seazrw"
+  },
+  "NymeriaPlus_v1.0_20230829_s0_ray_humphrey_act0_bqdgv9_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230829_s0_ray_humphrey_act0_bqdgv9/NymeriaPlus_v1.0_20230829_s0_ray_humphrey_act0_bqdgv9_preview_rgb.mp4",
+    "sha1": "d86786b79faed755ca41b3584fed48140241fdca",
+    "sequence_id": "20230829_s0_ray_humphrey_act0_bqdgv9"
+  },
+  "NymeriaPlus_v1.0_20230829_s0_ray_humphrey_act1_24twv4_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230829_s0_ray_humphrey_act1_24twv4/NymeriaPlus_v1.0_20230829_s0_ray_humphrey_act1_24twv4_preview_rgb.mp4",
+    "sha1": "04495bd7df19314cc663650846a35ee5d476fff5",
+    "sequence_id": "20230829_s0_ray_humphrey_act1_24twv4"
+  },
+  "NymeriaPlus_v1.0_20230829_s0_ray_humphrey_act3_2xl28v_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230829_s0_ray_humphrey_act3_2xl28v/NymeriaPlus_v1.0_20230829_s0_ray_humphrey_act3_2xl28v_preview_rgb.mp4",
+    "sha1": "01993f535bc8d81e54c941d12f9ded7591ff873e",
+    "sequence_id": "20230829_s0_ray_humphrey_act3_2xl28v"
+  },
+  "NymeriaPlus_v1.0_20230829_s1_angel_roberts_act0_ufwa0v_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230829_s1_angel_roberts_act0_ufwa0v/NymeriaPlus_v1.0_20230829_s1_angel_roberts_act0_ufwa0v_preview_rgb.mp4",
+    "sha1": "3fbd103992688d17f3e2f2dc1fe8693fed5df80c",
+    "sequence_id": "20230829_s1_angel_roberts_act0_ufwa0v"
+  },
+  "NymeriaPlus_v1.0_20230829_s1_angel_roberts_act1_pid42h_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230829_s1_angel_roberts_act1_pid42h/NymeriaPlus_v1.0_20230829_s1_angel_roberts_act1_pid42h_preview_rgb.mp4",
+    "sha1": "8dec05b5fae4a132e31889479497187ccb067df0",
+    "sequence_id": "20230829_s1_angel_roberts_act1_pid42h"
+  },
+  "NymeriaPlus_v1.0_20230829_s1_angel_roberts_act3_7weiod_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230829_s1_angel_roberts_act3_7weiod/NymeriaPlus_v1.0_20230829_s1_angel_roberts_act3_7weiod_preview_rgb.mp4",
+    "sha1": "91b39ce113b966b93945065b613a041541f73116",
+    "sequence_id": "20230829_s1_angel_roberts_act3_7weiod"
+  },
+  "NymeriaPlus_v1.0_20230829_s1_angel_roberts_act4_nsvu15_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230829_s1_angel_roberts_act4_nsvu15/NymeriaPlus_v1.0_20230829_s1_angel_roberts_act4_nsvu15_preview_rgb.mp4",
+    "sha1": "08fb46e0a7bc48662b79377008f2ec877e9d30de",
+    "sequence_id": "20230829_s1_angel_roberts_act4_nsvu15"
+  },
+  "NymeriaPlus_v1.0_20230830_s0_jason_vaughn_act1_wjd3ye_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230830_s0_jason_vaughn_act1_wjd3ye/NymeriaPlus_v1.0_20230830_s0_jason_vaughn_act1_wjd3ye_preview_rgb.mp4",
+    "sha1": "9a07683f8714ee7a166e2b6657593a4bdd4b722a",
+    "sequence_id": "20230830_s0_jason_vaughn_act1_wjd3ye"
+  },
+  "NymeriaPlus_v1.0_20230830_s1_christy_ramirez_act3_xb7h1m_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230830_s1_christy_ramirez_act3_xb7h1m/NymeriaPlus_v1.0_20230830_s1_christy_ramirez_act3_xb7h1m_preview_rgb.mp4",
+    "sha1": "0da5b4f6c86f5481c9f10a166095df6613e70e49",
+    "sequence_id": "20230830_s1_christy_ramirez_act3_xb7h1m"
+  },
+  "NymeriaPlus_v1.0_20230901_s0_thomas_marks_act3_1a99i8_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230901_s0_thomas_marks_act3_1a99i8/NymeriaPlus_v1.0_20230901_s0_thomas_marks_act3_1a99i8_preview_rgb.mp4",
+    "sha1": "5a29404547d7b421f6c887effe7d62defa4103b5",
+    "sequence_id": "20230901_s0_thomas_marks_act3_1a99i8"
+  },
+  "NymeriaPlus_v1.0_20230901_s1_hannah_brown_act1_tfcxk8_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230901_s1_hannah_brown_act1_tfcxk8/NymeriaPlus_v1.0_20230901_s1_hannah_brown_act1_tfcxk8_preview_rgb.mp4",
+    "sha1": "e46f70845b7cdbbc08e8252808ccc2a566a1765c",
+    "sequence_id": "20230901_s1_hannah_brown_act1_tfcxk8"
+  },
+  "NymeriaPlus_v1.0_20230901_s1_hannah_brown_act3_2r6hss_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230901_s1_hannah_brown_act3_2r6hss/NymeriaPlus_v1.0_20230901_s1_hannah_brown_act3_2r6hss_preview_rgb.mp4",
+    "sha1": "87cb7977076ef2b1a45480e919b4fec397e313a8",
+    "sequence_id": "20230901_s1_hannah_brown_act3_2r6hss"
+  },
+  "NymeriaPlus_v1.0_20230906_s0_pam_nelson_act0_29c839_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230906_s0_pam_nelson_act0_29c839/NymeriaPlus_v1.0_20230906_s0_pam_nelson_act0_29c839_preview_rgb.mp4",
+    "sha1": "767b1056cc4a0bae32c37fc9d8d66c5f008c22f8",
+    "sequence_id": "20230906_s0_pam_nelson_act0_29c839"
+  },
+  "NymeriaPlus_v1.0_20230906_s0_pam_nelson_act1_qihxej_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230906_s0_pam_nelson_act1_qihxej/NymeriaPlus_v1.0_20230906_s0_pam_nelson_act1_qihxej_preview_rgb.mp4",
+    "sha1": "983b0fee517bff46f4e2e899a2626954272d4ee7",
+    "sequence_id": "20230906_s0_pam_nelson_act1_qihxej"
+  },
+  "NymeriaPlus_v1.0_20230906_s0_pam_nelson_act3_0b72qt_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230906_s0_pam_nelson_act3_0b72qt/NymeriaPlus_v1.0_20230906_s0_pam_nelson_act3_0b72qt_preview_rgb.mp4",
+    "sha1": "cb84768449f4c6033eb586aec8b467fc1f78eb8f",
+    "sequence_id": "20230906_s0_pam_nelson_act3_0b72qt"
+  },
+  "NymeriaPlus_v1.0_20230906_s0_pam_nelson_act4_6st6k5_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230906_s0_pam_nelson_act4_6st6k5/NymeriaPlus_v1.0_20230906_s0_pam_nelson_act4_6st6k5_preview_rgb.mp4",
+    "sha1": "ca5c4781042842b7ee7a5ef02086b0a5c04eb690",
+    "sequence_id": "20230906_s0_pam_nelson_act4_6st6k5"
+  },
+  "NymeriaPlus_v1.0_20230906_s1_ashley_owens_act0_jhib9w_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230906_s1_ashley_owens_act0_jhib9w/NymeriaPlus_v1.0_20230906_s1_ashley_owens_act0_jhib9w_preview_rgb.mp4",
+    "sha1": "6dee8b98cb2b89106e63bef28b66fbfad7cf5e12",
+    "sequence_id": "20230906_s1_ashley_owens_act0_jhib9w"
+  },
+  "NymeriaPlus_v1.0_20230907_s0_margaret_mccormick_act1_rwed0h_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230907_s0_margaret_mccormick_act1_rwed0h/NymeriaPlus_v1.0_20230907_s0_margaret_mccormick_act1_rwed0h_preview_rgb.mp4",
+    "sha1": "a4369c93927d1f14ce37746a48d1fc6c6341816b",
+    "sequence_id": "20230907_s0_margaret_mccormick_act1_rwed0h"
+  },
+  "NymeriaPlus_v1.0_20230907_s0_margaret_mccormick_act3_zra054_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230907_s0_margaret_mccormick_act3_zra054/NymeriaPlus_v1.0_20230907_s0_margaret_mccormick_act3_zra054_preview_rgb.mp4",
+    "sha1": "aa1f49a670a3a1018032128324a6552edfaa5efc",
+    "sequence_id": "20230907_s0_margaret_mccormick_act3_zra054"
+  },
+  "NymeriaPlus_v1.0_20230907_s0_margaret_mccormick_act4_s9mmh0_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230907_s0_margaret_mccormick_act4_s9mmh0/NymeriaPlus_v1.0_20230907_s0_margaret_mccormick_act4_s9mmh0_preview_rgb.mp4",
+    "sha1": "e7b52b1c25fa9efe610e992cafdfab1375890a15",
+    "sequence_id": "20230907_s0_margaret_mccormick_act4_s9mmh0"
+  },
+  "NymeriaPlus_v1.0_20230907_s1_mary_cook_act1_hgs3yt_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230907_s1_mary_cook_act1_hgs3yt/NymeriaPlus_v1.0_20230907_s1_mary_cook_act1_hgs3yt_preview_rgb.mp4",
+    "sha1": "985d7e4a2e7419a7a57aa15a6ee246ab851a5513",
+    "sequence_id": "20230907_s1_mary_cook_act1_hgs3yt"
+  },
+  "NymeriaPlus_v1.0_20230907_s1_mary_cook_act2_3nxql3_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230907_s1_mary_cook_act2_3nxql3/NymeriaPlus_v1.0_20230907_s1_mary_cook_act2_3nxql3_preview_rgb.mp4",
+    "sha1": "073ebd5add4404172602e2727e1fcdae9df09050",
+    "sequence_id": "20230907_s1_mary_cook_act2_3nxql3"
+  },
+  "NymeriaPlus_v1.0_20230907_s1_mary_cook_act3_979xby_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230907_s1_mary_cook_act3_979xby/NymeriaPlus_v1.0_20230907_s1_mary_cook_act3_979xby_preview_rgb.mp4",
+    "sha1": "e7009f95221d09e66f0b35138171a0317121f689",
+    "sequence_id": "20230907_s1_mary_cook_act3_979xby"
+  },
+  "NymeriaPlus_v1.0_20230908_s0_joel_anderson_act1_qpe9b0_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230908_s0_joel_anderson_act1_qpe9b0/NymeriaPlus_v1.0_20230908_s0_joel_anderson_act1_qpe9b0_preview_rgb.mp4",
+    "sha1": "411ff904143893cc2adcb350b15f6726326782c6",
+    "sequence_id": "20230908_s0_joel_anderson_act1_qpe9b0"
+  },
+  "NymeriaPlus_v1.0_20230908_s0_joel_anderson_act2_cfyj2k_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230908_s0_joel_anderson_act2_cfyj2k/NymeriaPlus_v1.0_20230908_s0_joel_anderson_act2_cfyj2k_preview_rgb.mp4",
+    "sha1": "8bafb9466399761b5d2783e199b399b1efef5903",
+    "sequence_id": "20230908_s0_joel_anderson_act2_cfyj2k"
+  },
+  "NymeriaPlus_v1.0_20230908_s0_joel_anderson_act3_4lnd3h_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230908_s0_joel_anderson_act3_4lnd3h/NymeriaPlus_v1.0_20230908_s0_joel_anderson_act3_4lnd3h_preview_rgb.mp4",
+    "sha1": "467e9bdccad495696861fe4d0b92cbaf669c25ac",
+    "sequence_id": "20230908_s0_joel_anderson_act3_4lnd3h"
+  },
+  "NymeriaPlus_v1.0_20230908_s0_joel_anderson_act4_b695jn_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230908_s0_joel_anderson_act4_b695jn/NymeriaPlus_v1.0_20230908_s0_joel_anderson_act4_b695jn_preview_rgb.mp4",
+    "sha1": "4ff21afca733762570d5d48e7150544e5e29a9b6",
+    "sequence_id": "20230908_s0_joel_anderson_act4_b695jn"
+  },
+  "NymeriaPlus_v1.0_20230908_s1_danielle_pierce_act0_p1h27l_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230908_s1_danielle_pierce_act0_p1h27l/NymeriaPlus_v1.0_20230908_s1_danielle_pierce_act0_p1h27l_preview_rgb.mp4",
+    "sha1": "f12bd1be74c326d67e77cc4fb30bf6de91e88d92",
+    "sequence_id": "20230908_s1_danielle_pierce_act0_p1h27l"
+  },
+  "NymeriaPlus_v1.0_20230908_s1_danielle_pierce_act1_y2zcso_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230908_s1_danielle_pierce_act1_y2zcso/NymeriaPlus_v1.0_20230908_s1_danielle_pierce_act1_y2zcso_preview_rgb.mp4",
+    "sha1": "14701cec3aa92f78d2036e1e3e520acbfdc93d90",
+    "sequence_id": "20230908_s1_danielle_pierce_act1_y2zcso"
+  },
+  "NymeriaPlus_v1.0_20230908_s1_danielle_pierce_act3_3pm96n_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230908_s1_danielle_pierce_act3_3pm96n/NymeriaPlus_v1.0_20230908_s1_danielle_pierce_act3_3pm96n_preview_rgb.mp4",
+    "sha1": "7b23f235c91fab9f29faf945abd1b58a542a6be9",
+    "sequence_id": "20230908_s1_danielle_pierce_act3_3pm96n"
+  },
+  "NymeriaPlus_v1.0_20230908_s1_danielle_pierce_act4_3twnu1_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230908_s1_danielle_pierce_act4_3twnu1/NymeriaPlus_v1.0_20230908_s1_danielle_pierce_act4_3twnu1_preview_rgb.mp4",
+    "sha1": "85c577ccb5c6e925203d0a3cfe73f94ebbf7b38c",
+    "sequence_id": "20230908_s1_danielle_pierce_act4_3twnu1"
+  },
+  "NymeriaPlus_v1.0_20230927_s0_zachary_price_act2_rk9hk8_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230927_s0_zachary_price_act2_rk9hk8/NymeriaPlus_v1.0_20230927_s0_zachary_price_act2_rk9hk8_preview_rgb.mp4",
+    "sha1": "63140177a2e2f4fa204eed76b212d39751a98307",
+    "sequence_id": "20230927_s0_zachary_price_act2_rk9hk8"
+  },
+  "NymeriaPlus_v1.0_20230927_s0_zachary_price_act3_u0z922_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230927_s0_zachary_price_act3_u0z922/NymeriaPlus_v1.0_20230927_s0_zachary_price_act3_u0z922_preview_rgb.mp4",
+    "sha1": "734120d06a34bf691a219d0872b3a4f3d6508886",
+    "sequence_id": "20230927_s0_zachary_price_act3_u0z922"
+  },
+  "NymeriaPlus_v1.0_20230927_s0_zachary_price_act4_casc9i_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230927_s0_zachary_price_act4_casc9i/NymeriaPlus_v1.0_20230927_s0_zachary_price_act4_casc9i_preview_rgb.mp4",
+    "sha1": "49ae2febf35b27fd88b5a38e0910d7da584fceb6",
+    "sequence_id": "20230927_s0_zachary_price_act4_casc9i"
+  },
+  "NymeriaPlus_v1.0_20230927_s1_samantha_may_act1_428xjd_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230927_s1_samantha_may_act1_428xjd/NymeriaPlus_v1.0_20230927_s1_samantha_may_act1_428xjd_preview_rgb.mp4",
+    "sha1": "88914038f54ccf1f2907ab4e958774a688a77019",
+    "sequence_id": "20230927_s1_samantha_may_act1_428xjd"
+  },
+  "NymeriaPlus_v1.0_20230927_s1_samantha_may_act3_tidgnk_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230927_s1_samantha_may_act3_tidgnk/NymeriaPlus_v1.0_20230927_s1_samantha_may_act3_tidgnk_preview_rgb.mp4",
+    "sha1": "4773b81f3bf5b88dae82e14394a2093104ee9828",
+    "sequence_id": "20230927_s1_samantha_may_act3_tidgnk"
+  },
+  "NymeriaPlus_v1.0_20230927_s1_samantha_may_act4_48becz_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230927_s1_samantha_may_act4_48becz/NymeriaPlus_v1.0_20230927_s1_samantha_may_act4_48becz_preview_rgb.mp4",
+    "sha1": "08102a2cafe5723da2f60340c895d2a425c7382e",
+    "sequence_id": "20230927_s1_samantha_may_act4_48becz"
+  },
+  "NymeriaPlus_v1.0_20230928_s0_grace_randolph_act3_090k3i_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230928_s0_grace_randolph_act3_090k3i/NymeriaPlus_v1.0_20230928_s0_grace_randolph_act3_090k3i_preview_rgb.mp4",
+    "sha1": "560621159c662865be06fcd95ce5d501053cbadc",
+    "sequence_id": "20230928_s0_grace_randolph_act3_090k3i"
+  },
+  "NymeriaPlus_v1.0_20230928_s0_grace_randolph_act4_j1cw74_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230928_s0_grace_randolph_act4_j1cw74/NymeriaPlus_v1.0_20230928_s0_grace_randolph_act4_j1cw74_preview_rgb.mp4",
+    "sha1": "dbed9b6133b61083a42a708de8b5dcfb91e5a507",
+    "sequence_id": "20230928_s0_grace_randolph_act4_j1cw74"
+  },
+  "NymeriaPlus_v1.0_20230928_s1_barbara_sandoval_act1_79yqea_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230928_s1_barbara_sandoval_act1_79yqea/NymeriaPlus_v1.0_20230928_s1_barbara_sandoval_act1_79yqea_preview_rgb.mp4",
+    "sha1": "2962b5724c02d50b9d5103aef2218be5acfbe1e5",
+    "sequence_id": "20230928_s1_barbara_sandoval_act1_79yqea"
+  },
+  "NymeriaPlus_v1.0_20230928_s1_barbara_sandoval_act2_btx6gv_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230928_s1_barbara_sandoval_act2_btx6gv/NymeriaPlus_v1.0_20230928_s1_barbara_sandoval_act2_btx6gv_preview_rgb.mp4",
+    "sha1": "c1a2d9d4a1599e99886c4d383775fa2923c3d2f2",
+    "sequence_id": "20230928_s1_barbara_sandoval_act2_btx6gv"
+  },
+  "NymeriaPlus_v1.0_20230928_s1_barbara_sandoval_act3_3v1muu_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230928_s1_barbara_sandoval_act3_3v1muu/NymeriaPlus_v1.0_20230928_s1_barbara_sandoval_act3_3v1muu_preview_rgb.mp4",
+    "sha1": "cc33df543d7dfedc3aa5cd19349ae0c24733f8e4",
+    "sequence_id": "20230928_s1_barbara_sandoval_act3_3v1muu"
+  },
+  "NymeriaPlus_v1.0_20230928_s1_barbara_sandoval_act4_pr1raw_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230928_s1_barbara_sandoval_act4_pr1raw/NymeriaPlus_v1.0_20230928_s1_barbara_sandoval_act4_pr1raw_preview_rgb.mp4",
+    "sha1": "3a01a4a0c2eb1cb98b1eb5d2f7fd6a9234fc998d",
+    "sequence_id": "20230928_s1_barbara_sandoval_act4_pr1raw"
+  },
+  "NymeriaPlus_v1.0_20230929_s0_samuel_campos_act0_vprj3h_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230929_s0_samuel_campos_act0_vprj3h/NymeriaPlus_v1.0_20230929_s0_samuel_campos_act0_vprj3h_preview_rgb.mp4",
+    "sha1": "3ca804d88e36e11673ac56d1912263e0df447b1d",
+    "sequence_id": "20230929_s0_samuel_campos_act0_vprj3h"
+  },
+  "NymeriaPlus_v1.0_20230929_s0_samuel_campos_act2_uxt33r_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230929_s0_samuel_campos_act2_uxt33r/NymeriaPlus_v1.0_20230929_s0_samuel_campos_act2_uxt33r_preview_rgb.mp4",
+    "sha1": "dc80a0fbbbf97641e141f23bdec06837f81b6472",
+    "sequence_id": "20230929_s0_samuel_campos_act2_uxt33r"
+  },
+  "NymeriaPlus_v1.0_20230929_s0_samuel_campos_act3_o6q574_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230929_s0_samuel_campos_act3_o6q574/NymeriaPlus_v1.0_20230929_s0_samuel_campos_act3_o6q574_preview_rgb.mp4",
+    "sha1": "a5b729cd40dab6c4c1e4f43d6de7de5af47021b8",
+    "sequence_id": "20230929_s0_samuel_campos_act3_o6q574"
+  },
+  "NymeriaPlus_v1.0_20230929_s0_samuel_campos_act4_5kbgah_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230929_s0_samuel_campos_act4_5kbgah/NymeriaPlus_v1.0_20230929_s0_samuel_campos_act4_5kbgah_preview_rgb.mp4",
+    "sha1": "6961089037a83f7a6bf7da8fc7cb8192078e30e4",
+    "sequence_id": "20230929_s0_samuel_campos_act4_5kbgah"
+  },
+  "NymeriaPlus_v1.0_20230929_s1_alan_burns_act0_06krf1_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230929_s1_alan_burns_act0_06krf1/NymeriaPlus_v1.0_20230929_s1_alan_burns_act0_06krf1_preview_rgb.mp4",
+    "sha1": "4da02b17d9ac21cd766fbfe2bd9859fe49b12055",
+    "sequence_id": "20230929_s1_alan_burns_act0_06krf1"
+  },
+  "NymeriaPlus_v1.0_20230929_s1_alan_burns_act3_dxzzwb_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230929_s1_alan_burns_act3_dxzzwb/NymeriaPlus_v1.0_20230929_s1_alan_burns_act3_dxzzwb_preview_rgb.mp4",
+    "sha1": "f8c579ee5723e62e67975b70aefe0dc5b750572e",
+    "sequence_id": "20230929_s1_alan_burns_act3_dxzzwb"
+  },
+  "NymeriaPlus_v1.0_20230929_s1_alan_burns_act4_zch0c7_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230929_s1_alan_burns_act4_zch0c7/NymeriaPlus_v1.0_20230929_s1_alan_burns_act4_zch0c7_preview_rgb.mp4",
+    "sha1": "5cfdc7a1344ab9b8d138b85eab0306245f2fbf91",
+    "sequence_id": "20230929_s1_alan_burns_act4_zch0c7"
+  },
+  "NymeriaPlus_v1.0_20231002_s0_benjamin_bailey_act0_k8w6gq_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231002_s0_benjamin_bailey_act0_k8w6gq/NymeriaPlus_v1.0_20231002_s0_benjamin_bailey_act0_k8w6gq_preview_rgb.mp4",
+    "sha1": "85c6dc5af40d50a314be1007d24d90bfbc2f2424",
+    "sequence_id": "20231002_s0_benjamin_bailey_act0_k8w6gq"
+  },
+  "NymeriaPlus_v1.0_20231002_s0_benjamin_bailey_act2_k1957t_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231002_s0_benjamin_bailey_act2_k1957t/NymeriaPlus_v1.0_20231002_s0_benjamin_bailey_act2_k1957t_preview_rgb.mp4",
+    "sha1": "740f4ecf80a070e2332fd340072c4dc494d0918e",
+    "sequence_id": "20231002_s0_benjamin_bailey_act2_k1957t"
+  },
+  "NymeriaPlus_v1.0_20231002_s0_benjamin_bailey_act3_foh43k_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231002_s0_benjamin_bailey_act3_foh43k/NymeriaPlus_v1.0_20231002_s0_benjamin_bailey_act3_foh43k_preview_rgb.mp4",
+    "sha1": "ca04ba19ae57804b50d91910cc6edf0b657347e0",
+    "sequence_id": "20231002_s0_benjamin_bailey_act3_foh43k"
+  },
+  "NymeriaPlus_v1.0_20231002_s0_benjamin_bailey_act4_4h4p54_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231002_s0_benjamin_bailey_act4_4h4p54/NymeriaPlus_v1.0_20231002_s0_benjamin_bailey_act4_4h4p54_preview_rgb.mp4",
+    "sha1": "c717ec8bc24de1c5082cb8d32063b1895e23dfba",
+    "sequence_id": "20231002_s0_benjamin_bailey_act4_4h4p54"
+  },
+  "NymeriaPlus_v1.0_20231002_s1_larry_thompson_act0_ypjx1g_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231002_s1_larry_thompson_act0_ypjx1g/NymeriaPlus_v1.0_20231002_s1_larry_thompson_act0_ypjx1g_preview_rgb.mp4",
+    "sha1": "1dc57a36395519d50a5b128355d145b24d0e879e",
+    "sequence_id": "20231002_s1_larry_thompson_act0_ypjx1g"
+  },
+  "NymeriaPlus_v1.0_20231002_s1_larry_thompson_act2_oyamz7_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231002_s1_larry_thompson_act2_oyamz7/NymeriaPlus_v1.0_20231002_s1_larry_thompson_act2_oyamz7_preview_rgb.mp4",
+    "sha1": "db18a37ac42b334efecbff6440f212f1150e26de",
+    "sequence_id": "20231002_s1_larry_thompson_act2_oyamz7"
+  },
+  "NymeriaPlus_v1.0_20231002_s1_larry_thompson_act3_lj6ene_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231002_s1_larry_thompson_act3_lj6ene/NymeriaPlus_v1.0_20231002_s1_larry_thompson_act3_lj6ene_preview_rgb.mp4",
+    "sha1": "c590f8c578a73b606804c5bf9de87be83fd13610",
+    "sequence_id": "20231002_s1_larry_thompson_act3_lj6ene"
+  },
+  "NymeriaPlus_v1.0_20231002_s1_larry_thompson_act4_fi6ia3_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231002_s1_larry_thompson_act4_fi6ia3/NymeriaPlus_v1.0_20231002_s1_larry_thompson_act4_fi6ia3_preview_rgb.mp4",
+    "sha1": "64da81d606888ee066ecdc7cb57c4f05b077ce38",
+    "sequence_id": "20231002_s1_larry_thompson_act4_fi6ia3"
+  },
+  "NymeriaPlus_v1.0_20231003_s0_thomas_tanner_act3_sbdxpo_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231003_s0_thomas_tanner_act3_sbdxpo/NymeriaPlus_v1.0_20231003_s0_thomas_tanner_act3_sbdxpo_preview_rgb.mp4",
+    "sha1": "11bf404409aec54f897ff0949525e06cf72dbb6d",
+    "sequence_id": "20231003_s0_thomas_tanner_act3_sbdxpo"
+  },
+  "NymeriaPlus_v1.0_20231003_s1_allen_evans_act0_1w2b7b_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231003_s1_allen_evans_act0_1w2b7b/NymeriaPlus_v1.0_20231003_s1_allen_evans_act0_1w2b7b_preview_rgb.mp4",
+    "sha1": "75c0af79d7394b0806dfd4d5c054f539fffc4530",
+    "sequence_id": "20231003_s1_allen_evans_act0_1w2b7b"
+  },
+  "NymeriaPlus_v1.0_20231003_s1_allen_evans_act2_7pj863_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231003_s1_allen_evans_act2_7pj863/NymeriaPlus_v1.0_20231003_s1_allen_evans_act2_7pj863_preview_rgb.mp4",
+    "sha1": "41b240ecf53fc10d51f8c14df864056b66d8e430",
+    "sequence_id": "20231003_s1_allen_evans_act2_7pj863"
+  },
+  "NymeriaPlus_v1.0_20231003_s1_allen_evans_act3_4xx4gr_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231003_s1_allen_evans_act3_4xx4gr/NymeriaPlus_v1.0_20231003_s1_allen_evans_act3_4xx4gr_preview_rgb.mp4",
+    "sha1": "c28baf1402210cdc0a9133ce244666b1e358cca8",
+    "sequence_id": "20231003_s1_allen_evans_act3_4xx4gr"
+  },
+  "NymeriaPlus_v1.0_20231003_s1_allen_evans_act4_cv3qh0_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231003_s1_allen_evans_act4_cv3qh0/NymeriaPlus_v1.0_20231003_s1_allen_evans_act4_cv3qh0_preview_rgb.mp4",
+    "sha1": "d3a5062930c45e745112e4ddd60973553f7b2a75",
+    "sequence_id": "20231003_s1_allen_evans_act4_cv3qh0"
+  },
+  "NymeriaPlus_v1.0_20231004_s0_corey_coleman_act0_rr7mz0_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231004_s0_corey_coleman_act0_rr7mz0/NymeriaPlus_v1.0_20231004_s0_corey_coleman_act0_rr7mz0_preview_rgb.mp4",
+    "sha1": "ceb51d72fc3eb6c731fdbdee676267e084cdad6e",
+    "sequence_id": "20231004_s0_corey_coleman_act0_rr7mz0"
+  },
+  "NymeriaPlus_v1.0_20231004_s0_corey_coleman_act2_8nhznh_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231004_s0_corey_coleman_act2_8nhznh/NymeriaPlus_v1.0_20231004_s0_corey_coleman_act2_8nhznh_preview_rgb.mp4",
+    "sha1": "edacd8b2b99ab6908cb6673979294ed0d06060b1",
+    "sequence_id": "20231004_s0_corey_coleman_act2_8nhznh"
+  },
+  "NymeriaPlus_v1.0_20231004_s0_corey_coleman_act3_45q7f3_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231004_s0_corey_coleman_act3_45q7f3/NymeriaPlus_v1.0_20231004_s0_corey_coleman_act3_45q7f3_preview_rgb.mp4",
+    "sha1": "6b55c20789efc2f39f2b6ed4d83eafc2afc6355b",
+    "sequence_id": "20231004_s0_corey_coleman_act3_45q7f3"
+  },
+  "NymeriaPlus_v1.0_20231004_s0_corey_coleman_act4_270i8e_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231004_s0_corey_coleman_act4_270i8e/NymeriaPlus_v1.0_20231004_s0_corey_coleman_act4_270i8e_preview_rgb.mp4",
+    "sha1": "4e758efeaf67d6839bcfe998a9556b92da14d4a3",
+    "sequence_id": "20231004_s0_corey_coleman_act4_270i8e"
+  },
+  "NymeriaPlus_v1.0_20231004_s1_ashley_reyes_act0_gzwj6y_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231004_s1_ashley_reyes_act0_gzwj6y/NymeriaPlus_v1.0_20231004_s1_ashley_reyes_act0_gzwj6y_preview_rgb.mp4",
+    "sha1": "fb6a5890924b9ea65d3e42296763d747e859060a",
+    "sequence_id": "20231004_s1_ashley_reyes_act0_gzwj6y"
+  },
+  "NymeriaPlus_v1.0_20231004_s1_ashley_reyes_act2_25pwky_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231004_s1_ashley_reyes_act2_25pwky/NymeriaPlus_v1.0_20231004_s1_ashley_reyes_act2_25pwky_preview_rgb.mp4",
+    "sha1": "c20372b6549fd792edca1f00d73c245b5d948e3e",
+    "sequence_id": "20231004_s1_ashley_reyes_act2_25pwky"
+  },
+  "NymeriaPlus_v1.0_20231004_s1_ashley_reyes_act4_mhhxmg_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231004_s1_ashley_reyes_act4_mhhxmg/NymeriaPlus_v1.0_20231004_s1_ashley_reyes_act4_mhhxmg_preview_rgb.mp4",
+    "sha1": "acbee39cc16d717927fa559c460509e902efdf23",
+    "sequence_id": "20231004_s1_ashley_reyes_act4_mhhxmg"
+  },
+  "NymeriaPlus_v1.0_20231005_s0_glenn_richardson_act0_ubz6ea_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231005_s0_glenn_richardson_act0_ubz6ea/NymeriaPlus_v1.0_20231005_s0_glenn_richardson_act0_ubz6ea_preview_rgb.mp4",
+    "sha1": "7cf7a2e8df794c44a0d95dd3e37ac151286bacc1",
+    "sequence_id": "20231005_s0_glenn_richardson_act0_ubz6ea"
+  },
+  "NymeriaPlus_v1.0_20231005_s0_glenn_richardson_act2_fwephr_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231005_s0_glenn_richardson_act2_fwephr/NymeriaPlus_v1.0_20231005_s0_glenn_richardson_act2_fwephr_preview_rgb.mp4",
+    "sha1": "73e70474f98fb1594df07c4c6e5978fc0c193550",
+    "sequence_id": "20231005_s0_glenn_richardson_act2_fwephr"
+  },
+  "NymeriaPlus_v1.0_20231005_s0_glenn_richardson_act3_hi1apl_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231005_s0_glenn_richardson_act3_hi1apl/NymeriaPlus_v1.0_20231005_s0_glenn_richardson_act3_hi1apl_preview_rgb.mp4",
+    "sha1": "a077f70883aa97839f0b37cab71a702b44fb9f58",
+    "sequence_id": "20231005_s0_glenn_richardson_act3_hi1apl"
+  },
+  "NymeriaPlus_v1.0_20231005_s0_glenn_richardson_act4_bg6k8j_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231005_s0_glenn_richardson_act4_bg6k8j/NymeriaPlus_v1.0_20231005_s0_glenn_richardson_act4_bg6k8j_preview_rgb.mp4",
+    "sha1": "53c8cdf1a278661fcbdcfa406881823132228a52",
+    "sequence_id": "20231005_s0_glenn_richardson_act4_bg6k8j"
+  },
+  "NymeriaPlus_v1.0_20231006_s0_david_vega_act0_6p16ou_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231006_s0_david_vega_act0_6p16ou/NymeriaPlus_v1.0_20231006_s0_david_vega_act0_6p16ou_preview_rgb.mp4",
+    "sha1": "c80fb7db111392136f51dca71f0922da7438ed68",
+    "sequence_id": "20231006_s0_david_vega_act0_6p16ou"
+  },
+  "NymeriaPlus_v1.0_20231006_s0_david_vega_act2_n6de6h_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231006_s0_david_vega_act2_n6de6h/NymeriaPlus_v1.0_20231006_s0_david_vega_act2_n6de6h_preview_rgb.mp4",
+    "sha1": "41da89096875ec5cf207c63d9dddc9ec390638ad",
+    "sequence_id": "20231006_s0_david_vega_act2_n6de6h"
+  },
+  "NymeriaPlus_v1.0_20231006_s0_david_vega_act3_eql8yh_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231006_s0_david_vega_act3_eql8yh/NymeriaPlus_v1.0_20231006_s0_david_vega_act3_eql8yh_preview_rgb.mp4",
+    "sha1": "4612bb545966eec1ed9b732e0364edfe976d4827",
+    "sequence_id": "20231006_s0_david_vega_act3_eql8yh"
+  },
+  "NymeriaPlus_v1.0_20231006_s0_david_vega_act4_6bkz0c_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231006_s0_david_vega_act4_6bkz0c/NymeriaPlus_v1.0_20231006_s0_david_vega_act4_6bkz0c_preview_rgb.mp4",
+    "sha1": "c9e25e37bbfa24a438bd43d595f6c172769cefbe",
+    "sequence_id": "20231006_s0_david_vega_act4_6bkz0c"
+  },
+  "NymeriaPlus_v1.0_20231006_s1_kirk_flowers_act0_hfjvo9_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231006_s1_kirk_flowers_act0_hfjvo9/NymeriaPlus_v1.0_20231006_s1_kirk_flowers_act0_hfjvo9_preview_rgb.mp4",
+    "sha1": "f186ed72883205e0d33e59272aa450fd76334e8e",
+    "sequence_id": "20231006_s1_kirk_flowers_act0_hfjvo9"
+  },
+  "NymeriaPlus_v1.0_20231006_s1_kirk_flowers_act2_lx53pr_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231006_s1_kirk_flowers_act2_lx53pr/NymeriaPlus_v1.0_20231006_s1_kirk_flowers_act2_lx53pr_preview_rgb.mp4",
+    "sha1": "32a0f5073a6d572cc21a718a15e8d6af80ab3fde",
+    "sequence_id": "20231006_s1_kirk_flowers_act2_lx53pr"
+  },
+  "NymeriaPlus_v1.0_20231006_s1_kirk_flowers_act4_62iape_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231006_s1_kirk_flowers_act4_62iape/NymeriaPlus_v1.0_20231006_s1_kirk_flowers_act4_62iape_preview_rgb.mp4",
+    "sha1": "44241aced39f6295c375103166d7225e87aef35e",
+    "sequence_id": "20231006_s1_kirk_flowers_act4_62iape"
+  },
+  "NymeriaPlus_v1.0_20231009_s0_clayton_bradley_act0_8iksyy_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231009_s0_clayton_bradley_act0_8iksyy/NymeriaPlus_v1.0_20231009_s0_clayton_bradley_act0_8iksyy_preview_rgb.mp4",
+    "sha1": "a9b9459c6e7b41111a762ffcc6dbeb684e83faff",
+    "sequence_id": "20231009_s0_clayton_bradley_act0_8iksyy"
+  },
+  "NymeriaPlus_v1.0_20231009_s0_clayton_bradley_act2_o6beth_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231009_s0_clayton_bradley_act2_o6beth/NymeriaPlus_v1.0_20231009_s0_clayton_bradley_act2_o6beth_preview_rgb.mp4",
+    "sha1": "a691d21cd8a89a058194c7ad26f4febe1c2e670a",
+    "sequence_id": "20231009_s0_clayton_bradley_act2_o6beth"
+  },
+  "NymeriaPlus_v1.0_20231009_s0_clayton_bradley_act3_0e6w6j_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231009_s0_clayton_bradley_act3_0e6w6j/NymeriaPlus_v1.0_20231009_s0_clayton_bradley_act3_0e6w6j_preview_rgb.mp4",
+    "sha1": "ad4609fcaf6e962944d99a612e0a4276c046f533",
+    "sequence_id": "20231009_s0_clayton_bradley_act3_0e6w6j"
+  },
+  "NymeriaPlus_v1.0_20231009_s1_patrick_hall_act0_mow3jx_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231009_s1_patrick_hall_act0_mow3jx/NymeriaPlus_v1.0_20231009_s1_patrick_hall_act0_mow3jx_preview_rgb.mp4",
+    "sha1": "1771d880a56eb89b18def17c81027f5d31bf854a",
+    "sequence_id": "20231009_s1_patrick_hall_act0_mow3jx"
+  },
+  "NymeriaPlus_v1.0_20231009_s1_patrick_hall_act2_a92orm_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231009_s1_patrick_hall_act2_a92orm/NymeriaPlus_v1.0_20231009_s1_patrick_hall_act2_a92orm_preview_rgb.mp4",
+    "sha1": "e83d49ab3f826a227a86c2026da4246e221ab7b9",
+    "sequence_id": "20231009_s1_patrick_hall_act2_a92orm"
+  },
+  "NymeriaPlus_v1.0_20231009_s1_patrick_hall_act3_i0pz1j_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231009_s1_patrick_hall_act3_i0pz1j/NymeriaPlus_v1.0_20231009_s1_patrick_hall_act3_i0pz1j_preview_rgb.mp4",
+    "sha1": "de77970ffe731b5773a734d38bc4ef6c10342f88",
+    "sequence_id": "20231009_s1_patrick_hall_act3_i0pz1j"
+  },
+  "NymeriaPlus_v1.0_20231009_s1_patrick_hall_act4_m3hjzg_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231009_s1_patrick_hall_act4_m3hjzg/NymeriaPlus_v1.0_20231009_s1_patrick_hall_act4_m3hjzg_preview_rgb.mp4",
+    "sha1": "675c2a3cc7b0c19e9687c7756199bf4900ec7331",
+    "sequence_id": "20231009_s1_patrick_hall_act4_m3hjzg"
+  },
+  "NymeriaPlus_v1.0_20231010_s0_albert_hammond_act0_k4ikpb_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231010_s0_albert_hammond_act0_k4ikpb/NymeriaPlus_v1.0_20231010_s0_albert_hammond_act0_k4ikpb_preview_rgb.mp4",
+    "sha1": "cbd6c69bc0d94ad61a805c9a017018cbf991b088",
+    "sequence_id": "20231010_s0_albert_hammond_act0_k4ikpb"
+  },
+  "NymeriaPlus_v1.0_20231010_s0_albert_hammond_act2_op7b8a_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231010_s0_albert_hammond_act2_op7b8a/NymeriaPlus_v1.0_20231010_s0_albert_hammond_act2_op7b8a_preview_rgb.mp4",
+    "sha1": "65862e9f406c6a1b9b5c9368f7ead145297098a0",
+    "sequence_id": "20231010_s0_albert_hammond_act2_op7b8a"
+  },
+  "NymeriaPlus_v1.0_20231010_s0_albert_hammond_act3_wshdw5_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231010_s0_albert_hammond_act3_wshdw5/NymeriaPlus_v1.0_20231010_s0_albert_hammond_act3_wshdw5_preview_rgb.mp4",
+    "sha1": "98eed4f28745335ec3947ecf3962c25e997aae6d",
+    "sequence_id": "20231010_s0_albert_hammond_act3_wshdw5"
+  },
+  "NymeriaPlus_v1.0_20231010_s1_cheryl_johnson_act0_7geogn_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231010_s1_cheryl_johnson_act0_7geogn/NymeriaPlus_v1.0_20231010_s1_cheryl_johnson_act0_7geogn_preview_rgb.mp4",
+    "sha1": "d74d2df600c08e607edbffc35028b13d6cb740e8",
+    "sequence_id": "20231010_s1_cheryl_johnson_act0_7geogn"
+  },
+  "NymeriaPlus_v1.0_20231010_s1_cheryl_johnson_act2_xssrc8_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231010_s1_cheryl_johnson_act2_xssrc8/NymeriaPlus_v1.0_20231010_s1_cheryl_johnson_act2_xssrc8_preview_rgb.mp4",
+    "sha1": "cf1e8e257c7663931e73c587c006c25f0351b248",
+    "sequence_id": "20231010_s1_cheryl_johnson_act2_xssrc8"
+  },
+  "NymeriaPlus_v1.0_20231010_s1_cheryl_johnson_act3_fn3vci_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231010_s1_cheryl_johnson_act3_fn3vci/NymeriaPlus_v1.0_20231010_s1_cheryl_johnson_act3_fn3vci_preview_rgb.mp4",
+    "sha1": "901acb4aeef28420128ad2c3ad42ea5cbe35273d",
+    "sequence_id": "20231010_s1_cheryl_johnson_act3_fn3vci"
+  },
+  "NymeriaPlus_v1.0_20231011_s0_devon_norris_act0_1q00q5_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231011_s0_devon_norris_act0_1q00q5/NymeriaPlus_v1.0_20231011_s0_devon_norris_act0_1q00q5_preview_rgb.mp4",
+    "sha1": "1d0ea50c969a9321fe2aae1f19409ec5af31b7fd",
+    "sequence_id": "20231011_s0_devon_norris_act0_1q00q5"
+  },
+  "NymeriaPlus_v1.0_20231011_s0_devon_norris_act3_pc8aac_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231011_s0_devon_norris_act3_pc8aac/NymeriaPlus_v1.0_20231011_s0_devon_norris_act3_pc8aac_preview_rgb.mp4",
+    "sha1": "cd41970b36effa4014bbf38f7aaee2a38f4d929b",
+    "sequence_id": "20231011_s0_devon_norris_act3_pc8aac"
+  },
+  "NymeriaPlus_v1.0_20231011_s0_devon_norris_act4_pt4a8p_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231011_s0_devon_norris_act4_pt4a8p/NymeriaPlus_v1.0_20231011_s0_devon_norris_act4_pt4a8p_preview_rgb.mp4",
+    "sha1": "791afbbe8d1f72d0599458fbf6c9b31c10470d06",
+    "sequence_id": "20231011_s0_devon_norris_act4_pt4a8p"
+  },
+  "NymeriaPlus_v1.0_20231011_s1_daniel_kim_act0_czkjpc_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231011_s1_daniel_kim_act0_czkjpc/NymeriaPlus_v1.0_20231011_s1_daniel_kim_act0_czkjpc_preview_rgb.mp4",
+    "sha1": "3e42f0eb6d58770fd01afdcd1d098c5751861f91",
+    "sequence_id": "20231011_s1_daniel_kim_act0_czkjpc"
+  },
+  "NymeriaPlus_v1.0_20231011_s1_daniel_kim_act2_6lxp22_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231011_s1_daniel_kim_act2_6lxp22/NymeriaPlus_v1.0_20231011_s1_daniel_kim_act2_6lxp22_preview_rgb.mp4",
+    "sha1": "e8447de9f7f85e1adc300fb6bfc688ad2956e23f",
+    "sequence_id": "20231011_s1_daniel_kim_act2_6lxp22"
+  },
+  "NymeriaPlus_v1.0_20231011_s1_daniel_kim_act3_j72s9x_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231011_s1_daniel_kim_act3_j72s9x/NymeriaPlus_v1.0_20231011_s1_daniel_kim_act3_j72s9x_preview_rgb.mp4",
+    "sha1": "8185cf04ac0037ccb80c18824bd9363fde2d5f4f",
+    "sequence_id": "20231011_s1_daniel_kim_act3_j72s9x"
+  },
+  "NymeriaPlus_v1.0_20231011_s1_daniel_kim_act4_guulez_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231011_s1_daniel_kim_act4_guulez/NymeriaPlus_v1.0_20231011_s1_daniel_kim_act4_guulez_preview_rgb.mp4",
+    "sha1": "dc22381c7a2c1a7305a56c493a6e51099474efda",
+    "sequence_id": "20231011_s1_daniel_kim_act4_guulez"
+  },
+  "NymeriaPlus_v1.0_20231012_s1_johnathan_good_act0_jph686_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231012_s1_johnathan_good_act0_jph686/NymeriaPlus_v1.0_20231012_s1_johnathan_good_act0_jph686_preview_rgb.mp4",
+    "sha1": "6fb8147e4f47bbc5d41fecdd2ff20264a7374a16",
+    "sequence_id": "20231012_s1_johnathan_good_act0_jph686"
+  },
+  "NymeriaPlus_v1.0_20231012_s1_johnathan_good_act3_r33pvo_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231012_s1_johnathan_good_act3_r33pvo/NymeriaPlus_v1.0_20231012_s1_johnathan_good_act3_r33pvo_preview_rgb.mp4",
+    "sha1": "582e476362d9b740b13312ddfe380d533b39c430",
+    "sequence_id": "20231012_s1_johnathan_good_act3_r33pvo"
+  },
+  "NymeriaPlus_v1.0_20231012_s1_johnathan_good_act4_jvtyeo_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231012_s1_johnathan_good_act4_jvtyeo/NymeriaPlus_v1.0_20231012_s1_johnathan_good_act4_jvtyeo_preview_rgb.mp4",
+    "sha1": "a81926b86e615d05c083d47556ed78b78a0cafec",
+    "sequence_id": "20231012_s1_johnathan_good_act4_jvtyeo"
+  },
+  "NymeriaPlus_v1.0_20231013_s0_shelley_jones_act0_86mz1k_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231013_s0_shelley_jones_act0_86mz1k/NymeriaPlus_v1.0_20231013_s0_shelley_jones_act0_86mz1k_preview_rgb.mp4",
+    "sha1": "13953f28a298351cf1226f820092e7b0bb97959f",
+    "sequence_id": "20231013_s0_shelley_jones_act0_86mz1k"
+  },
+  "NymeriaPlus_v1.0_20231013_s0_shelley_jones_act2_7g21c5_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231013_s0_shelley_jones_act2_7g21c5/NymeriaPlus_v1.0_20231013_s0_shelley_jones_act2_7g21c5_preview_rgb.mp4",
+    "sha1": "60ac4b1fcc44bbe5c9c5db1131c74ad46cdd8d03",
+    "sequence_id": "20231013_s0_shelley_jones_act2_7g21c5"
+  },
+  "NymeriaPlus_v1.0_20231013_s1_lucas_flores_act0_fh8eql_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231013_s1_lucas_flores_act0_fh8eql/NymeriaPlus_v1.0_20231013_s1_lucas_flores_act0_fh8eql_preview_rgb.mp4",
+    "sha1": "ab23c1fde2bd9cce063cee693d361f0fa2b6cb13",
+    "sequence_id": "20231013_s1_lucas_flores_act0_fh8eql"
+  },
+  "NymeriaPlus_v1.0_20231013_s1_lucas_flores_act4_j0mhhv_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231013_s1_lucas_flores_act4_j0mhhv/NymeriaPlus_v1.0_20231013_s1_lucas_flores_act4_j0mhhv_preview_rgb.mp4",
+    "sha1": "6f5dc031642661e5733eea60fdd9f51af329af3b",
+    "sequence_id": "20231013_s1_lucas_flores_act4_j0mhhv"
+  },
+  "NymeriaPlus_v1.0_20231023_s0_christopher_green_act0_xmkg1h_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231023_s0_christopher_green_act0_xmkg1h/NymeriaPlus_v1.0_20231023_s0_christopher_green_act0_xmkg1h_preview_rgb.mp4",
+    "sha1": "a8c954d7d1ee9f2db53557bd6ab977cbfaf36545",
+    "sequence_id": "20231023_s0_christopher_green_act0_xmkg1h"
+  },
+  "NymeriaPlus_v1.0_20231023_s0_christopher_green_act2_uqfh8o_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231023_s0_christopher_green_act2_uqfh8o/NymeriaPlus_v1.0_20231023_s0_christopher_green_act2_uqfh8o_preview_rgb.mp4",
+    "sha1": "f0e0b3b8ce18e4bcbaf8823806625c7a4a3c30a1",
+    "sequence_id": "20231023_s0_christopher_green_act2_uqfh8o"
+  },
+  "NymeriaPlus_v1.0_20231023_s0_christopher_green_act3_y3ve5x_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231023_s0_christopher_green_act3_y3ve5x/NymeriaPlus_v1.0_20231023_s0_christopher_green_act3_y3ve5x_preview_rgb.mp4",
+    "sha1": "f2e4d716bfe30a691dd595037dc05d7a9b6cf4fb",
+    "sequence_id": "20231023_s0_christopher_green_act3_y3ve5x"
+  },
+  "NymeriaPlus_v1.0_20231023_s0_christopher_green_act4_fzytyg_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231023_s0_christopher_green_act4_fzytyg/NymeriaPlus_v1.0_20231023_s0_christopher_green_act4_fzytyg_preview_rgb.mp4",
+    "sha1": "1c3017d6292ce211b81299ae7cfd678694035597",
+    "sequence_id": "20231023_s0_christopher_green_act4_fzytyg"
+  },
+  "NymeriaPlus_v1.0_20231025_s1_alicia_drake_act0_vqu3n9_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231025_s1_alicia_drake_act0_vqu3n9/NymeriaPlus_v1.0_20231025_s1_alicia_drake_act0_vqu3n9_preview_rgb.mp4",
+    "sha1": "68cb35733c8f7872136283f0c9e4bfd13b1618ab",
+    "sequence_id": "20231025_s1_alicia_drake_act0_vqu3n9"
+  },
+  "NymeriaPlus_v1.0_20231025_s1_alicia_drake_act2_ns2euv_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231025_s1_alicia_drake_act2_ns2euv/NymeriaPlus_v1.0_20231025_s1_alicia_drake_act2_ns2euv_preview_rgb.mp4",
+    "sha1": "46a6d75a3305601117d6b3aab65883d676782cc8",
+    "sequence_id": "20231025_s1_alicia_drake_act2_ns2euv"
+  },
+  "NymeriaPlus_v1.0_20231025_s1_alicia_drake_act3_dja4ib_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231025_s1_alicia_drake_act3_dja4ib/NymeriaPlus_v1.0_20231025_s1_alicia_drake_act3_dja4ib_preview_rgb.mp4",
+    "sha1": "d94b4e5411183f2f197f96f043eebd898c7f2acb",
+    "sequence_id": "20231025_s1_alicia_drake_act3_dja4ib"
+  },
+  "NymeriaPlus_v1.0_20231026_s0_arthur_byrd_act0_8yzivt_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231026_s0_arthur_byrd_act0_8yzivt/NymeriaPlus_v1.0_20231026_s0_arthur_byrd_act0_8yzivt_preview_rgb.mp4",
+    "sha1": "7baf1d8762771173db6d80abb9a10d356229f17d",
+    "sequence_id": "20231026_s0_arthur_byrd_act0_8yzivt"
+  },
+  "NymeriaPlus_v1.0_20231026_s0_arthur_byrd_act1_xqvggh_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231026_s0_arthur_byrd_act1_xqvggh/NymeriaPlus_v1.0_20231026_s0_arthur_byrd_act1_xqvggh_preview_rgb.mp4",
+    "sha1": "a9176e1d6b3742ca18b3143761f326ba6934c13f",
+    "sequence_id": "20231026_s0_arthur_byrd_act1_xqvggh"
+  },
+  "NymeriaPlus_v1.0_20231026_s0_arthur_byrd_act2_rl36dt_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231026_s0_arthur_byrd_act2_rl36dt/NymeriaPlus_v1.0_20231026_s0_arthur_byrd_act2_rl36dt_preview_rgb.mp4",
+    "sha1": "b0f61212a2ed8121ff22482f6d79186b1c8c44f3",
+    "sequence_id": "20231026_s0_arthur_byrd_act2_rl36dt"
+  },
+  "NymeriaPlus_v1.0_20231026_s0_arthur_byrd_act3_ju7xvg_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231026_s0_arthur_byrd_act3_ju7xvg/NymeriaPlus_v1.0_20231026_s0_arthur_byrd_act3_ju7xvg_preview_rgb.mp4",
+    "sha1": "d1913e70861c6cbf3bdf88f886199e5a27f31587",
+    "sequence_id": "20231026_s0_arthur_byrd_act3_ju7xvg"
+  },
+  "NymeriaPlus_v1.0_20231026_s0_arthur_byrd_act4_gyd99i_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231026_s0_arthur_byrd_act4_gyd99i/NymeriaPlus_v1.0_20231026_s0_arthur_byrd_act4_gyd99i_preview_rgb.mp4",
+    "sha1": "b7b1369541977370671a1065b3857f330e27d7c8",
+    "sequence_id": "20231026_s0_arthur_byrd_act4_gyd99i"
+  },
+  "NymeriaPlus_v1.0_20231026_s1_amy_rosales_act1_gw4r7y_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231026_s1_amy_rosales_act1_gw4r7y/NymeriaPlus_v1.0_20231026_s1_amy_rosales_act1_gw4r7y_preview_rgb.mp4",
+    "sha1": "440f80baae7a34dea6c88e2eb2162a082c193b72",
+    "sequence_id": "20231026_s1_amy_rosales_act1_gw4r7y"
+  },
+  "NymeriaPlus_v1.0_20231026_s1_amy_rosales_act2_2a0ejg_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231026_s1_amy_rosales_act2_2a0ejg/NymeriaPlus_v1.0_20231026_s1_amy_rosales_act2_2a0ejg_preview_rgb.mp4",
+    "sha1": "abb781970e9c0a4693742e14c5e854f460f78ae3",
+    "sequence_id": "20231026_s1_amy_rosales_act2_2a0ejg"
+  },
+  "NymeriaPlus_v1.0_20231026_s1_amy_rosales_act3_8zoku8_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231026_s1_amy_rosales_act3_8zoku8/NymeriaPlus_v1.0_20231026_s1_amy_rosales_act3_8zoku8_preview_rgb.mp4",
+    "sha1": "c2fbfb2299f09ac714ebf26256cda220cd9eb4cd",
+    "sequence_id": "20231026_s1_amy_rosales_act3_8zoku8"
+  },
+  "NymeriaPlus_v1.0_20231026_s1_amy_rosales_act4_m0nqli_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231026_s1_amy_rosales_act4_m0nqli/NymeriaPlus_v1.0_20231026_s1_amy_rosales_act4_m0nqli_preview_rgb.mp4",
+    "sha1": "53578cda561d2c170c38067c90f9c80fc46b6936",
+    "sequence_id": "20231026_s1_amy_rosales_act4_m0nqli"
+  },
+  "NymeriaPlus_v1.0_20231027_s0_george_james_act0_geiicu_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231027_s0_george_james_act0_geiicu/NymeriaPlus_v1.0_20231027_s0_george_james_act0_geiicu_preview_rgb.mp4",
+    "sha1": "4ee0dc8fa3df2cc03b47208a80fdae6c65b9ce30",
+    "sequence_id": "20231027_s0_george_james_act0_geiicu"
+  },
+  "NymeriaPlus_v1.0_20231027_s0_george_james_act4_xnaxx4_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231027_s0_george_james_act4_xnaxx4/NymeriaPlus_v1.0_20231027_s0_george_james_act4_xnaxx4_preview_rgb.mp4",
+    "sha1": "01aea0202d2841454d9596075f80dfee6fe7ac2d",
+    "sequence_id": "20231027_s0_george_james_act4_xnaxx4"
+  },
+  "NymeriaPlus_v1.0_20231027_s1_stacie_cross_act0_0ii1m7_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231027_s1_stacie_cross_act0_0ii1m7/NymeriaPlus_v1.0_20231027_s1_stacie_cross_act0_0ii1m7_preview_rgb.mp4",
+    "sha1": "accb789f0101c1cf77daa5168a7c399d850e5751",
+    "sequence_id": "20231027_s1_stacie_cross_act0_0ii1m7"
+  },
+  "NymeriaPlus_v1.0_20231027_s1_stacie_cross_act2_kijh3i_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231027_s1_stacie_cross_act2_kijh3i/NymeriaPlus_v1.0_20231027_s1_stacie_cross_act2_kijh3i_preview_rgb.mp4",
+    "sha1": "d7a9136fabd4e36e7e3cc513dc1af2bccc5ffc29",
+    "sequence_id": "20231027_s1_stacie_cross_act2_kijh3i"
+  },
+  "NymeriaPlus_v1.0_20231027_s1_stacie_cross_act3_xkxv6y_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231027_s1_stacie_cross_act3_xkxv6y/NymeriaPlus_v1.0_20231027_s1_stacie_cross_act3_xkxv6y_preview_rgb.mp4",
+    "sha1": "93100ccb9abd261371cc548349d40c8fdbf49e61",
+    "sequence_id": "20231027_s1_stacie_cross_act3_xkxv6y"
+  },
+  "NymeriaPlus_v1.0_20231027_s1_stacie_cross_act4_1anme8_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231027_s1_stacie_cross_act4_1anme8/NymeriaPlus_v1.0_20231027_s1_stacie_cross_act4_1anme8_preview_rgb.mp4",
+    "sha1": "3ea2d63e5e903da21da55d11573e37f7cf6a9bc2",
+    "sequence_id": "20231027_s1_stacie_cross_act4_1anme8"
+  },
+  "NymeriaPlus_v1.0_20231030_s0_angela_garcia_act2_wedtsu_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231030_s0_angela_garcia_act2_wedtsu/NymeriaPlus_v1.0_20231030_s0_angela_garcia_act2_wedtsu_preview_rgb.mp4",
+    "sha1": "99f6a5fd7cdb69b8a50bd99eceaf65c69ceaa0e8",
+    "sequence_id": "20231030_s0_angela_garcia_act2_wedtsu"
+  },
+  "NymeriaPlus_v1.0_20231030_s0_angela_garcia_act3_9mvz9c_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231030_s0_angela_garcia_act3_9mvz9c/NymeriaPlus_v1.0_20231030_s0_angela_garcia_act3_9mvz9c_preview_rgb.mp4",
+    "sha1": "06c4e49624d70846bdca9929bfd39d0afaeb7fbd",
+    "sequence_id": "20231030_s0_angela_garcia_act3_9mvz9c"
+  },
+  "NymeriaPlus_v1.0_20231030_s0_angela_garcia_act4_sqneyr_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231030_s0_angela_garcia_act4_sqneyr/NymeriaPlus_v1.0_20231030_s0_angela_garcia_act4_sqneyr_preview_rgb.mp4",
+    "sha1": "e1db62dffc8a3bfaff5af7003cd873a95b1f9452",
+    "sequence_id": "20231030_s0_angela_garcia_act4_sqneyr"
+  },
+  "NymeriaPlus_v1.0_20231030_s1_allison_harris_act3_fe2ruo_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231030_s1_allison_harris_act3_fe2ruo/NymeriaPlus_v1.0_20231030_s1_allison_harris_act3_fe2ruo_preview_rgb.mp4",
+    "sha1": "39bd8f8b5d2965c412152e24133df09cff50d759",
+    "sequence_id": "20231030_s1_allison_harris_act3_fe2ruo"
+  },
+  "NymeriaPlus_v1.0_20231030_s1_allison_harris_act4_n8ko8d_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231030_s1_allison_harris_act4_n8ko8d/NymeriaPlus_v1.0_20231030_s1_allison_harris_act4_n8ko8d_preview_rgb.mp4",
+    "sha1": "7982a61f6b0d244483e85d0d3228bf6d2b1b2523",
+    "sequence_id": "20231030_s1_allison_harris_act4_n8ko8d"
+  },
+  "NymeriaPlus_v1.0_20231031_s0_jason_brown_act3_2h0n5a_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231031_s0_jason_brown_act3_2h0n5a/NymeriaPlus_v1.0_20231031_s0_jason_brown_act3_2h0n5a_preview_rgb.mp4",
+    "sha1": "8a5cda63e2a2c031caf268e5a285c99e01b3b347",
+    "sequence_id": "20231031_s0_jason_brown_act3_2h0n5a"
+  },
+  "NymeriaPlus_v1.0_20231031_s1_eric_dickerson_act2_4si35n_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231031_s1_eric_dickerson_act2_4si35n/NymeriaPlus_v1.0_20231031_s1_eric_dickerson_act2_4si35n_preview_rgb.mp4",
+    "sha1": "8cd3a073c363e16908990674b35b53f53cfbcdf6",
+    "sequence_id": "20231031_s1_eric_dickerson_act2_4si35n"
+  },
+  "NymeriaPlus_v1.0_20231031_s1_eric_dickerson_act4_u8zs9t_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231031_s1_eric_dickerson_act4_u8zs9t/NymeriaPlus_v1.0_20231031_s1_eric_dickerson_act4_u8zs9t_preview_rgb.mp4",
+    "sha1": "f18c04bdc36cc81d2938817b86b9d9362486a745",
+    "sequence_id": "20231031_s1_eric_dickerson_act4_u8zs9t"
+  },
+  "NymeriaPlus_v1.0_20231101_s0_joshua_smith_act0_9obbs3_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231101_s0_joshua_smith_act0_9obbs3/NymeriaPlus_v1.0_20231101_s0_joshua_smith_act0_9obbs3_preview_rgb.mp4",
+    "sha1": "3de61ac96c7eb5ca8eae09c93240fddc61c02010",
+    "sequence_id": "20231101_s0_joshua_smith_act0_9obbs3"
+  },
+  "NymeriaPlus_v1.0_20231101_s0_joshua_smith_act3_xl7p9n_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231101_s0_joshua_smith_act3_xl7p9n/NymeriaPlus_v1.0_20231101_s0_joshua_smith_act3_xl7p9n_preview_rgb.mp4",
+    "sha1": "230c6d375ff228c5e98cdc9f4fe12e5fa08ae2e8",
+    "sequence_id": "20231101_s0_joshua_smith_act3_xl7p9n"
+  },
+  "NymeriaPlus_v1.0_20231101_s1_dean_krause_act0_e3myru_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231101_s1_dean_krause_act0_e3myru/NymeriaPlus_v1.0_20231101_s1_dean_krause_act0_e3myru_preview_rgb.mp4",
+    "sha1": "bc7cb69bdf506ecd8b645470bc47a3284ab7b1b4",
+    "sequence_id": "20231101_s1_dean_krause_act0_e3myru"
+  },
+  "NymeriaPlus_v1.0_20231101_s1_dean_krause_act2_zfclo4_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231101_s1_dean_krause_act2_zfclo4/NymeriaPlus_v1.0_20231101_s1_dean_krause_act2_zfclo4_preview_rgb.mp4",
+    "sha1": "866b4ce8a2bd28bd02294782e393036990d5b4b0",
+    "sequence_id": "20231101_s1_dean_krause_act2_zfclo4"
+  },
+  "NymeriaPlus_v1.0_20231101_s1_dean_krause_act3_682crw_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231101_s1_dean_krause_act3_682crw/NymeriaPlus_v1.0_20231101_s1_dean_krause_act3_682crw_preview_rgb.mp4",
+    "sha1": "368c61f04cd67ff3d585ae1d3b45de1c170cbbca",
+    "sequence_id": "20231101_s1_dean_krause_act3_682crw"
+  },
+  "NymeriaPlus_v1.0_20231101_s1_dean_krause_act4_1fmih5_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231101_s1_dean_krause_act4_1fmih5/NymeriaPlus_v1.0_20231101_s1_dean_krause_act4_1fmih5_preview_rgb.mp4",
+    "sha1": "c1caba7564a05469d418755520dec5d4eec0a7be",
+    "sequence_id": "20231101_s1_dean_krause_act4_1fmih5"
+  },
+  "NymeriaPlus_v1.0_20231102_s0_samuel_rogers_act3_680kij_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231102_s0_samuel_rogers_act3_680kij/NymeriaPlus_v1.0_20231102_s0_samuel_rogers_act3_680kij_preview_rgb.mp4",
+    "sha1": "865259c7ffc76d7bc7f2b3174a1a350b84a35dca",
+    "sequence_id": "20231102_s0_samuel_rogers_act3_680kij"
+  },
+  "NymeriaPlus_v1.0_20231102_s0_samuel_rogers_act4_m069p6_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231102_s0_samuel_rogers_act4_m069p6/NymeriaPlus_v1.0_20231102_s0_samuel_rogers_act4_m069p6_preview_rgb.mp4",
+    "sha1": "3ec461aa2c4e2c4d031cd7977e9f76430169b9f0",
+    "sequence_id": "20231102_s0_samuel_rogers_act4_m069p6"
+  },
+  "NymeriaPlus_v1.0_20231102_s1_trevor_riley_act4_01db8d_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231102_s1_trevor_riley_act4_01db8d/NymeriaPlus_v1.0_20231102_s1_trevor_riley_act4_01db8d_preview_rgb.mp4",
+    "sha1": "6461780c60a0a66ad20fb13c9ecfb4ef07b57463",
+    "sequence_id": "20231102_s1_trevor_riley_act4_01db8d"
+  },
+  "NymeriaPlus_v1.0_20231103_s1_erica_sims_act1_2cr1ms_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231103_s1_erica_sims_act1_2cr1ms/NymeriaPlus_v1.0_20231103_s1_erica_sims_act1_2cr1ms_preview_rgb.mp4",
+    "sha1": "0ed7e61f9b381dba69fcbf82d41cbc7ca9004275",
+    "sequence_id": "20231103_s1_erica_sims_act1_2cr1ms"
+  },
+  "NymeriaPlus_v1.0_20231103_s1_erica_sims_act3_vp6p7a_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231103_s1_erica_sims_act3_vp6p7a/NymeriaPlus_v1.0_20231103_s1_erica_sims_act3_vp6p7a_preview_rgb.mp4",
+    "sha1": "be6e020d9c82d5de5b78a38903c7313f867557c8",
+    "sequence_id": "20231103_s1_erica_sims_act3_vp6p7a"
+  },
+  "NymeriaPlus_v1.0_20231103_s1_erica_sims_act4_japnpv_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231103_s1_erica_sims_act4_japnpv/NymeriaPlus_v1.0_20231103_s1_erica_sims_act4_japnpv_preview_rgb.mp4",
+    "sha1": "57dec809d9a54caf1c7297ef3fc3f57629cd6bf0",
+    "sequence_id": "20231103_s1_erica_sims_act4_japnpv"
+  },
+  "NymeriaPlus_v1.0_20231106_s1_amanda_rodgers_act0_uu42ld_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231106_s1_amanda_rodgers_act0_uu42ld/NymeriaPlus_v1.0_20231106_s1_amanda_rodgers_act0_uu42ld_preview_rgb.mp4",
+    "sha1": "68ab707380af694b306a2ba9ae08a013e72d69d8",
+    "sequence_id": "20231106_s1_amanda_rodgers_act0_uu42ld"
+  },
+  "NymeriaPlus_v1.0_20231106_s1_amanda_rodgers_act2_snceed_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231106_s1_amanda_rodgers_act2_snceed/NymeriaPlus_v1.0_20231106_s1_amanda_rodgers_act2_snceed_preview_rgb.mp4",
+    "sha1": "f648434b51f9ed8f4ebaf647528a1ecc549ff3b6",
+    "sequence_id": "20231106_s1_amanda_rodgers_act2_snceed"
+  },
+  "NymeriaPlus_v1.0_20231106_s1_amanda_rodgers_act4_kli4b8_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231106_s1_amanda_rodgers_act4_kli4b8/NymeriaPlus_v1.0_20231106_s1_amanda_rodgers_act4_kli4b8_preview_rgb.mp4",
+    "sha1": "f2f79841cb6cfa81ef4964b369cb4a6a4f3d3ead",
+    "sequence_id": "20231106_s1_amanda_rodgers_act4_kli4b8"
+  },
+  "NymeriaPlus_v1.0_20231107_s0_amy_snow_act0_hi4pzu_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231107_s0_amy_snow_act0_hi4pzu/NymeriaPlus_v1.0_20231107_s0_amy_snow_act0_hi4pzu_preview_rgb.mp4",
+    "sha1": "be1aea5b3a6041734d3b15c1f5b935d9e105dbee",
+    "sequence_id": "20231107_s0_amy_snow_act0_hi4pzu"
+  },
+  "NymeriaPlus_v1.0_20231107_s0_amy_snow_act2_rd02py_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231107_s0_amy_snow_act2_rd02py/NymeriaPlus_v1.0_20231107_s0_amy_snow_act2_rd02py_preview_rgb.mp4",
+    "sha1": "ffbcbc82008b744dcdd093600b0a8ab643dcce87",
+    "sequence_id": "20231107_s0_amy_snow_act2_rd02py"
+  },
+  "NymeriaPlus_v1.0_20231107_s0_amy_snow_act3_y044ox_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231107_s0_amy_snow_act3_y044ox/NymeriaPlus_v1.0_20231107_s0_amy_snow_act3_y044ox_preview_rgb.mp4",
+    "sha1": "c378563b260c3f82aaae5f89fb8355721dc6ccac",
+    "sequence_id": "20231107_s0_amy_snow_act3_y044ox"
+  },
+  "NymeriaPlus_v1.0_20231107_s1_gregory_townsend_act0_8valif_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231107_s1_gregory_townsend_act0_8valif/NymeriaPlus_v1.0_20231107_s1_gregory_townsend_act0_8valif_preview_rgb.mp4",
+    "sha1": "d379070dd77171824e3d9e71f1194d1ba8a7a405",
+    "sequence_id": "20231107_s1_gregory_townsend_act0_8valif"
+  },
+  "NymeriaPlus_v1.0_20231107_s1_gregory_townsend_act2_h4udvj_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231107_s1_gregory_townsend_act2_h4udvj/NymeriaPlus_v1.0_20231107_s1_gregory_townsend_act2_h4udvj_preview_rgb.mp4",
+    "sha1": "68a6b9cc7b7e769e31af65f8826d09d2aa92e479",
+    "sequence_id": "20231107_s1_gregory_townsend_act2_h4udvj"
+  },
+  "NymeriaPlus_v1.0_20231107_s1_gregory_townsend_act3_pf21bg_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231107_s1_gregory_townsend_act3_pf21bg/NymeriaPlus_v1.0_20231107_s1_gregory_townsend_act3_pf21bg_preview_rgb.mp4",
+    "sha1": "0a5c1b87cdeb5524e8bed5ac5e457bfa0595e41b",
+    "sequence_id": "20231107_s1_gregory_townsend_act3_pf21bg"
+  },
+  "NymeriaPlus_v1.0_20231107_s1_gregory_townsend_act4_2xpcxm_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231107_s1_gregory_townsend_act4_2xpcxm/NymeriaPlus_v1.0_20231107_s1_gregory_townsend_act4_2xpcxm_preview_rgb.mp4",
+    "sha1": "c76ea62e8bf8e9aa6772b81ba2cc7b8221ad32e1",
+    "sequence_id": "20231107_s1_gregory_townsend_act4_2xpcxm"
+  },
+  "NymeriaPlus_v1.0_20231108_s0_nicholas_hicks_act0_g5hz4p_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231108_s0_nicholas_hicks_act0_g5hz4p/NymeriaPlus_v1.0_20231108_s0_nicholas_hicks_act0_g5hz4p_preview_rgb.mp4",
+    "sha1": "936090e29f11175d6b227e52fa8ac1298377f383",
+    "sequence_id": "20231108_s0_nicholas_hicks_act0_g5hz4p"
+  },
+  "NymeriaPlus_v1.0_20231108_s0_nicholas_hicks_act2_fuuo13_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231108_s0_nicholas_hicks_act2_fuuo13/NymeriaPlus_v1.0_20231108_s0_nicholas_hicks_act2_fuuo13_preview_rgb.mp4",
+    "sha1": "025e840efc277eac586bdc7d48605751a319d760",
+    "sequence_id": "20231108_s0_nicholas_hicks_act2_fuuo13"
+  },
+  "NymeriaPlus_v1.0_20231108_s0_nicholas_hicks_act3_j7bheq_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231108_s0_nicholas_hicks_act3_j7bheq/NymeriaPlus_v1.0_20231108_s0_nicholas_hicks_act3_j7bheq_preview_rgb.mp4",
+    "sha1": "31adb976198bcd02b6ad94998824b45da5a6bc20",
+    "sequence_id": "20231108_s0_nicholas_hicks_act3_j7bheq"
+  },
+  "NymeriaPlus_v1.0_20231108_s0_nicholas_hicks_act4_fga6of_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231108_s0_nicholas_hicks_act4_fga6of/NymeriaPlus_v1.0_20231108_s0_nicholas_hicks_act4_fga6of_preview_rgb.mp4",
+    "sha1": "5aa5605732ae5942365673c156045bf89d0f44c6",
+    "sequence_id": "20231108_s0_nicholas_hicks_act4_fga6of"
+  },
+  "NymeriaPlus_v1.0_20231108_s1_kurt_young_act0_xjdx7y_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231108_s1_kurt_young_act0_xjdx7y/NymeriaPlus_v1.0_20231108_s1_kurt_young_act0_xjdx7y_preview_rgb.mp4",
+    "sha1": "5790b74d6e673b70b934014f6a8b72d0d2b19251",
+    "sequence_id": "20231108_s1_kurt_young_act0_xjdx7y"
+  },
+  "NymeriaPlus_v1.0_20231108_s1_kurt_young_act2_g8p6we_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231108_s1_kurt_young_act2_g8p6we/NymeriaPlus_v1.0_20231108_s1_kurt_young_act2_g8p6we_preview_rgb.mp4",
+    "sha1": "bb183496ad88623bf29a2240ce97cadbb2b598d2",
+    "sequence_id": "20231108_s1_kurt_young_act2_g8p6we"
+  },
+  "NymeriaPlus_v1.0_20231108_s1_kurt_young_act3_hfomju_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231108_s1_kurt_young_act3_hfomju/NymeriaPlus_v1.0_20231108_s1_kurt_young_act3_hfomju_preview_rgb.mp4",
+    "sha1": "1a225d7a9ef350454171627bf9b5a3e3463e903b",
+    "sequence_id": "20231108_s1_kurt_young_act3_hfomju"
+  },
+  "NymeriaPlus_v1.0_20231109_s0_janet_walsh_act0_tx6dli_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231109_s0_janet_walsh_act0_tx6dli/NymeriaPlus_v1.0_20231109_s0_janet_walsh_act0_tx6dli_preview_rgb.mp4",
+    "sha1": "905d293ad776ce2f6dbe5c838cc00186ba71e45d",
+    "sequence_id": "20231109_s0_janet_walsh_act0_tx6dli"
+  },
+  "NymeriaPlus_v1.0_20231109_s0_janet_walsh_act1_ch667b_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231109_s0_janet_walsh_act1_ch667b/NymeriaPlus_v1.0_20231109_s0_janet_walsh_act1_ch667b_preview_rgb.mp4",
+    "sha1": "de26418a0ae18408e6054d12b24ebfe864263fda",
+    "sequence_id": "20231109_s0_janet_walsh_act1_ch667b"
+  },
+  "NymeriaPlus_v1.0_20231109_s0_janet_walsh_act2_yjr1qh_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231109_s0_janet_walsh_act2_yjr1qh/NymeriaPlus_v1.0_20231109_s0_janet_walsh_act2_yjr1qh_preview_rgb.mp4",
+    "sha1": "17fcc60bb0855584f4e88f7f4daaadafc3ec5d03",
+    "sequence_id": "20231109_s0_janet_walsh_act2_yjr1qh"
+  },
+  "NymeriaPlus_v1.0_20231109_s0_janet_walsh_act3_1uklre_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231109_s0_janet_walsh_act3_1uklre/NymeriaPlus_v1.0_20231109_s0_janet_walsh_act3_1uklre_preview_rgb.mp4",
+    "sha1": "602a0fc15fed1a5472d93f47d0b4ae9bc6fa486d",
+    "sequence_id": "20231109_s0_janet_walsh_act3_1uklre"
+  },
+  "NymeriaPlus_v1.0_20231109_s0_janet_walsh_act4_whrohp_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231109_s0_janet_walsh_act4_whrohp/NymeriaPlus_v1.0_20231109_s0_janet_walsh_act4_whrohp_preview_rgb.mp4",
+    "sha1": "82d7f84fc7ae55b0dd2d5701a44011b17cdc331e",
+    "sequence_id": "20231109_s0_janet_walsh_act4_whrohp"
+  },
+  "NymeriaPlus_v1.0_20231110_s0_thomas_brown_act0_app64m_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231110_s0_thomas_brown_act0_app64m/NymeriaPlus_v1.0_20231110_s0_thomas_brown_act0_app64m_preview_rgb.mp4",
+    "sha1": "3b8510800f9051a0abddbd0c740f2010a7f88e59",
+    "sequence_id": "20231110_s0_thomas_brown_act0_app64m"
+  },
+  "NymeriaPlus_v1.0_20231110_s0_thomas_brown_act1_ne6008_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231110_s0_thomas_brown_act1_ne6008/NymeriaPlus_v1.0_20231110_s0_thomas_brown_act1_ne6008_preview_rgb.mp4",
+    "sha1": "c6fb0b6a8521bd4bb677a09be4f6443db8c82bae",
+    "sequence_id": "20231110_s0_thomas_brown_act1_ne6008"
+  },
+  "NymeriaPlus_v1.0_20231110_s0_thomas_brown_act2_y79qwk_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231110_s0_thomas_brown_act2_y79qwk/NymeriaPlus_v1.0_20231110_s0_thomas_brown_act2_y79qwk_preview_rgb.mp4",
+    "sha1": "c96dfb20b50cb3010ab73299a82bf1ebe6e39205",
+    "sequence_id": "20231110_s0_thomas_brown_act2_y79qwk"
+  },
+  "NymeriaPlus_v1.0_20231110_s0_thomas_brown_act4_x3t73z_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231110_s0_thomas_brown_act4_x3t73z/NymeriaPlus_v1.0_20231110_s0_thomas_brown_act4_x3t73z_preview_rgb.mp4",
+    "sha1": "6f06b21c20fa317e5356d10b34066a82d3e21788",
+    "sequence_id": "20231110_s0_thomas_brown_act4_x3t73z"
+  },
+  "NymeriaPlus_v1.0_20231110_s1_jerry_shaffer_act1_f9viqk_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231110_s1_jerry_shaffer_act1_f9viqk/NymeriaPlus_v1.0_20231110_s1_jerry_shaffer_act1_f9viqk_preview_rgb.mp4",
+    "sha1": "46e58689546e110203f762f492fa47d91cddf7e3",
+    "sequence_id": "20231110_s1_jerry_shaffer_act1_f9viqk"
+  },
+  "NymeriaPlus_v1.0_20231110_s1_jerry_shaffer_act2_295gtc_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231110_s1_jerry_shaffer_act2_295gtc/NymeriaPlus_v1.0_20231110_s1_jerry_shaffer_act2_295gtc_preview_rgb.mp4",
+    "sha1": "2c136b6319aed339b5a482c997a43ccea3f3205c",
+    "sequence_id": "20231110_s1_jerry_shaffer_act2_295gtc"
+  },
+  "NymeriaPlus_v1.0_20231110_s1_jerry_shaffer_act3_051bbw_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231110_s1_jerry_shaffer_act3_051bbw/NymeriaPlus_v1.0_20231110_s1_jerry_shaffer_act3_051bbw_preview_rgb.mp4",
+    "sha1": "83a7d2f0b9c935050e457fc64bef300eb4bac70b",
+    "sequence_id": "20231110_s1_jerry_shaffer_act3_051bbw"
+  },
+  "NymeriaPlus_v1.0_20231117_s0_randy_martin_act0_gmuv89_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231117_s0_randy_martin_act0_gmuv89/NymeriaPlus_v1.0_20231117_s0_randy_martin_act0_gmuv89_preview_rgb.mp4",
+    "sha1": "7aa92f2a852b55bb68e93c56e85667b59c157f11",
+    "sequence_id": "20231117_s0_randy_martin_act0_gmuv89"
+  },
+  "NymeriaPlus_v1.0_20231117_s0_randy_martin_act1_uwz691_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231117_s0_randy_martin_act1_uwz691/NymeriaPlus_v1.0_20231117_s0_randy_martin_act1_uwz691_preview_rgb.mp4",
+    "sha1": "701bb27253df825a1d11ef714c403f1174273cad",
+    "sequence_id": "20231117_s0_randy_martin_act1_uwz691"
+  },
+  "NymeriaPlus_v1.0_20231117_s0_randy_martin_act3_unetns_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231117_s0_randy_martin_act3_unetns/NymeriaPlus_v1.0_20231117_s0_randy_martin_act3_unetns_preview_rgb.mp4",
+    "sha1": "e5bdae7c4bc4931e56894f8e636576dabcf43acc",
+    "sequence_id": "20231117_s0_randy_martin_act3_unetns"
+  },
+  "NymeriaPlus_v1.0_20231117_s0_randy_martin_act4_hernaf_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231117_s0_randy_martin_act4_hernaf/NymeriaPlus_v1.0_20231117_s0_randy_martin_act4_hernaf_preview_rgb.mp4",
+    "sha1": "9897c11270386ae34fb4cd49d6fb730da93507da",
+    "sequence_id": "20231117_s0_randy_martin_act4_hernaf"
+  },
+  "NymeriaPlus_v1.0_20231117_s1_brooke_butler_act0_2stj2b_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231117_s1_brooke_butler_act0_2stj2b/NymeriaPlus_v1.0_20231117_s1_brooke_butler_act0_2stj2b_preview_rgb.mp4",
+    "sha1": "54d07390c108217d1e68c6f574f50dc479dcb703",
+    "sequence_id": "20231117_s1_brooke_butler_act0_2stj2b"
+  },
+  "NymeriaPlus_v1.0_20231117_s1_brooke_butler_act1_n6qbu8_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231117_s1_brooke_butler_act1_n6qbu8/NymeriaPlus_v1.0_20231117_s1_brooke_butler_act1_n6qbu8_preview_rgb.mp4",
+    "sha1": "ead58e627d711a90e68b37bcc47ea0d7fd24cb41",
+    "sequence_id": "20231117_s1_brooke_butler_act1_n6qbu8"
+  },
+  "NymeriaPlus_v1.0_20231117_s1_brooke_butler_act2_yhi7zj_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231117_s1_brooke_butler_act2_yhi7zj/NymeriaPlus_v1.0_20231117_s1_brooke_butler_act2_yhi7zj_preview_rgb.mp4",
+    "sha1": "356f4e9c0670fb7f8e1ae98303f5af34c9aef63a",
+    "sequence_id": "20231117_s1_brooke_butler_act2_yhi7zj"
+  },
+  "NymeriaPlus_v1.0_20231117_s1_brooke_butler_act3_ka03fn_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231117_s1_brooke_butler_act3_ka03fn/NymeriaPlus_v1.0_20231117_s1_brooke_butler_act3_ka03fn_preview_rgb.mp4",
+    "sha1": "45103839512c8b28f7719dbd7c81397edad991b7",
+    "sequence_id": "20231117_s1_brooke_butler_act3_ka03fn"
+  },
+  "NymeriaPlus_v1.0_20231117_s1_brooke_butler_act4_w8xkvt_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231117_s1_brooke_butler_act4_w8xkvt/NymeriaPlus_v1.0_20231117_s1_brooke_butler_act4_w8xkvt_preview_rgb.mp4",
+    "sha1": "59e1c975a520444468bbc3b94f21a25221c2a832",
+    "sequence_id": "20231117_s1_brooke_butler_act4_w8xkvt"
+  },
+  "NymeriaPlus_v1.0_20231120_s1_anna_chambers_act0_ozwnxp_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231120_s1_anna_chambers_act0_ozwnxp/NymeriaPlus_v1.0_20231120_s1_anna_chambers_act0_ozwnxp_preview_rgb.mp4",
+    "sha1": "3d230435a1a0aaa87ba6d195745eefcd075dbc44",
+    "sequence_id": "20231120_s1_anna_chambers_act0_ozwnxp"
+  },
+  "NymeriaPlus_v1.0_20231120_s1_anna_chambers_act2_io7hdm_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231120_s1_anna_chambers_act2_io7hdm/NymeriaPlus_v1.0_20231120_s1_anna_chambers_act2_io7hdm_preview_rgb.mp4",
+    "sha1": "6de451d0dc765f5d33aff8033a2ce7fd2bec88eb",
+    "sequence_id": "20231120_s1_anna_chambers_act2_io7hdm"
+  },
+  "NymeriaPlus_v1.0_20231120_s1_anna_chambers_act3_8d840m_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231120_s1_anna_chambers_act3_8d840m/NymeriaPlus_v1.0_20231120_s1_anna_chambers_act3_8d840m_preview_rgb.mp4",
+    "sha1": "0d1b06de2ddf2ca3abe82c7d01f18a1e803a3023",
+    "sequence_id": "20231120_s1_anna_chambers_act3_8d840m"
+  },
+  "NymeriaPlus_v1.0_20231120_s1_anna_chambers_act4_bbrita_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231120_s1_anna_chambers_act4_bbrita/NymeriaPlus_v1.0_20231120_s1_anna_chambers_act4_bbrita_preview_rgb.mp4",
+    "sha1": "b2c31e672f47a832bb08ca647daa84d62ca6fb7d",
+    "sequence_id": "20231120_s1_anna_chambers_act4_bbrita"
+  },
+  "NymeriaPlus_v1.0_20231121_s0_alexandria_griffith_act0_945arb_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231121_s0_alexandria_griffith_act0_945arb/NymeriaPlus_v1.0_20231121_s0_alexandria_griffith_act0_945arb_preview_rgb.mp4",
+    "sha1": "663097b923298379772c1fae842c79967d25d5ea",
+    "sequence_id": "20231121_s0_alexandria_griffith_act0_945arb"
+  },
+  "NymeriaPlus_v1.0_20231121_s0_alexandria_griffith_act1_za20h3_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231121_s0_alexandria_griffith_act1_za20h3/NymeriaPlus_v1.0_20231121_s0_alexandria_griffith_act1_za20h3_preview_rgb.mp4",
+    "sha1": "e495159355d3559991f45405651de3c209e01816",
+    "sequence_id": "20231121_s0_alexandria_griffith_act1_za20h3"
+  },
+  "NymeriaPlus_v1.0_20231121_s0_alexandria_griffith_act3_6rhdue_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231121_s0_alexandria_griffith_act3_6rhdue/NymeriaPlus_v1.0_20231121_s0_alexandria_griffith_act3_6rhdue_preview_rgb.mp4",
+    "sha1": "7c11e9c4a30b8f38fb59c369d182ec3a9665882f",
+    "sequence_id": "20231121_s0_alexandria_griffith_act3_6rhdue"
+  },
+  "NymeriaPlus_v1.0_20231121_s1_christopher_martinez_act0_cj8p79_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231121_s1_christopher_martinez_act0_cj8p79/NymeriaPlus_v1.0_20231121_s1_christopher_martinez_act0_cj8p79_preview_rgb.mp4",
+    "sha1": "3afca5fae5a47a93a9b542257bca71a232f01330",
+    "sequence_id": "20231121_s1_christopher_martinez_act0_cj8p79"
+  },
+  "NymeriaPlus_v1.0_20231121_s1_christopher_martinez_act2_k0tjlc_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231121_s1_christopher_martinez_act2_k0tjlc/NymeriaPlus_v1.0_20231121_s1_christopher_martinez_act2_k0tjlc_preview_rgb.mp4",
+    "sha1": "74f6041c12dcde5db8c2ff353cd6c8131a084876",
+    "sequence_id": "20231121_s1_christopher_martinez_act2_k0tjlc"
+  },
+  "NymeriaPlus_v1.0_20231122_s0_frank_hayden_act0_1wz6gh_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231122_s0_frank_hayden_act0_1wz6gh/NymeriaPlus_v1.0_20231122_s0_frank_hayden_act0_1wz6gh_preview_rgb.mp4",
+    "sha1": "60689c6cbcc802f45f9d25c93f65da95ea4b6dd5",
+    "sequence_id": "20231122_s0_frank_hayden_act0_1wz6gh"
+  },
+  "NymeriaPlus_v1.0_20231122_s0_frank_hayden_act1_zqs91r_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231122_s0_frank_hayden_act1_zqs91r/NymeriaPlus_v1.0_20231122_s0_frank_hayden_act1_zqs91r_preview_rgb.mp4",
+    "sha1": "6b10f15affac05c744b207607e243cbee4ee0cfb",
+    "sequence_id": "20231122_s0_frank_hayden_act1_zqs91r"
+  },
+  "NymeriaPlus_v1.0_20231122_s0_frank_hayden_act2_rjtf5a_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231122_s0_frank_hayden_act2_rjtf5a/NymeriaPlus_v1.0_20231122_s0_frank_hayden_act2_rjtf5a_preview_rgb.mp4",
+    "sha1": "b2c5335545078a36e5ed687d762fbfd0f5291202",
+    "sequence_id": "20231122_s0_frank_hayden_act2_rjtf5a"
+  },
+  "NymeriaPlus_v1.0_20231122_s0_frank_hayden_act4_d1pep2_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231122_s0_frank_hayden_act4_d1pep2/NymeriaPlus_v1.0_20231122_s0_frank_hayden_act4_d1pep2_preview_rgb.mp4",
+    "sha1": "ffc5e25828766bef31d2ed0790de485dbdc987f0",
+    "sequence_id": "20231122_s0_frank_hayden_act4_d1pep2"
+  },
+  "NymeriaPlus_v1.0_20231122_s1_harold_copeland_act1_suxmfb_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231122_s1_harold_copeland_act1_suxmfb/NymeriaPlus_v1.0_20231122_s1_harold_copeland_act1_suxmfb_preview_rgb.mp4",
+    "sha1": "ee9df373afd88dba335dfd261d9475f71eaeae93",
+    "sequence_id": "20231122_s1_harold_copeland_act1_suxmfb"
+  },
+  "NymeriaPlus_v1.0_20231122_s1_harold_copeland_act2_k1ngjh_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231122_s1_harold_copeland_act2_k1ngjh/NymeriaPlus_v1.0_20231122_s1_harold_copeland_act2_k1ngjh_preview_rgb.mp4",
+    "sha1": "1a0f672fac4ac47eac7f9c5acbbc9f30cfa48d62",
+    "sequence_id": "20231122_s1_harold_copeland_act2_k1ngjh"
+  },
+  "NymeriaPlus_v1.0_20231122_s1_harold_copeland_act3_tx1y5l_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231122_s1_harold_copeland_act3_tx1y5l/NymeriaPlus_v1.0_20231122_s1_harold_copeland_act3_tx1y5l_preview_rgb.mp4",
+    "sha1": "2b829872031d80208769b594a2d307d9642f2431",
+    "sequence_id": "20231122_s1_harold_copeland_act3_tx1y5l"
+  },
+  "NymeriaPlus_v1.0_20231122_s1_harold_copeland_act4_jxdyqy_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231122_s1_harold_copeland_act4_jxdyqy/NymeriaPlus_v1.0_20231122_s1_harold_copeland_act4_jxdyqy_preview_rgb.mp4",
+    "sha1": "283241ed447bca754a8512ecd9b234449df849fb",
+    "sequence_id": "20231122_s1_harold_copeland_act4_jxdyqy"
+  },
+  "NymeriaPlus_v1.0_20231127_s0_steven_vang_act0_ajubls_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231127_s0_steven_vang_act0_ajubls/NymeriaPlus_v1.0_20231127_s0_steven_vang_act0_ajubls_preview_rgb.mp4",
+    "sha1": "ef4b36eefb89204c34210db52dd3e8161d69ff17",
+    "sequence_id": "20231127_s0_steven_vang_act0_ajubls"
+  },
+  "NymeriaPlus_v1.0_20231127_s0_steven_vang_act3_p25237_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231127_s0_steven_vang_act3_p25237/NymeriaPlus_v1.0_20231127_s0_steven_vang_act3_p25237_preview_rgb.mp4",
+    "sha1": "1f2c02a332d492fc6214f90f914f3cb60eb4ef1c",
+    "sequence_id": "20231127_s0_steven_vang_act3_p25237"
+  },
+  "NymeriaPlus_v1.0_20231127_s0_steven_vang_act4_mbwlha_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231127_s0_steven_vang_act4_mbwlha/NymeriaPlus_v1.0_20231127_s0_steven_vang_act4_mbwlha_preview_rgb.mp4",
+    "sha1": "14c082e6d455ef034c91d593594def48a35ad4d9",
+    "sequence_id": "20231127_s0_steven_vang_act4_mbwlha"
+  },
+  "NymeriaPlus_v1.0_20231127_s1_robyn_blackburn_act0_tzq7vv_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231127_s1_robyn_blackburn_act0_tzq7vv/NymeriaPlus_v1.0_20231127_s1_robyn_blackburn_act0_tzq7vv_preview_rgb.mp4",
+    "sha1": "61e293f61fb85ab341fe4094889f305c74c5cd42",
+    "sequence_id": "20231127_s1_robyn_blackburn_act0_tzq7vv"
+  },
+  "NymeriaPlus_v1.0_20231127_s1_robyn_blackburn_act1_9uhvnc_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231127_s1_robyn_blackburn_act1_9uhvnc/NymeriaPlus_v1.0_20231127_s1_robyn_blackburn_act1_9uhvnc_preview_rgb.mp4",
+    "sha1": "77f8478767f97fcdb0ec088ce606959d4e06e97f",
+    "sequence_id": "20231127_s1_robyn_blackburn_act1_9uhvnc"
+  },
+  "NymeriaPlus_v1.0_20231127_s1_robyn_blackburn_act2_0d50c2_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231127_s1_robyn_blackburn_act2_0d50c2/NymeriaPlus_v1.0_20231127_s1_robyn_blackburn_act2_0d50c2_preview_rgb.mp4",
+    "sha1": "2ad8996c020a142b4e014967b52bba94630b1bd5",
+    "sequence_id": "20231127_s1_robyn_blackburn_act2_0d50c2"
+  },
+  "NymeriaPlus_v1.0_20231127_s1_robyn_blackburn_act3_t4abeq_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231127_s1_robyn_blackburn_act3_t4abeq/NymeriaPlus_v1.0_20231127_s1_robyn_blackburn_act3_t4abeq_preview_rgb.mp4",
+    "sha1": "a11cc4d62ad759b839cc79e7ae449c06584e9ed2",
+    "sequence_id": "20231127_s1_robyn_blackburn_act3_t4abeq"
+  },
+  "NymeriaPlus_v1.0_20231128_s0_paul_nguyen_act0_3iqj71_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231128_s0_paul_nguyen_act0_3iqj71/NymeriaPlus_v1.0_20231128_s0_paul_nguyen_act0_3iqj71_preview_rgb.mp4",
+    "sha1": "f74edfcca3f8510500c27dad72c3d48e3c84c332",
+    "sequence_id": "20231128_s0_paul_nguyen_act0_3iqj71"
+  },
+  "NymeriaPlus_v1.0_20231128_s0_paul_nguyen_act1_5i49b8_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231128_s0_paul_nguyen_act1_5i49b8/NymeriaPlus_v1.0_20231128_s0_paul_nguyen_act1_5i49b8_preview_rgb.mp4",
+    "sha1": "23a22a619a25055110502a23e2388016c68e0cb0",
+    "sequence_id": "20231128_s0_paul_nguyen_act1_5i49b8"
+  },
+  "NymeriaPlus_v1.0_20231128_s0_paul_nguyen_act2_thvxg9_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231128_s0_paul_nguyen_act2_thvxg9/NymeriaPlus_v1.0_20231128_s0_paul_nguyen_act2_thvxg9_preview_rgb.mp4",
+    "sha1": "910529a9062d38af3c46b2472b792e588afe8b67",
+    "sequence_id": "20231128_s0_paul_nguyen_act2_thvxg9"
+  },
+  "NymeriaPlus_v1.0_20231128_s1_michael_vargas_act0_yvskcx_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231128_s1_michael_vargas_act0_yvskcx/NymeriaPlus_v1.0_20231128_s1_michael_vargas_act0_yvskcx_preview_rgb.mp4",
+    "sha1": "5bacdfc4bdd4573cb3aecfa70f177780fbc9f375",
+    "sequence_id": "20231128_s1_michael_vargas_act0_yvskcx"
+  },
+  "NymeriaPlus_v1.0_20231128_s1_michael_vargas_act2_16jyco_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231128_s1_michael_vargas_act2_16jyco/NymeriaPlus_v1.0_20231128_s1_michael_vargas_act2_16jyco_preview_rgb.mp4",
+    "sha1": "53299db373dd0c3e1bcb4eb4ea820710412f7cfc",
+    "sequence_id": "20231128_s1_michael_vargas_act2_16jyco"
+  },
+  "NymeriaPlus_v1.0_20231128_s1_michael_vargas_act3_yhtokg_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231128_s1_michael_vargas_act3_yhtokg/NymeriaPlus_v1.0_20231128_s1_michael_vargas_act3_yhtokg_preview_rgb.mp4",
+    "sha1": "b5f880bfc375078d1112e781e3840b68198405f3",
+    "sequence_id": "20231128_s1_michael_vargas_act3_yhtokg"
+  },
+  "NymeriaPlus_v1.0_20231128_s1_michael_vargas_act4_nrf2pr_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231128_s1_michael_vargas_act4_nrf2pr/NymeriaPlus_v1.0_20231128_s1_michael_vargas_act4_nrf2pr_preview_rgb.mp4",
+    "sha1": "8b053680c015392681031ea6bfd1b74985427d9d",
+    "sequence_id": "20231128_s1_michael_vargas_act4_nrf2pr"
+  },
+  "NymeriaPlus_v1.0_20231129_s0_brittney_goodwin_act0_4n2i8x_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231129_s0_brittney_goodwin_act0_4n2i8x/NymeriaPlus_v1.0_20231129_s0_brittney_goodwin_act0_4n2i8x_preview_rgb.mp4",
+    "sha1": "2956311f62a0824ca6c3ca4b027a10117cfb1b30",
+    "sequence_id": "20231129_s0_brittney_goodwin_act0_4n2i8x"
+  },
+  "NymeriaPlus_v1.0_20231129_s0_brittney_goodwin_act1_q5w3fs_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231129_s0_brittney_goodwin_act1_q5w3fs/NymeriaPlus_v1.0_20231129_s0_brittney_goodwin_act1_q5w3fs_preview_rgb.mp4",
+    "sha1": "b4ca8daace3f79bc84c7b6660c738023adf067fc",
+    "sequence_id": "20231129_s0_brittney_goodwin_act1_q5w3fs"
+  },
+  "NymeriaPlus_v1.0_20231129_s0_brittney_goodwin_act2_5v65nb_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231129_s0_brittney_goodwin_act2_5v65nb/NymeriaPlus_v1.0_20231129_s0_brittney_goodwin_act2_5v65nb_preview_rgb.mp4",
+    "sha1": "397c81664bcb61c62cddf8a4d6fd28cf586c6371",
+    "sequence_id": "20231129_s0_brittney_goodwin_act2_5v65nb"
+  },
+  "NymeriaPlus_v1.0_20231129_s0_brittney_goodwin_act3_es7voc_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231129_s0_brittney_goodwin_act3_es7voc/NymeriaPlus_v1.0_20231129_s0_brittney_goodwin_act3_es7voc_preview_rgb.mp4",
+    "sha1": "2bf1d63863079504a7f756f2b6a3b741b6fc38e7",
+    "sequence_id": "20231129_s0_brittney_goodwin_act3_es7voc"
+  },
+  "NymeriaPlus_v1.0_20231129_s1_dylan_jones_act0_4o5mmd_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231129_s1_dylan_jones_act0_4o5mmd/NymeriaPlus_v1.0_20231129_s1_dylan_jones_act0_4o5mmd_preview_rgb.mp4",
+    "sha1": "7f897ba9de410bc00e0157d495a6735d4de40985",
+    "sequence_id": "20231129_s1_dylan_jones_act0_4o5mmd"
+  },
+  "NymeriaPlus_v1.0_20231129_s1_dylan_jones_act1_w6uh3m_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231129_s1_dylan_jones_act1_w6uh3m/NymeriaPlus_v1.0_20231129_s1_dylan_jones_act1_w6uh3m_preview_rgb.mp4",
+    "sha1": "4064a073095fe036a5c1b7920328818d223197d7",
+    "sequence_id": "20231129_s1_dylan_jones_act1_w6uh3m"
+  },
+  "NymeriaPlus_v1.0_20231129_s1_dylan_jones_act2_9ctp9s_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231129_s1_dylan_jones_act2_9ctp9s/NymeriaPlus_v1.0_20231129_s1_dylan_jones_act2_9ctp9s_preview_rgb.mp4",
+    "sha1": "e188d7c780e749192c605fab59a9fc9f782d5345",
+    "sequence_id": "20231129_s1_dylan_jones_act2_9ctp9s"
+  },
+  "NymeriaPlus_v1.0_20231129_s1_dylan_jones_act3_rznb4r_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231129_s1_dylan_jones_act3_rznb4r/NymeriaPlus_v1.0_20231129_s1_dylan_jones_act3_rznb4r_preview_rgb.mp4",
+    "sha1": "be00f3ad70b4eccbf6ad4d8dc0e01a01eb8bcece",
+    "sequence_id": "20231129_s1_dylan_jones_act3_rznb4r"
+  },
+  "NymeriaPlus_v1.0_20231129_s1_dylan_jones_act4_qz9ol4_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231129_s1_dylan_jones_act4_qz9ol4/NymeriaPlus_v1.0_20231129_s1_dylan_jones_act4_qz9ol4_preview_rgb.mp4",
+    "sha1": "c5346c97afbcd2e1b0c379e243985b650f71354e",
+    "sequence_id": "20231129_s1_dylan_jones_act4_qz9ol4"
+  },
+  "NymeriaPlus_v1.0_20231130_s0_danielle_wu_act0_qgltbz_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231130_s0_danielle_wu_act0_qgltbz/NymeriaPlus_v1.0_20231130_s0_danielle_wu_act0_qgltbz_preview_rgb.mp4",
+    "sha1": "84a3d697507ed4c5ded33370f80cd204f7d6389b",
+    "sequence_id": "20231130_s0_danielle_wu_act0_qgltbz"
+  },
+  "NymeriaPlus_v1.0_20231130_s0_danielle_wu_act2_yugj1m_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231130_s0_danielle_wu_act2_yugj1m/NymeriaPlus_v1.0_20231130_s0_danielle_wu_act2_yugj1m_preview_rgb.mp4",
+    "sha1": "438f0a7a0371f4dc085da6e4c60f1d9d5a33df79",
+    "sequence_id": "20231130_s0_danielle_wu_act2_yugj1m"
+  },
+  "NymeriaPlus_v1.0_20231130_s0_danielle_wu_act3_hpixqf_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231130_s0_danielle_wu_act3_hpixqf/NymeriaPlus_v1.0_20231130_s0_danielle_wu_act3_hpixqf_preview_rgb.mp4",
+    "sha1": "d83a24e30fac3f268ccdc581e12f68a5fcb70070",
+    "sequence_id": "20231130_s0_danielle_wu_act3_hpixqf"
+  },
+  "NymeriaPlus_v1.0_20231130_s0_danielle_wu_act4_re8xz8_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231130_s0_danielle_wu_act4_re8xz8/NymeriaPlus_v1.0_20231130_s0_danielle_wu_act4_re8xz8_preview_rgb.mp4",
+    "sha1": "18691ce9f9b0962ff2cae651c947e0c9f3008566",
+    "sequence_id": "20231130_s0_danielle_wu_act4_re8xz8"
+  },
+  "NymeriaPlus_v1.0_20231130_s1_mary_barker_act0_v5jpt3_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231130_s1_mary_barker_act0_v5jpt3/NymeriaPlus_v1.0_20231130_s1_mary_barker_act0_v5jpt3_preview_rgb.mp4",
+    "sha1": "b13be2f63d9c54d570267f0fabe18d440063c100",
+    "sequence_id": "20231130_s1_mary_barker_act0_v5jpt3"
+  },
+  "NymeriaPlus_v1.0_20231130_s1_mary_barker_act1_pkk8nb_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231130_s1_mary_barker_act1_pkk8nb/NymeriaPlus_v1.0_20231130_s1_mary_barker_act1_pkk8nb_preview_rgb.mp4",
+    "sha1": "26e632bb1a51d8130e1ffb81b2c179a6f39d3fd8",
+    "sequence_id": "20231130_s1_mary_barker_act1_pkk8nb"
+  },
+  "NymeriaPlus_v1.0_20231130_s1_mary_barker_act3_i1lsvk_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231130_s1_mary_barker_act3_i1lsvk/NymeriaPlus_v1.0_20231130_s1_mary_barker_act3_i1lsvk_preview_rgb.mp4",
+    "sha1": "f8ddfd6519478de432c651d415e260cef87ee1c8",
+    "sequence_id": "20231130_s1_mary_barker_act3_i1lsvk"
+  },
+  "NymeriaPlus_v1.0_20231130_s1_mary_barker_act4_mgpfgc_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231130_s1_mary_barker_act4_mgpfgc/NymeriaPlus_v1.0_20231130_s1_mary_barker_act4_mgpfgc_preview_rgb.mp4",
+    "sha1": "27006d81d99fcf5628e9c0414e08c8900083f79b",
+    "sequence_id": "20231130_s1_mary_barker_act4_mgpfgc"
+  },
+  "NymeriaPlus_v1.0_20231201_s1_daniel_wiley_act0_ok1mm7_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231201_s1_daniel_wiley_act0_ok1mm7/NymeriaPlus_v1.0_20231201_s1_daniel_wiley_act0_ok1mm7_preview_rgb.mp4",
+    "sha1": "17b17ad5ded81c76ac6108bd0c602b29d79fde28",
+    "sequence_id": "20231201_s1_daniel_wiley_act0_ok1mm7"
+  },
+  "NymeriaPlus_v1.0_20231201_s1_daniel_wiley_act1_jsgb9x_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231201_s1_daniel_wiley_act1_jsgb9x/NymeriaPlus_v1.0_20231201_s1_daniel_wiley_act1_jsgb9x_preview_rgb.mp4",
+    "sha1": "4d2507430b2f3b3b06c9d168b7762a574b51de5c",
+    "sequence_id": "20231201_s1_daniel_wiley_act1_jsgb9x"
+  },
+  "NymeriaPlus_v1.0_20231201_s1_daniel_wiley_act2_9qypr0_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231201_s1_daniel_wiley_act2_9qypr0/NymeriaPlus_v1.0_20231201_s1_daniel_wiley_act2_9qypr0_preview_rgb.mp4",
+    "sha1": "f072ddb2e985bda49768e1daf1f8d70d0742ebea",
+    "sequence_id": "20231201_s1_daniel_wiley_act2_9qypr0"
+  },
+  "NymeriaPlus_v1.0_20231201_s1_daniel_wiley_act4_jyipqj_preview_rgb.mp4": {
+    "file": "raw_artifacts/20231201_s1_daniel_wiley_act4_jyipqj/NymeriaPlus_v1.0_20231201_s1_daniel_wiley_act4_jyipqj_preview_rgb.mp4",
+    "sha1": "79669312a6be913686c5b312785c80d738149ea6",
+    "sequence_id": "20231201_s1_daniel_wiley_act4_jyipqj"
+  },
+  "NymeriaPlus_v1.0_20230607_s0_james_johnson_act0_e72nhq_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230607_s0_james_johnson_act0_e72nhq/NymeriaPlus_v1.0_20230607_s0_james_johnson_act0_e72nhq_preview_rgb.mp4",
+    "sha1": "2a1314a662f0eb76f2f17bf1ff40f62c0c383c63",
+    "sequence_id": "20230607_s0_james_johnson_act0_e72nhq"
+  },
+  "NymeriaPlus_v1.0_20230607_s0_james_johnson_act1_7xwm28_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230607_s0_james_johnson_act1_7xwm28/NymeriaPlus_v1.0_20230607_s0_james_johnson_act1_7xwm28_preview_rgb.mp4",
+    "sha1": "c44b390aa0ba725c616db71eadb696e701e9a216",
+    "sequence_id": "20230607_s0_james_johnson_act1_7xwm28"
+  },
+  "NymeriaPlus_v1.0_20230607_s0_james_johnson_act3_ifj2gc_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230607_s0_james_johnson_act3_ifj2gc/NymeriaPlus_v1.0_20230607_s0_james_johnson_act3_ifj2gc_preview_rgb.mp4",
+    "sha1": "d2e9ca890147ca0b5c21869c59e18a36e434ae36",
+    "sequence_id": "20230607_s0_james_johnson_act3_ifj2gc"
+  },
+  "NymeriaPlus_v1.0_20230607_s1_barbara_wheeler_act0_cvxtsi_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230607_s1_barbara_wheeler_act0_cvxtsi/NymeriaPlus_v1.0_20230607_s1_barbara_wheeler_act0_cvxtsi_preview_rgb.mp4",
+    "sha1": "7b7819f5c76e4ab22cfc2e3a4397903d6fce9de1",
+    "sequence_id": "20230607_s1_barbara_wheeler_act0_cvxtsi"
+  },
+  "NymeriaPlus_v1.0_20230607_s1_barbara_wheeler_act1_nkg6zo_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230607_s1_barbara_wheeler_act1_nkg6zo/NymeriaPlus_v1.0_20230607_s1_barbara_wheeler_act1_nkg6zo_preview_rgb.mp4",
+    "sha1": "f9b7ed3dbcf3d80373861aa217009418c966c84d",
+    "sequence_id": "20230607_s1_barbara_wheeler_act1_nkg6zo"
+  },
+  "NymeriaPlus_v1.0_20230607_s1_barbara_wheeler_act4_5adv12_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230607_s1_barbara_wheeler_act4_5adv12/NymeriaPlus_v1.0_20230607_s1_barbara_wheeler_act4_5adv12_preview_rgb.mp4",
+    "sha1": "87c3f259593bbfeca34b12379fffa3d10ef28745",
+    "sequence_id": "20230607_s1_barbara_wheeler_act4_5adv12"
+  },
+  "NymeriaPlus_v1.0_20230609_s0_angela_harrell_act3_rk26s0_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230609_s0_angela_harrell_act3_rk26s0/NymeriaPlus_v1.0_20230609_s0_angela_harrell_act3_rk26s0_preview_rgb.mp4",
+    "sha1": "2c9be87696173e54beaf1f14db57fd70029eb4eb",
+    "sequence_id": "20230609_s0_angela_harrell_act3_rk26s0"
+  },
+  "NymeriaPlus_v1.0_20230609_s0_angela_harrell_act4_egucf6_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230609_s0_angela_harrell_act4_egucf6/NymeriaPlus_v1.0_20230609_s0_angela_harrell_act4_egucf6_preview_rgb.mp4",
+    "sha1": "6cb99d9038b142a71520e4b7fc0e2ddd579e3685",
+    "sequence_id": "20230609_s0_angela_harrell_act4_egucf6"
+  },
+  "NymeriaPlus_v1.0_20230609_s1_heather_becker_act0_pxfo7n_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230609_s1_heather_becker_act0_pxfo7n/NymeriaPlus_v1.0_20230609_s1_heather_becker_act0_pxfo7n_preview_rgb.mp4",
+    "sha1": "21ca3274396fa5a7ce5556cec584f57135fad99b",
+    "sequence_id": "20230609_s1_heather_becker_act0_pxfo7n"
+  },
+  "NymeriaPlus_v1.0_20230609_s1_heather_becker_act1_jkyybw_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230609_s1_heather_becker_act1_jkyybw/NymeriaPlus_v1.0_20230609_s1_heather_becker_act1_jkyybw_preview_rgb.mp4",
+    "sha1": "7b4982df53ffe701db014daecb759dcccf1d56f6",
+    "sequence_id": "20230609_s1_heather_becker_act1_jkyybw"
+  },
+  "NymeriaPlus_v1.0_20230612_s0_jason_smith_act0_perjr7_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230612_s0_jason_smith_act0_perjr7/NymeriaPlus_v1.0_20230612_s0_jason_smith_act0_perjr7_preview_rgb.mp4",
+    "sha1": "a74832e796980148bb9d82324de4b2e0434cd7a2",
+    "sequence_id": "20230612_s0_jason_smith_act0_perjr7"
+  },
+  "NymeriaPlus_v1.0_20230612_s0_jason_smith_act1_vu03d2_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230612_s0_jason_smith_act1_vu03d2/NymeriaPlus_v1.0_20230612_s0_jason_smith_act1_vu03d2_preview_rgb.mp4",
+    "sha1": "643abee84d65ca6a7f027045f64e618fdb9d773a",
+    "sequence_id": "20230612_s0_jason_smith_act1_vu03d2"
+  },
+  "NymeriaPlus_v1.0_20230612_s0_jason_smith_act2_yf5id3_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230612_s0_jason_smith_act2_yf5id3/NymeriaPlus_v1.0_20230612_s0_jason_smith_act2_yf5id3_preview_rgb.mp4",
+    "sha1": "69acf0be2324daf93a3fc2b9ae5e6914fd9fbf2a",
+    "sequence_id": "20230612_s0_jason_smith_act2_yf5id3"
+  },
+  "NymeriaPlus_v1.0_20230612_s0_jason_smith_act3_c6na21_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230612_s0_jason_smith_act3_c6na21/NymeriaPlus_v1.0_20230612_s0_jason_smith_act3_c6na21_preview_rgb.mp4",
+    "sha1": "cf33c7b3368e8c783f78da8c9521ddc08c0c823c",
+    "sequence_id": "20230612_s0_jason_smith_act3_c6na21"
+  },
+  "NymeriaPlus_v1.0_20230612_s0_jason_smith_act4_r35kbc_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230612_s0_jason_smith_act4_r35kbc/NymeriaPlus_v1.0_20230612_s0_jason_smith_act4_r35kbc_preview_rgb.mp4",
+    "sha1": "bb9182275411f4e1a2e72d0d08ee4ebf59a2d56c",
+    "sequence_id": "20230612_s0_jason_smith_act4_r35kbc"
+  },
+  "NymeriaPlus_v1.0_20230612_s1_christina_jones_act0_u2r0z8_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230612_s1_christina_jones_act0_u2r0z8/NymeriaPlus_v1.0_20230612_s1_christina_jones_act0_u2r0z8_preview_rgb.mp4",
+    "sha1": "50fdddbf50a61157420678c5853a4c126a905dd2",
+    "sequence_id": "20230612_s1_christina_jones_act0_u2r0z8"
+  },
+  "NymeriaPlus_v1.0_20230612_s1_christina_jones_act1_ixxtbh_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230612_s1_christina_jones_act1_ixxtbh/NymeriaPlus_v1.0_20230612_s1_christina_jones_act1_ixxtbh_preview_rgb.mp4",
+    "sha1": "7ed835d4c3ee3fbb85d9760ab690dbe7fb32c2c1",
+    "sequence_id": "20230612_s1_christina_jones_act1_ixxtbh"
+  },
+  "NymeriaPlus_v1.0_20230613_s0_virginia_rivera_act0_b6hopn_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230613_s0_virginia_rivera_act0_b6hopn/NymeriaPlus_v1.0_20230613_s0_virginia_rivera_act0_b6hopn_preview_rgb.mp4",
+    "sha1": "cf2df0d83cb53884dd41d6aa0b4ad2b61eaff79e",
+    "sequence_id": "20230613_s0_virginia_rivera_act0_b6hopn"
+  },
+  "NymeriaPlus_v1.0_20230613_s0_virginia_rivera_act1_i7nw11_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230613_s0_virginia_rivera_act1_i7nw11/NymeriaPlus_v1.0_20230613_s0_virginia_rivera_act1_i7nw11_preview_rgb.mp4",
+    "sha1": "495b65165f1b525604c3a518511248434909d5c2",
+    "sequence_id": "20230613_s0_virginia_rivera_act1_i7nw11"
+  },
+  "NymeriaPlus_v1.0_20230613_s0_virginia_rivera_act3_oc60s5_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230613_s0_virginia_rivera_act3_oc60s5/NymeriaPlus_v1.0_20230613_s0_virginia_rivera_act3_oc60s5_preview_rgb.mp4",
+    "sha1": "83f8f3c50ecffcbfe97fc38b056669d03d5c7ebc",
+    "sequence_id": "20230613_s0_virginia_rivera_act3_oc60s5"
+  },
+  "NymeriaPlus_v1.0_20230613_s0_virginia_rivera_act4_7gekom_preview_rgb.mp4": {
+    "file": "raw_artifacts/20230613_s0_virginia_rivera_act4_7gekom/NymeriaPlus_v1.0_20230613_s0_virginia_rivera_act4_7gekom_preview_rgb.mp4",
+    "sha1": "bc2d603669e6f75b7cdbba847adae3668f848635",
+    "sequence_id": "20230613_s0_virginia_rivera_act4_7gekom"
+  }
+}

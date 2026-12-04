@@ -1,0 +1,34 @@
+{
+  "gazewam": {
+    "status": "Hugging Face facebook/GazeWAM, gazewam_ema_v1/ (coming soon; about 63 GB)",
+    "configuration": "configs/gazewam.toml",
+    "format": "gazewam_ema_v1",
+    "ema_tensor_count": 1171,
+    "shards": 63,
+    "index_sha256": "79d4ef0bd747709cb61706c7c7ac5c256142c2592c0e252b6e9407d01e52fb90",
+    "url": null
+  },
+  "motion_encoder": {
+    "status": "Hugging Face facebook/GazeWAM, motion_encoder/ (coming soon)",
+    "format": "safetensors_npz_json",
+    "files": {
+      "config.json": "5871c7245721babb77faaf1431bde3d06b44df3c21ffea4f2b0410fa418a05ee",
+      "normalization.npz": "2029399c592a01c2843f11aa32c3fdc2da587f7f2a2fc902f94a4e8173dc8942",
+      "model.safetensors": "b76b1db4f720d05e3311b26733ca240cfb4e599734a253d3a78afd506a433697"
+    },
+    "url": null
+  },
+  "derived_large_shards": {
+    "status": "built locally with prepare_dataset.py from NymeriaPlus (not redistributed)",
+    "url": null
+  },
+  "raw_dataset": {
+    "source": "Official NymeriaPlus user download manifest",
+    "redistribute_audio": false
+  },
+  "metric_weights": {
+    "i3d_sha256": "bec6519f66ea534e953026b4ae2c65553c17bf105611c746d904657e5860a5e2",
+    "alexnet_sha256": "7be5be791159472b1fbf3c69796f7cb30dca7ad8466c2df70058c37116cdee02",
+    "inception_sha256": "6726825d0af5f729cebd5821db510b11b1cfad8faad88a03f1befd49fb9129b2"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "GAZE_EVAL_DIR": "assets/scoring/main",
+  "STRICTV_SELECTION": "data/selections/nymeria_gaze_intent_selection_strictv_test_v1.json",
+  "WORKERS": "6",
+  "STEP": "000010000",
+  "SV_CACHE": "outputs/strictv_cache.json",
+  "LOC_CACHE": "outputs/loc0405_cache.json",
+  "STRATA_CACHES": "outputs/strictv_cache.json,outputs/loc0405_cache.json",
+  "GAZEWAM_EVAL_CONFIG": "configs/motion_parts.json",
+  "PART_GROUPS": "scored,eval516,natural"
+}
