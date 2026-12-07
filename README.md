@@ -4,7 +4,10 @@ Dongze Wu<sup>1,2</sup>, Lingni Ma<sup>1</sup>, Yao Xie<sup>2</sup>, Ali Behrooz
 
 <sup>1</sup>Meta, <sup>2</sup>Georgia Institute of Technology
 
-[Project page](https://gazewam.github.io/) | [Hugging Face](https://huggingface.co/facebook/GazeWAM) | Paper (arXiv link coming soon)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.06653-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.06653)
+[![Project page](https://img.shields.io/badge/Project-Page-1f6feb)](https://gazewam.github.io/)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-coming%20soon-ffd21e?logo=huggingface&logoColor=black)](https://huggingface.co/facebook/GazeWAM)
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey)](LICENSE)
 
 GazeWAM is a world action model that reads the wearer's eye gaze. From 0.75 s of egocentric video, head and wrist motion and gaze, it generates the next 2 s of video and of head, wrist and gaze motion. It post-trains Cosmos3-Nano: gaze-centered crops of the context frames enter the frozen reasoner together with an intent question, and one gaze token per context frame enters the generator (`docs/MODELS.md`).
 
@@ -126,7 +129,7 @@ The CC-BY-NC license text is in `LICENSE`; `NOTICE`, `MODEL_CARD.md` and `DATASE
 @article{wu2026gazewam,
   title   = {GazeWAM: Intent-Aware Egocentric World Action Models},
   author  = {Wu, Dongze and Ma, Lingni and Xie, Yao and Behrooz, Ali and Lu, Conny},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.06653},
   year    = {2026}
 }
 ```
