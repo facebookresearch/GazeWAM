@@ -38,7 +38,8 @@ python -m unittest discover -s tests      # 25 CPU tests
 | What | Where | Put it at |
 | --- | --- | --- |
 | NymeriaPlus v1.0 (raw data) | [projectaria.com/datasets/nymeria](https://www.projectaria.com/datasets/nymeria/), "Download the dataset": accept the license and save your personal download file for **NymeriaPlus**, `nymeria_plus_download_urls.json` (not the file of the original Nymeria release). It only lists download links; step 3 fetches the files GazeWAM needs | fetched in step 3 |
-| GazeWAM weights, frozen data, motion encoder | [huggingface.co/facebook/GazeWAM](https://huggingface.co/facebook/GazeWAM) (coming soon; accept the license on the page) | `assets/gazewam/` |
+| GazeWAM weights | [huggingface.co/facebook/GazeWAM](https://huggingface.co/facebook/GazeWAM) (coming soon; accept the license on the page), or train your own (Training) | `assets/gazewam/` |
+| Frozen data, motion encoder | included in this repository | `artifacts/` |
 | Qwen3-VL-8B-Instruct | [Qwen/Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) | `assets/Qwen3-VL-8B-Instruct/` |
 | Wan2.2 VAE | `Wan2.2_VAE.pth` from [Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B) | `assets/Wan2.2_VAE.pth` |
 | Video metric weights (scoring only) | I3D, Inception and AlexNet, see the commands below | `assets/metric_weights/` |
@@ -46,7 +47,7 @@ python -m unittest discover -s tests      # 25 CPU tests
 
 ```sh
 hf auth login
-hf download facebook/GazeWAM --local-dir assets/gazewam
+hf download facebook/GazeWAM --include "gazewam_ema_v1/*" --local-dir assets/gazewam
 hf download Qwen/Qwen3-VL-8B-Instruct --local-dir assets/Qwen3-VL-8B-Instruct
 hf download Wan-AI/Wan2.2-TI2V-5B Wan2.2_VAE.pth --local-dir assets
 hf download flateon/FVD-I3D-torchscript i3d_torchscript.pt --local-dir assets/metric_weights
@@ -54,12 +55,12 @@ curl -L -o assets/metric_weights/pt_inception-2015-12-05-6726825d.pth https://gi
 curl -L -o assets/metric_weights/alexnet-owt-7be5be79.pth https://download.pytorch.org/models/alexnet-owt-7be5be79.pth
 ```
 
-`assets/gazewam/` then holds `gazewam_ema_v1/` (the trained weights, about 63 GB), `frozen_data/gazewam_frozen_data_v1.zip` (labels and dataset indexes) and `motion_encoder/` (for the motion metrics).
+`assets/gazewam/gazewam_ema_v1/` then holds the trained weights (about 63 GB). The frozen data, `artifacts/gazewam_frozen_data_v1.zip` (labels and dataset indexes), and the motion encoder of the motion metrics, `artifacts/weights/motion_encoder/`, come with this repository.
 
 ## 3. Prepare the data
 
 ```sh
-python extract_dataset.py --archive assets/gazewam/frozen_data/gazewam_frozen_data_v1.zip
+python extract_dataset.py --archive artifacts/gazewam_frozen_data_v1.zip
 python download_nymeria.py --official-manifest nymeria_plus_download_urls.json --output assets/raw \
   --sequences data/sequences_test.json
 ```
@@ -77,7 +78,7 @@ python sample.py --paths configs/paths.json --checkpoint assets/gazewam_dcp \
   --output-dir outputs/strictv/arm_btok/step_000010000
 ```
 
-- `restore_weights.py` checks the downloaded weights and converts them to the checkpoint that `sample.py` reads; it needs enough CPU memory to hold all of them.
+- `restore_weights.py` checks the downloaded weights and converts them to the checkpoint that `sample.py` reads; it needs enough CPU memory to hold all of them. To sample a model you trained, skip it and pass the training checkpoint, e.g. `--checkpoint $IMAGINAIRE_OUTPUT_ROOT/gazewam/gazewam/gazewam/checkpoints/iter_000010000` (Training).
 - `configs/paths.json` points to the files of step 2 (paths relative to `configs/`). Every listed path must exist: delete the `BASE_CHECKPOINT_PATH` line unless you train.
 - The command samples the main test positives. `docs/EVALUATION.md` lists the arguments of every evaluation set, including the gaze interventions; run all of them to reproduce the paper.
 - Sample k of the clip with original index i uses seed `1701 + i + k * 1,000,000`; by default five samples per clip, k = 0, 1, 2, 6, 7, the samples behind the paper's results (`--sample-indices`). With several GPUs, run one process per GPU under `torchrun`; each writes `shardXXXofYYY/samples` under `--output-dir`.
@@ -102,7 +103,7 @@ python convert_base_checkpoint.py -o assets/cosmos3_nano_dcp --checkpoint-path C
 torchrun --nproc_per_node=8 --nnodes=2 --node_rank=0 --master_addr=HOST --master_port=29500 train.py --paths configs/paths.json
 ```
 
-Run the same command with `--node_rank=1` on the second node. The paper trained for 10,000 steps on 16 H100 GPUs with seed 42, batch 1 per GPU and 64 accumulation steps; each rank reads one of the four pools, in the ratio 7:2:2:5 (`docs/DATA.md`). The peak learning rate is 2.83e-5. Overrides are appended as `key=value` arguments (for example `trainer.max_iter=3`).
+Run the same command with `--node_rank=1` on the second node. Checkpoints are written every 500 steps to `$IMAGINAIRE_OUTPUT_ROOT/gazewam/gazewam/gazewam/checkpoints/iter_XXXXXXXXX` (default root `/tmp/imaginaire4-output`); the paper's results use `iter_000010000`, and `sample.py` reads its EMA weights. The paper trained for 10,000 steps on 16 H100 GPUs with seed 42, batch 1 per GPU and 64 accumulation steps; each rank reads one of the four pools, in the ratio 7:2:2:5 (`docs/DATA.md`). The peak learning rate is 2.83e-5. Overrides are appended as `key=value` arguments (for example `trainer.max_iter=3`).
 
 Training reruns are not bit-identical in the paper's configuration: the data loader hands over each worker's batch as soon as it is ready (`dataloader_train.dataloader.in_order=False`), and cuDNN autotuning and `torch.compile` choose kernels per run. To compare two installations step by step, append `dataloader_train.dataloader.in_order=true trainer.cudnn.benchmark=false trainer.cudnn.deterministic=true` to both.
 
@@ -115,7 +116,7 @@ Training reruns are not bit-identical in the paper's configuration: the data loa
 - `src/gazewam_eval`: scorers for decisions, false reach, gaze interventions, and motion and video generation (`score.py`).
 - `src/gazewam_release`: the frozen evaluation protocol, the import guard and prediction comparison.
 - `third_party/cosmos_framework`: the Cosmos framework revision used for the paper (`third_party/PATCHES.md`).
-- `configs`: training configuration and path templates. `data`: sequence lists, evaluation selections and intervention specifications. `tests`: CPU tests.
+- `configs`: training configuration and path templates. `data`: sequence lists, evaluation selections and intervention specifications. `artifacts`: the frozen data and the motion encoder. `tests`: CPU tests.
 
 ## License
 

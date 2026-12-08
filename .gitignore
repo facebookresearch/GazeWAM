@@ -1,7 +1,6 @@
 __pycache__/
 *.pyc
 outputs/
-artifacts/
 *.egg-info/
 
 # Frozen derived payload ships independently; restore with extract_dataset.py.

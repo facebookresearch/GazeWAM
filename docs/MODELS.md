@@ -24,7 +24,7 @@ Code: `src/gazewam_model/models/gazewam_network.py` (network), `gazewam_model.py
 
 `export_weights.py --checkpoint CHECKPOINT --output EXPORT` exports every `net_ema.*` tensor of a training checkpoint (DCP) to sharded safetensors, including the gaze modules; `restore_weights.py --source EXPORT --output DCP` recreates the DCP model directory that `sample.py` reads. The GazeWAM export has 1,171 tensors in 63 shards (`ARTIFACTS.json`). Exports hold inference weights only; resuming training needs the original checkpoint with optimizer state. A full restore needs enough CPU memory for all tensors.
 
-The motion encoder used by the motion metrics is stored as safetensors plus NPZ normalization/PCA arrays and a JSON configuration (`ARTIFACTS.json`, `motion_encoder`).
+The motion encoder used by the motion metrics is stored as safetensors plus NPZ normalization/PCA arrays and a JSON configuration in `artifacts/weights/motion_encoder/` (SHA-256 in `ARTIFACTS.json`, `motion_encoder`).
 
 ## GPU runtime
 

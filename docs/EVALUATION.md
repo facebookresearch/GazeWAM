@@ -63,7 +63,7 @@ python score.py SCORER --settings configs/eval_paths.json -- ARGS
 | `video_metrics` | `FEATURE_DIRS DATA_DIR OUT.json` | FVD, KVD, frame FID, LPIPS, PSNR, SSIM and PSNR around the future gaze point |
 | `standard_metrics` | `STRICTV_ROOT STRICTV_SELECTION LOC0405_ROOT LOC0405_SELECTION OUT.json` | per-frame video and wrist/head/gaze errors on the positives |
 | `ordinary_clips` | `OUT.json PART=DIR ... [--lpips LPIPS.json]` | the same errors on the ordinary clips |
-| `export_train_motion`, `train_motion_encoder` | see module docstrings | rebuild the motion encoder from the training shards (the trained encoder is released, `ARTIFACTS.json`) |
+| `export_train_motion`, `train_motion_encoder` | see module docstrings | rebuild the motion encoder from the training shards (the trained encoder is in `artifacts/weights/motion_encoder`) |
 
 Example: decisions on the main test positives and look-only clips.
 

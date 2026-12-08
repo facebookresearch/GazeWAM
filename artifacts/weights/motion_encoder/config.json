@@ -1,0 +1,15 @@
+{
+  "latent": 32,
+  "pca_dim": 16,
+  "seed": 0,
+  "epochs_run": 120,
+  "batch": 256,
+  "lr": 0.001,
+  "n_train": 19123,
+  "n_heldout": 2079,
+  "heldout_sequences": 38,
+  "heldout_mse_normalized": 0.011701107956469059,
+  "heldout_position_error_cm": 2.412893056869507,
+  "pca_explained_variance": 0.9820557832717896,
+  "data": "train_motion_v1.npz"
+}
